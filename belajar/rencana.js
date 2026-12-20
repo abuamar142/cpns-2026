@@ -26,12 +26,13 @@ window.SKD.rencana = {
     {
       no: 2, mulai: '2026-12-28', selesai: '2027-01-03',
       fokus: 'UUD 1945 dan penalaran verbal',
-      ringkas: 'Hafalan konstitusi dan lembaga negara, ditemani latihan silogisme dan soal analitis.',
+      ringkas: 'Hafalan konstitusi dan lembaga negara, ditemani latihan silogisme, penalaran induktif, dan soal analitis.',
       item: [
         { id: 'm2-uud', teks: 'TWK · UUD 1945 dan lembaga negara', ke: '#/materi/twk/uud-1945' },
         { id: 'm2-analogi', teks: 'TIU · Analogi verbal', ke: '#/materi/tiu/analogi-verbal' },
         { id: 'm2-silogisme', teks: 'TIU · Silogisme', ke: '#/materi/tiu/silogisme' },
         { id: 'm2-analitis', teks: 'TIU · Penalaran analitis', ke: '#/materi/tiu/analitis' },
+        { id: 'm2-induktif', teks: 'TIU · Penalaran induktif', ke: '#/materi/tiu/penalaran-induktif' },
         { id: 'm2-pelayanan', teks: 'TKP · Pelayanan publik', ke: '#/materi/tkp/pelayanan-publik' },
         { id: 'm2-jejaring', teks: 'TKP · Jejaring kerja', ke: '#/materi/tkp/jejaring-kerja' },
         { id: 'm2-to2', teks: 'Tryout #2 (Sabtu, 2 Januari)', ke: '#/tryout' }
@@ -56,10 +57,11 @@ window.SKD.rencana = {
     {
       no: 4, mulai: '2027-01-11', selesai: '2027-01-17',
       fokus: 'Kecepatan',
-      ringkas: 'Semua latihan memakai timer, ±55 detik per soal. Tuntaskan aspek TKP yang tersisa.',
+      ringkas: 'Semua latihan memakai timer, ±55 detik per soal. Tuntaskan topik TIU hitungan dan aspek TKP yang tersisa.',
       item: [
         { id: 'm4-pk', teks: 'TIU · Perbandingan kuantitatif', ke: '#/materi/tiu/perbandingan-kuantitatif' },
         { id: 'm4-cerita', teks: 'TIU · Soal cerita', ke: '#/materi/tiu/soal-cerita' },
+        { id: 'm4-kecukupan', teks: 'TIU · Kecukupan data', ke: '#/materi/tiu/kecukupan-data' },
         { id: 'm4-integritas', teks: 'TWK · Integritas', ke: '#/materi/twk/integritas' },
         { id: 'm4-prof', teks: 'TKP · Profesionalisme', ke: '#/materi/tkp/profesionalisme' },
         { id: 'm4-tik', teks: 'TKP · Teknologi informasi', ke: '#/materi/tkp/teknologi-informasi' },
@@ -102,7 +104,7 @@ window.SKD.rencana = {
   strategi: [
     'TKP dulu (±30 menit): tidak ada jawaban salah dan butuh kepala segar.',
     'TWK (±25 menit): jawab yang langsung tahu, tandai yang ragu.',
-    'TIU (±40 menit): mulai dari deret, figural, dan hitung sederhana; soal cerita dan analitis belakangan.',
+    'TIU (±40 menit): mulai dari deret, figural, dan hitung sederhana; soal cerita, kecukupan data, dan analitis belakangan.',
     'Sisa ±5 menit untuk soal bertanda. Jawaban salah tidak mengurangi nilai, jadi isi semua soal.'
   ],
   patokan: [
