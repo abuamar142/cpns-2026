@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belajar SKD CPNS 2026</title>
+  <meta name="description" content="Ruang belajar SKD CPNS 2026: materi TWK, TIU, TKP, latihan soal dengan pembahasan langkah demi langkah, tryout 110 soal 100 menit, rencana belajar 6 minggu, dan catatan kesalahan.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f4ef" id="meta-theme-color">
+  <link rel="icon" href="belajar/favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('cpns-theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.setAttribute('data-theme', 'portfolio-dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="belajar/belajar.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Lewati ke konten</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>CPNS 2026</span>
+        <span class="brand-sub">· Belajar SKD</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#/" data-nav="beranda">Beranda</a>
+        <a href="#/materi" data-nav="materi">Materi</a>
+        <a href="#/tryout" data-nav="tryout">Tryout</a>
+        <a href="#/rencana" data-nav="rencana">Rencana</a>
+        <a href="#/catatan" data-nav="catatan">Catatan</a>
+        <a href="formasi.html">Formasi</a>
+      </nav>
+      <div class="masthead-tools">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Aktifkan tema gelap">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app" tabindex="-1">
+    <div class="wrap page">
+      <p class="loading-note">Memuat ruang belajar…</p>
+      <noscript><p class="loading-note">Ruang belajar ini membutuhkan JavaScript.</p></noscript>
+    </div>
+  </main>
+
+  <div id="live" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <footer class="colophon">
+    <div class="wrap colophon-grid">
+      <div>
+        <p class="colophon-title">Belajar SKD CPNS 2026</p>
+        <p>Ruang latihan pribadi. Progres tersimpan di peramban ini saja. Bukan situs resmi BKN atau Panselnas.</p>
+      </div>
+      <div>
+        <p class="colophon-label">Format SKD 2026</p>
+        <p>110 soal · 100 menit. Passing grade kebutuhan umum TWK 65, TIU 80, TKP 166 (Kepmen PANRB 674/2026).</p>
+      </div>
+      <div>
+        <p class="colophon-label">Tautan resmi</p>
+        <ul class="colophon-links">
+          <li><a href="https://sscasn.bkn.go.id/" target="_blank" rel="noopener noreferrer">Portal SSCASN</a></li>
+          <li><a href="https://www.bkn.go.id/" target="_blank" rel="noopener noreferrer">Badan Kepegawaian Negara</a></li>
+          <li><a href="formasi.html">Visualisasi formasi CPNS 2026</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap colophon-bottom">
+      <p>Soal latihan disusun untuk belajar, bukan bocoran soal asli. Jadwal dan aturan resmi mengikuti pengumuman BKN.</p>
+    </div>
+  </footer>
+
+  <dialog id="confirm" class="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-body" closedby="any">
+    <form method="dialog" class="confirm-form">
+      <h2 id="confirm-title" class="confirm-title"></h2>
+      <p id="confirm-body" class="confirm-body"></p>
+      <div class="confirm-actions">
+        <button class="btn btn-ghost" value="cancel" type="submit" autofocus>Batal</button>
+        <button class="btn btn-primary" value="ok" type="submit" id="confirm-ok">Lanjutkan</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="belajar/data/twk.js"></script>
+  <script src="belajar/data/tiu.js"></script>
+  <script src="belajar/data/tkp.js"></script>
+  <script src="belajar/rencana.js"></script>
+  <script src="belajar/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formasi CPNS 2026 · S-1 Informatika, Bahasa Arab & Statistika — Visualisasi Data</title>
+  <meta name="description" content="Visualisasi formasi CPNS 2026 untuk S-1 Informatika, Bahasa Arab, dan Statistika: filter jurusan, pencarian, grafik, estimasi pelamar per formasi, dan detail syarat.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f3f4ef" id="meta-theme-color">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('cpns-theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (dark) document.documentElement.setAttribute('data-theme', 'portfolio-dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>CPNS 2026</span>
+        <span class="brand-sub">· Belajar SKD</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="./#/">Beranda</a>
+        <a href="./#/materi">Materi</a>
+        <a href="./#/tryout">Tryout</a>
+        <a href="./#/rencana">Rencana</a>
+        <a href="./#/catatan">Catatan</a>
+        <a href="formasi.html" aria-current="page">Formasi</a>
+      </nav>
+      <div class="masthead-tools">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Aktifkan tema gelap">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <h1 id="page-title">Formasi CPNS 2026 untuk <span class="title-em" id="hero-major">S-1 Informatika</span></h1>
+          <p class="lead" id="hero-lead">
+            Dari 28.683 formasi dalam event Seleksi CASN Nasional 2026, tersisa
+            <strong>428 formasi</strong> yang mencantumkan kualifikasi pendidikan persis
+            <span class="mono-inline">S-1 INFORMATIKA</span> untuk formasi UMUM.
+          </p>
+
+          <div class="jurusan-control">
+            <span class="field-label" id="jurusan-label">Jurusan S-1</span>
+            <div class="seg-group" role="group" aria-labelledby="jurusan-label">
+              <button type="button" class="seg-btn" data-jurusan="S-1 INFORMATIKA" aria-pressed="true">S-1 Informatika</button>
+              <button type="button" class="seg-btn" data-jurusan="S-1 BAHASA ARAB" aria-pressed="false">S-1 Bahasa Arab</button>
+              <button type="button" class="seg-btn" data-jurusan="S-1 STATISTIKA" aria-pressed="false">S-1 Statistika</button>
+              <button type="button" class="seg-btn" data-jurusan="__all" aria-pressed="false">Semua</button>
+            </div>
+          </div>
+
+          <p class="deadline">
+            <span class="marker" aria-hidden="true"></span>
+            Pendaftaran ditutup <strong>21 Desember 2026</strong> · SKD 2–21 Februari 2027
+          </p>
+        </div>
+
+        <aside class="summary" aria-label="Ringkasan data">
+          <div class="summary-head">
+            <span>Ringkasan berkas</span>
+            <span class="mono">Data 15–16 Des 2026</span>
+          </div>
+          <dl class="metrics">
+            <div><dt>Formasi</dt><dd id="stat-formasi">428</dd></div>
+            <div><dt>Kursi</dt><dd id="stat-kursi">2.143</dd></div>
+            <div><dt>Instansi</dt><dd id="stat-instansi">14</dd></div>
+            <div><dt>Est. pelamar</dt><dd id="stat-est">≈ 54.734</dd></div>
+            <div><dt>Rasio est.</dt><dd id="stat-rasio">25,5 : 1</dd></div>
+            <div><dt>Jatim · DIY · Jateng</dt><dd id="stat-lokal">60</dd></div>
+          </dl>
+          <p class="summary-note">
+            Estimasi pelamar memakai data BKN per instansi (15 Des 2026) yang
+            dialokasikan proporsional ke kuota formasi — bukan angka resmi per formasi.
+            Formasi LULUSAN TERBAIK, disabilitas, dan Papua tidak termasuk.
+          </p>
+        </aside>
+      </section>
+
+      <section class="section" id="ringkasan" aria-labelledby="sebaran-title">
+        <div class="section-head">
+          <h2 id="sebaran-title">Sebaran formasi</h2>
+          <p class="section-dek">Klik batang untuk memfilter ledger di bawah.</p>
+        </div>
+
+        <div class="charts">
+          <figure class="chart-panel chart-instansi">
+            <figcaption id="cap-instansi">
+              <span>Instansi</span>
+              <span class="chart-toggle" role="group" aria-label="Metrik grafik instansi">
+                <button type="button" class="chart-mode" data-metric="kursi" aria-pressed="true">Kursi</button>
+                <button type="button" class="chart-mode" data-metric="rasio" aria-pressed="false">Rasio instansi</button>
+              </span>
+            </figcaption>
+            <div id="chart-instansi" class="bars" role="group" aria-labelledby="cap-instansi"></div>
+            <p class="chart-note">Mode “Rasio instansi” = pelamar instansi ÷ total kursi instansi (BKN, 15 Des 2026). Batang tetap bisa diklik untuk memfilter.</p>
+          </figure>
+
+          <div class="chart-stack">
+            <figure class="chart-panel">
+              <figcaption id="cap-bidang">
+                <span>Kursi per bidang</span>
+                <span class="mono">2.143 kursi</span>
+              </figcaption>
+              <div id="chart-bidang" class="bars" role="group" aria-labelledby="cap-bidang"></div>
+            </figure>
+
+            <figure class="chart-panel">
+              <figcaption id="cap-syarat">
+                <span>Kursi per syarat tambahan</span>
+                <span class="mono">2.143 kursi</span>
+              </figcaption>
+              <div id="chart-syarat" class="bars" role="group" aria-labelledby="cap-syarat"></div>
+            </figure>
+          </div>
+        </div>
+
+        <p class="chart-status" id="chart-status" hidden></p>
+      </section>
+
+      <section class="section ledger-section" id="ledger" aria-labelledby="ledger-title">
+        <div class="section-head">
+          <h2 id="ledger-title">Ledger formasi</h2>
+          <p class="section-dek">Cari, filter, urutkan, bandingkan estimasi pelamar dengan kuota, lalu buka detail syarat.</p>
+        </div>
+
+        <form class="toolbar" id="filter-form" role="search" aria-label="Filter formasi">
+          <div class="field search-field">
+            <label for="q">Cari formasi</label>
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="q" name="q" type="search" placeholder="Instansi, jabatan, lokasi, bidang…" autocomplete="off" spellcheck="false" aria-describedby="search-hint">
+              <button type="button" id="clear-search" class="clear-btn" aria-label="Hapus pencarian" hidden>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+              </button>
+            </div>
+            <span id="search-hint" class="visually-hidden">Beberapa kata dipisahkan spasi; semua kata harus cocok.</span>
+          </div>
+
+          <div class="filter-grid">
+            <div class="field">
+              <label for="f-instansi">Instansi</label>
+              <div class="select-wrap">
+                <select id="f-instansi" name="instansi">
+                  <option value="">Semua instansi</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-bidang">Bidang</label>
+              <div class="select-wrap">
+                <select id="f-bidang" name="bidang">
+                  <option value="">Semua bidang</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-syarat">Syarat tambahan</label>
+              <div class="select-wrap">
+                <select id="f-syarat" name="syarat">
+                  <option value="">Semua syarat</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-wilayah">Wilayah</label>
+              <div class="select-wrap">
+                <select id="f-wilayah" name="wilayah">
+                  <option value="">Semua wilayah</option>
+                  <option value="__dekat">Jatim · DIY · Jateng (dekat rumah)</option>
+                  <option value="Jawa Timur">Jawa Timur</option>
+                  <option value="DI Yogyakarta">DI Yogyakarta</option>
+                  <option value="Jawa Tengah">Jawa Tengah</option>
+                  <option value="Jawa Barat">Jawa Barat</option>
+                  <option value="Jakarta / Pusat">Jakarta / Pusat</option>
+                  <option value="Luar Jawa">Luar Jawa</option>
+                  <option value="Tidak dirinci">Tidak dirinci</option>
+                </select>
+                <svg class="select-chevron" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="quick-row">
+            <span class="field-label" id="quick-label">Filter cepat</span>
+            <div class="quick-chips" role="group" aria-labelledby="quick-label">
+              <button type="button" class="chip-btn" data-quick="dekat" aria-pressed="false">Dekat rumah · 60</button>
+              <button type="button" class="chip-btn" data-quick="ti" aria-pressed="false">TI &amp; Siber</button>
+              <button type="button" class="chip-btn" data-quick="standar" aria-pressed="false">Syarat standar</button>
+              <button type="button" class="chip-btn" data-quick="besar" aria-pressed="false">Kursi ≥ 50</button>
+            </div>
+            <button type="button" id="reset-filters" class="btn btn-ghost">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+              Reset filter
+            </button>
+          </div>
+
+          <div class="active-filters" id="active-filters" role="group" aria-label="Filter aktif" hidden></div>
+        </form>
+
+        <div class="results-meta">
+          <p id="result-count" class="result-count">Hasil filter: <strong>428</strong> formasi · <strong>2.143</strong> kursi</p>
+          <button type="button" id="export-csv" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+            Ekspor CSV
+          </button>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">Tidak ada formasi yang cocok</p>
+          <p>Coba longgarkan kata kunci atau hapus salah satu filter.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset">Reset semua filter</button>
+        </div>
+
+        <noscript>
+          <p class="noscript-note">Aktifkan JavaScript untuk memuat grafik dan ledger formasi.</p>
+        </noscript>
+
+        <div class="table-outer">
+          <div class="table-shell" id="table-shell" role="region" aria-labelledby="table-caption">
+            <table id="results-table">
+              <caption id="table-caption" class="visually-hidden">Daftar formasi CPNS 2026 yang menerima kualifikasi S-1 Informatika</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-col="instansi">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="instansi" aria-description="Sortable">
+                      Instansi / Jabatan
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" data-col="bidang">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="bidang" aria-description="Sortable">
+                      Bidang
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" data-col="jumlah" aria-sort="descending">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="jumlah" aria-description="Sortable">
+                      Kursi
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" data-col="est">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="est" aria-description="Sortable">
+                      Est. pelamar
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" data-col="wilayah">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="wilayah" aria-description="Sortable">
+                      Wilayah
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" data-col="syarat">
+                    <button type="button" class="sort-btn" commandfor="results-table" command="--sort" data-sort="syarat" aria-description="Sortable">
+                      Syarat tambahan
+                      <svg class="sort-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                    </button>
+                  </th>
+                  <th scope="col" class="th-action"><span class="visually-hidden">Aksi</span></th>
+                </tr>
+              </thead>
+              <tbody id="results-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <nav class="pagination" id="pagination" aria-label="Navigasi halaman hasil" hidden>
+          <p class="pagination-status" id="pagination-status"></p>
+          <div class="pagination-actions">
+            <button type="button" class="btn btn-outline" id="page-prev">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+              Sebelumnya
+            </button>
+            <button type="button" class="btn btn-outline" id="page-next">
+              Berikutnya
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </nav>
+
+        <details class="aside-note">
+          <summary>Catatan &amp; cara menghitung estimasi</summary>
+          <div class="aside-body">
+            <p>
+              <strong>Cakupan:</strong> formasi UMUM jenjang S-1/Sarjana dengan token pendidikan
+              persis <span class="mono-inline">S-1 INFORMATIKA</span>,
+              <span class="mono-inline">S-1 BAHASA ARAB</span>, atau
+              <span class="mono-inline">S-1 STATISTIKA</span> (usia 18–35; sebagian formasi
+              18–28). Formasi LULUSAN TERBAIK, penyandang disabilitas, dan putra/putri Papua
+              tidak termasuk.
+            </p>
+            <p>
+              <strong>Estimasi pelamar:</strong> BKN tidak merilis jumlah pelamar per formasi
+              selama pendaftaran — hanya per instansi. Angka per formasi dihitung dengan
+              mengalokasikan pelamar instansi secara proporsional terhadap kuota:
+              <span class="mono-inline">pelamar instansi × (kuota formasi ÷ total kuota instansi)</span>.
+              Formasi favorit bisa lebih padat dari estimasi, formasi daerah bisa lebih longgar.
+            </p>
+            <p>
+              <strong>Nama prodi harus persis.</strong> Varian seperti S-1 Pendidikan Bahasa Arab,
+              S-1 Sastra Arab, S-1 Statistika Terapan, atau S-1 Teknik Informatika tidak otomatis
+              dihitung; risiko kesesuaian tetap ditentukan verifikator instansi.
+            </p>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap colophon-grid">
+      <div>
+        <p class="colophon-title">Formasi CPNS 2026 · S-1 Informatika</p>
+        <p>Alat bantu lokal untuk membaca data formasi. Bukan situs resmi BKN atau SSCASN.</p>
+      </div>
+      <div>
+        <p class="colophon-label">Sumber data</p>
+        <p>Formasi: API daftar formasi SSCASN/BKN, event Seleksi CASN Nasional 2026 (diambil 16 Des 2026). Pelamar &amp; submit: rilis BKN per 15 Des 2026, 15.00 WIB — 1.653.481 pelamar, 861.931 submit.</p>
+      </div>
+      <div>
+        <p class="colophon-label">Tautan resmi</p>
+        <ul class="colophon-links">
+          <li><a href="https://sscasn.bkn.go.id/daftar-formasi/" target="_blank" rel="noopener noreferrer">Daftar formasi SSCASN</a></li>
+          <li><a href="https://www.bkn.go.id/" target="_blank" rel="noopener noreferrer">Badan Kepegawaian Negara</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap colophon-bottom">
+      <p>Data dapat berubah; verifikasi syarat akhir di pengumuman resmi masing-masing instansi.</p>
+    </div>
+  </footer>
+
+  <p class="visually-hidden" id="live-status" role="status" aria-live="polite" aria-atomic="true"></p>
+
+  <dialog id="detail-dialog" aria-labelledby="detail-title" closedby="any">
+    <div class="dialog-head">
+      <div>
+        <p class="dialog-instansi" id="detail-instansi"></p>
+        <h1 class="dialog-title" id="detail-title"></h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="icon-btn dialog-close" aria-label="Tutup detail" autofocus>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </form>
+    </div>
+    <div class="dialog-scroll">
+      <dl class="dialog-meta" id="detail-meta"></dl>
+      <p class="dialog-note" id="detail-estimate-note"></p>
+
+      <section class="dialog-section" aria-labelledby="detail-lokasi-label">
+        <h2 class="dialog-label" id="detail-lokasi-label">Lokasi formasi</h2>
+        <p class="dialog-text" id="detail-lokasi"></p>
+      </section>
+
+      <section class="dialog-section" aria-labelledby="detail-syarat-label">
+        <h2 class="dialog-label" id="detail-syarat-label">Syarat khusus formasi ini</h2>
+        <div id="detail-extra"></div>
+      </section>
+
+      <section class="dialog-section" aria-labelledby="detail-standar-label">
+        <h2 class="dialog-label" id="detail-standar-label">Syarat standar (berlaku umum)</h2>
+        <ul class="dialog-list" id="detail-standar"></ul>
+      </section>
+
+      <section class="dialog-section" id="detail-job-section" aria-labelledby="detail-job-label">
+        <h2 class="dialog-label" id="detail-job-label">Deskripsi tugas</h2>
+        <p class="dialog-text" id="detail-job"></p>
+      </section>
+
+      <section class="dialog-section" aria-labelledby="detail-pendidikan-label">
+        <h2 class="dialog-label" id="detail-pendidikan-label">Pendidikan yang diterima</h2>
+        <ul class="pend-list" id="detail-pendidikan"></ul>
+      </section>
+
+      <div class="dialog-foot">
+        <p class="dialog-source">Sumber: API SSCASN/BKN · 16 Desember 2026. Verifikasi di pengumuman resmi instansi.</p>
+        <form method="dialog">
+          <button type="submit" class="btn btn-outline">Tutup</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="formasi-data.js"></script>
+  <script src="formasi.js"></script>
+</body>
+</html>
