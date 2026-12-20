@@ -354,6 +354,286 @@ window.SKD.tes.TKP = {
             "C (2): Mencari pembenaran dan menolak perbaikan.",
             "A (1): Defensif dan meremehkan suara publik."
           ]
+        },
+        {
+          "id": "tkp-pelayanan-publik-10",
+          "level": "mudah",
+          "tanya": "Seorang pemohon tunarungu datang ke loket Anda dan berusaha menjelaskan keperluannya dengan gerakan tangan. Antrean di belakangnya cukup panjang. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengangguk-angguk agar ia segera pergi, lalu melayani pemohon lain yang menunggu di belakangnya.",
+            "Memintanya datang kembali bersama pendamping keluarga yang dapat menjadi penerjemah baginya.",
+            "Berbicara lebih keras sambil menunjuk-nunjuk formulir agar ia cepat memahami maksud Anda.",
+            "Mencoba berkomunikasi dengan bahasa isyarat sederhana, lalu meminta bantuan rekan yang menguasai bahasa isyarat.",
+            "Mengajaknya berkomunikasi tertulis sederhana, memastikan keperluannya dipahami, lalu melayaninya sesuai prosedur."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: pemohon penyandang disabilitas pendengaran membutuhkan cara komunikasi yang aksesibel. Skor tertinggi untuk layanan yang menyesuaikan cara komunikasi tanpa mengabaikan antrean.",
+            "E (5): Komunikasi tertulis yang sederhana dan memastikan keperluan dipahami adalah cara paling andal, sekaligus tetap melayani sesuai prosedur.",
+            "D (4): Sudah berupaya berkomunikasi, tetapi bergantung pada bahasa isyarat sederhana dan bantuan rekan, sehingga belum tentu berhasil.",
+            "C (3): Berbicara lebih keras tidak membantu tunarungu karena ia tidak mendengar suara Anda.",
+            "B (2): Melempar beban komunikasi kepada pemohon, padahal layanan publik perlu menyesuaikan diri.",
+            "A (1): Mengabaikan pemohon dan mencederai haknya atas layanan."
+          ],
+          "trik": "Disabilitas pendengaran: ubah cara berkomunikasi, bukan menyuruh pemohon menyesuaikan diri."
+        },
+        {
+          "id": "tkp-pelayanan-publik-11",
+          "level": "sedang",
+          "tanya": "Aplikasi layanan daring instansi Anda sering gagal saat jam sibuk. Beberapa warga di loket mengeluh karena berkas yang sudah mereka unggah tidak tersimpan sehingga harus mengulang. Sikap Anda adalah ....",
+          "opsi": [
+            "Meminta maaf, membantu warga mengunggah ulang berkas, dan segera melaporkan gangguan kepada tim pengelola aplikasi.",
+            "Menyarankan warga menunggu di ruang tunggu sampai aplikasi kembali normal tanpa memberi batas waktu yang jelas.",
+            "Mencatat keluhan warga, melaporkan gangguan kepada tim pengelola, lalu meminta warga kembali besok.",
+            "Menjelaskan bahwa gangguan aplikasi bukan tanggung jawab petugas loket sehingga warga harus mengadu kepada pengelola.",
+            "Membantu warga mengunggah ulang berkas dan meminta mereka bersabar karena aplikasi sering bermasalah."
+          ],
+          "skor": [
+            5,
+            2,
+            3,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: gangguan layanan daring di jam sibuk. Petugas ideal menangani dampak bagi warga saat itu juga sekaligus melaporkan akar masalahnya.",
+            "A (5): Menangani langsung kebutuhan warga dan melaporkan gangguan agar tidak berulang.",
+            "E (4): Membantu warga, tetapi pasrah pada masalah berulang tanpa melaporkannya.",
+            "C (3): Melaporkan gangguan, tetapi tidak membantu warga yang berkasnya hilang dan menyuruhnya kembali.",
+            "B (2): Pasif dan memberi kepastian yang tidak jelas kepada warga.",
+            "D (1): Melempar tanggung jawab dan tidak melayani warga."
+          ],
+          "trik": "Keluhan layanan daring: tangani warga sekarang, laporkan gangguannya."
+        },
+        {
+          "id": "tkp-pelayanan-publik-12",
+          "level": "sedang",
+          "tanya": "Seorang warga datang dari luar kota membawa berkas sesuai informasi di situs web instansi Anda. Ternyata persyaratan di situs itu sudah tidak berlaku, dan warga merasa dirugikan. Sikap Anda adalah ....",
+          "opsi": [
+            "Menjelaskan bahwa situs web dikelola bagian lain sehingga kekeliruan informasi itu bukan wewenang Anda.",
+            "Meminta maaf, menjelaskan syarat terbaru, membantu kekurangan berkas, lalu melaporkan situs keliru kepada pengelola.",
+            "Meminta maaf, menjelaskan persyaratan terbaru, dan membantu warga melengkapi berkas tanpa melaporkan situs keliru.",
+            "Menerima berkasnya sesuai persyaratan lama karena kesalahan informasi memang berasal dari instansi Anda.",
+            "Meminta maaf dan menyarankan warga menulis pengaduan agar situs keliru segera diperbaiki pengelola."
+          ],
+          "skor": [
+            1,
+            5,
+            4,
+            2,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: warga dirugikan oleh informasi resmi yang tidak mutakhir. Skor tertinggi menggabungkan permintaan maaf, solusi langsung, dan perbaikan sumber masalah.",
+            "B (5): Menyelesaikan dampak bagi warga sekaligus mencegah warga lain tertipu informasi yang sama.",
+            "C (4): Sudah melayani warga dengan benar, tetapi membiarkan situs tetap keliru.",
+            "E (3): Menitipkan perbaikan kepada pengaduan warga, padahal petugas mengetahui kesalahannya.",
+            "D (2): Melanggar prosedur demi menutupi kesalahan instansi.",
+            "A (1): Melempar tanggung jawab dan tidak memberi solusi kepada warga yang dirugikan."
+          ],
+          "trik": "Informasi resmi keliru: minta maaf, layani sekarang, laporkan agar diperbaiki."
+        },
+        {
+          "id": "tkp-pelayanan-publik-13",
+          "level": "sulit",
+          "tanya": "Seorang warga meminta Anda menunjukkan data kependudukan tetangganya dengan alasan ada urusan keluarga yang mendesak. Ia berjanji tidak akan menyebarkan data itu. Sikap Anda adalah ....",
+          "opsi": [
+            "Menolak dengan sopan, menjelaskan bahwa data itu dilindungi ketentuan, lalu menunjukkan prosedur resmi bagi yang berhak.",
+            "Menolak dengan sopan dan menyarankan ia meminta data itu langsung kepada tetangganya.",
+            "Menunjukkan seluruh data yang diminta karena ia berjanji tidak akan menyebarkannya kepada siapa pun.",
+            "Menunjukkan sebagian data, misalnya alamat rumah saja, agar urusan keluarga itu cepat selesai.",
+            "Menolak dengan sopan, menjelaskan aturannya, lalu membantu menghubungkannya dengan tetangga melalui pengurus lingkungan."
+          ],
+          "skor": [
+            5,
+            3,
+            1,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: permintaan data pribadi orang lain tanpa dasar berhak. Kerahasiaan data tetap berlaku meski ada janji lisan.",
+            "A (5): Menolak dengan sopan dan menunjukkan jalur resmi yang sah.",
+            "E (4): Menolak dan membantu menjembatani komunikasi, tetapi melibatkan pengurus lingkungan tanpa kepastian dasar kewenangannya.",
+            "B (3): Menolak dengan benar, tetapi tidak menjelaskan dasar ketentuan dan jalur resmi yang dapat ditempuh.",
+            "D (2): Membocorkan sebagian data pribadi tetap merupakan pelanggaran.",
+            "C (1): Memberikan data pribadi hanya karena janji lisan sangat berisiko dan melanggar ketentuan."
+          ],
+          "trik": "Data pribadi tidak dibagikan karena janji lisan; tolak sopan dan tunjukkan jalur resmi."
+        },
+        {
+          "id": "tkp-pelayanan-publik-14",
+          "level": "mudah",
+          "tanya": "Seorang warga lansia di loket Anda hanya dapat berkomunikasi dalam bahasa daerah yang kurang Anda kuasai. Rekan Anda di sebelah juga tidak memahaminya. Sikap Anda adalah ....",
+          "opsi": [
+            "Meminta warga menunggu sampai ada petugas lain yang dapat berbahasa daerah tersebut datang ke loket.",
+            "Meminta warga datang kembali bersama keluarganya yang dapat membantu berkomunikasi dalam bahasa Indonesia.",
+            "Menggunakan kata sederhana, bahasa tubuh, dan contoh tertulis, lalu meminta bantuan rekan yang paham bahasa daerah.",
+            "Menjelaskan ulang dengan suara lebih keras dan lebih cepat agar ia segera mengerti maksud Anda.",
+            "Mencoba beberapa kata daerah yang Anda ketahui, lalu meminta warga mengulang keperluannya secara perlahan dan sabar."
+          ],
+          "skor": [
+            3,
+            2,
+            5,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: hambatan bahasa pada pengguna layanan lansia. Petugas perlu menyesuaikan cara komunikasi dan memanfaatkan sumber daya yang ada.",
+            "C (5): Menggabungkan penyederhanaan bahasa, contoh tertulis, dan bantuan rekan yang paham bahasa daerah.",
+            "E (4): Sudah berupaya dengan bahasa daerah yang dikuasai, tetapi belum memastikan keperluan warga dipahami.",
+            "A (3): Menunggu petugas lain bisa membantu, tetapi membuat warga menunggu tanpa kepastian.",
+            "B (2): Melempar tanggung jawab kepada keluarga pemohon.",
+            "D (1): Suara lebih keras dan cepat justru menyulitkan komunikasi."
+          ],
+          "trik": "Hambatan bahasa: sederhanakan cara Anda, bukan menyalahkan pemohon."
+        },
+        {
+          "id": "tkp-pelayanan-publik-15",
+          "level": "sedang",
+          "tanya": "Seorang warga korban banjir datang mengurus layanan administrasi, tetapi dokumen persyaratannya hanyut saat banjir. Warga tampak panik karena membutuhkannya segera. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyarankan warga mengurus surat keterangan kehilangan dari kepolisian lebih dahulu, lalu kembali ke loket.",
+            "Menolak berkasnya karena persyaratan tidak lengkap dan meminta ia kembali setelah dokumen lengkap.",
+            "Meminta maaf, menjelaskan ketentuan penggantian dokumen, dan mencatat kontak warga agar dapat dihubungi setelah data terverifikasi.",
+            "Menjelaskan ketentuan, memeriksa data warga di sistem kependudukan, lalu berkoordinasi dengan instansi terkait untuk verifikasi.",
+            "Menerima berkas tanpa dokumen apa pun karena kondisi warga sedang tertimpa musibah banjir."
+          ],
+          "skor": [
+            3,
+            2,
+            4,
+            5,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: warga rentan kehilangan dokumen. Layanan harus tetap prosedural, tetapi proaktif mencari jalan verifikasi.",
+            "D (5): Memanfaatkan data yang tersedia dan koordinasi lintas instansi untuk memulihkan persyaratan tanpa membebani warga.",
+            "C (4): Menjelaskan jalur resmi dan berjanji menghubungi kembali; masih menunggu proses tanpa inisiatif verifikasi.",
+            "A (3): Memberi langkah awal yang benar, tetapi warga harus mengurus sendiri tanpa bantuan koordinasi.",
+            "B (2): Pasif dan tidak memberi jalan keluar.",
+            "E (1): Melanggar prosedur karena melewatkan verifikasi dokumen yang wajib."
+          ],
+          "trik": "Musibah + dokumen hilang: tetap prosedural, cari verifikasi pengganti secara proaktif."
+        },
+        {
+          "id": "tkp-pelayanan-publik-16",
+          "level": "sulit",
+          "tanya": "Antrean di kantor Anda sangat panjang. Anda melihat seorang rekan petugas loket justru sibuk bermain ponsel dan beberapa kali mengabaikan warga yang menunggu di mejanya. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkannya karena itu bukan meja layanan Anda dan bukan tugas Anda menegurnya.",
+            "Menegurnya di depan warga agar ia malu dan segera melayani antrean yang menumpuk di mejanya.",
+            "Membantu melayani warga di mejanya sambil menegurnya secara santun di depan warga, lalu mengingatkan atasan setelah selesai.",
+            "Menegurnya secara pribadi dengan santun, mengingatkan tanggung jawab, dan menawarkan bantuan agar antrean terurai.",
+            "Melaporkan perilakunya langsung kepada atasan tanpa berbicara atau menegurnya lebih dahulu."
+          ],
+          "skor": [
+            1,
+            2,
+            4,
+            5,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: rekan melanggar etika layanan di depan warga. Skor tertinggi menegur tanpa mempermalukan sekaligus memastikan warga tetap terlayani.",
+            "D (5): Teguran pribadi yang santun, solusi langsung untuk antrean, dan menjaga martabat rekan.",
+            "C (4): Warga terbantu dan rekan ditegur, tetapi teguran di depan warga berpotensi mempermalukannya.",
+            "E (3): Eskalasi ke atasan sah, tetapi tanpa upaya menegur lebih dulu dan warga tetap belum terlayani.",
+            "B (2): Mempermalukan rekan di depan warga memperburuk suasana kerja.",
+            "A (1): Membiarkan pelanggaran layanan yang merugikan publik."
+          ],
+          "trik": "Rekan lalai: tegur pribadi, layani warga, eskalasi bila perlu."
+        },
+        {
+          "id": "tkp-pelayanan-publik-17",
+          "level": "mudah",
+          "tanya": "Seorang warga mengulang pertanyaan yang sama untuk kelima kalinya tentang berkas yang perlu ia siapkan. Ia tampak khawatir salah membawa dokumen. Sikap Anda adalah ....",
+          "opsi": [
+            "Menjawab lagi dengan singkat karena pertanyaan yang sama sudah dijawab berulang kali di loket.",
+            "Menjawab dengan sabar, lalu menuliskan daftar persyaratan di kertas agar bisa ia bawa pulang.",
+            "Memberikan brosur persyaratan dan memintanya membaca sendiri agar tidak perlu bertanya lagi.",
+            "Menjawab sekali lagi dengan nada kesal agar ia berhenti mengulang pertanyaan yang sama.",
+            "Menjawab dengan sabar dan meminta ia mengulangi daftar persyaratan agar yakin sudah paham."
+          ],
+          "skor": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: pengguna layanan cemas dan butuh kepastian. Skor tertinggi memberi jawaban sabar plus bantuan pengingat tertulis.",
+            "B (5): Sabar dan solutif; daftar tertulis mengurangi kekhawatiran warga.",
+            "E (4): Sabar dan memastikan pemahaman, tetapi tanpa pengingat tertulis yang bisa dibawa pulang.",
+            "C (3): Brosur membantu, tetapi terkesan melepas warga membaca sendiri.",
+            "A (2): Menjawab tanpa empati pada kekhawatiran warga.",
+            "D (1): Nada kesal merusak kualitas layanan."
+          ],
+          "trik": "Warga cemas bertanya berulang: sabar + beri pegangan tertulis."
+        },
+        {
+          "id": "tkp-pelayanan-publik-18",
+          "level": "sedang",
+          "tanya": "Seorang warga mengunggah keluhan di media sosial tentang pelayanan lambat di kantor Anda. Unggahan itu sudah banyak dibagikan dan sebagian isinya tidak sesuai dengan kejadian sebenarnya. Sikap Anda adalah ....",
+          "opsi": [
+            "Membalas unggahan itu dengan menunjukkan bukti bahwa keluhannya tidak benar dan memintanya menghapus unggahan tersebut.",
+            "Mengabaikannya karena unggahan di media sosial dianggap bukan saluran pengaduan resmi instansi.",
+            "Melaporkan unggahan itu kepada atasan dan bagian humas agar ditangani sesuai prosedur komunikasi publik.",
+            "Meminta maaf secara umum di kolom komentar dan berjanji memperbaiki layanan tanpa memeriksa kebenaran faktanya.",
+            "Memeriksa kebenaran keluhan, menanggapi dengan sopan, menjelaskan fakta, dan menindaklanjuti perbaikan yang diperlukan."
+          ],
+          "skor": [
+            2,
+            1,
+            4,
+            3,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: keluhan publik yang sebagian tidak akurat. Respons ideal memverifikasi fakta, tetap sopan, dan berorientasi perbaikan.",
+            "E (5): Verifikasi, tanggapan sopan berbasis fakta, dan perbaikan nyata.",
+            "C (4): Eskalasi ke atasan dan humas sesuai jalur komunikasi publik, tetapi tanpa inisiatif menangani substansi keluhan.",
+            "D (3): Responsif, tetapi meminta maaf tanpa verifikasi berisiko membenarkan informasi yang keliru.",
+            "A (2): Reaksi defensif di ruang publik memicu konflik.",
+            "B (1): Mengabaikan kritik publik dan menutup diri dari masukan."
+          ],
+          "trik": "Keluhan viral: cek fakta dulu, tanggapi sopan, perbaiki yang memang perlu."
+        },
+        {
+          "id": "tkp-pelayanan-publik-19",
+          "level": "sedang",
+          "tanya": "Seorang pemohon harus mengurus izin yang mensyaratkan rekomendasi dari dinas lain. Ia mengeluh sudah bolak-balik dua kali karena informasi dari kedua kantor berbeda. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyarankan pemohon mengikuti saja petunjuk dinas lain karena rekomendasi diterbitkan oleh dinas tersebut.",
+            "Menjelaskan alur menurut kantor Anda dan meminta pemohon menanyakan sisanya langsung ke dinas lain.",
+            "Menghubungi pejabat berwenang di dinas lain untuk menyepakati alur dan syarat, lalu memberi kepastian kepada pemohon.",
+            "Mencatat keluhan pemohon dan melaporkannya kepada atasan agar diteruskan kepada dinas lain.",
+            "Menghubungi dinas lain, mengonfirmasi syaratnya, lalu menjelaskan kepada pemohon langkah yang harus ditempuhnya secara rinci."
+          ],
+          "skor": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: informasi lintas instansi yang tidak sinkron membuat warga bolak-balik. Skor tertinggi menyelesaikan akar masalah koordinasi.",
+            "C (5): Mengoordinasikan kesepakatan alur dengan dinas lain dan memberi kepastian kepada warga.",
+            "E (4): Mengonfirmasi syarat ke dinas lain sudah membantu, tetapi belum menyepakati alur agar tidak terulang.",
+            "D (3): Melaporkan keluhan hanya meneruskan masalah tanpa penyelesaian segera bagi pemohon.",
+            "B (2): Menjelaskan separuh alur dan melempar sisanya kepada pemohon.",
+            "A (1): Melempar tanggung jawab sepenuhnya kepada pemohon dan dinas lain."
+          ],
+          "trik": "Warga bolak-balik antarinstansi: yang perlu dikoordinasikan adalah alurnya, bukan pemohonnya."
         }
       ]
     },
@@ -683,6 +963,286 @@ window.SKD.tes.TKP = {
             "A (2): Motivasi formalitas.",
             "D (1): Tidak serius dan tidak menghargai penyelenggara maupun peserta lain."
           ]
+        },
+        {
+          "id": "tkp-jejaring-kerja-10",
+          "level": "mudah",
+          "tanya": "Anda ditugaskan mewakili kantor dalam rapat koordinasi mingguan bersama beberapa instansi. Anda baru pertama kali hadir di forum itu. Sikap Anda adalah ....",
+          "opsi": [
+            "Diam saja selama rapat agar tidak salah bicara di hadapan perwakilan instansi lain.",
+            "Memperkenalkan diri, mencatat kontak tiap instansi, dan aktif menanggapi satu topik sesuai kewenangan kantor.",
+            "Mengikuti rapat sampai selesai, lalu langsung pulang tanpa berkenalan dengan peserta lain.",
+            "Mengobrol hanya dengan rekan satu kantor selama rapat berlangsung sehingga tidak mengenal peserta lain.",
+            "Memperkenalkan diri kepada peserta lain dan mencatat kontak narahubung masing-masing instansi yang hadir di forum."
+          ],
+          "skor": [
+            3,
+            5,
+            1,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: membangun jejaring lintas instansi dalam forum resmi. Skor tertinggi menggabungkan perkenalan, pengumpulan kontak, dan kontribusi substantif.",
+            "B (5): Aktif membangun relasi sekaligus berkontribusi sesuai kewenangan.",
+            "E (4): Proaktif berkenalan dan mencatat kontak, tetapi belum memberi kontribusi dalam rapat.",
+            "A (3): Menahan diri berlebihan sehingga peran kantor tidak tersampaikan.",
+            "D (2): Membatasi pergaulan hanya pada lingkaran sendiri.",
+            "C (1): Tidak membangun relasi maupun kontribusi."
+          ],
+          "trik": "Forum lintas instansi: kenalan, kumpulkan kontak, dan tunjukkan peran kantor."
+        },
+        {
+          "id": "tkp-jejaring-kerja-11",
+          "level": "sedang",
+          "tanya": "Kantor Anda akan mengadakan program pelatihan bagi masyarakat. Anda diminta mencari narasumber dari perguruan tinggi, tetapi belum mengenal siapa pun di sana. Sikap Anda adalah ....",
+          "opsi": [
+            "Menunggu atasan menghubungi perguruan tinggi karena Anda belum memiliki kenalan di sana.",
+            "Meminta teman yang kuliah di sana mencarikan narasumber tanpa melalui jalur resmi lembaga.",
+            "Menghubungi perguruan tinggi melalui surel resmi, menjelaskan kebutuhan, dan meminta rekomendasi narasumber.",
+            "Mencari daftar dosen di situs perguruan tinggi, lalu menghubungi salah satunya secara pribadi untuk meminta kesediaan.",
+            "Menyebarkan informasi kebutuhan narasumber di media sosial agar ada dosen yang berminat menghubungi kantor."
+          ],
+          "skor": [
+            3,
+            2,
+            5,
+            4,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: membangun kerja sama baru dengan lembaga yang belum dikenal. Jalur resmi yang jelas adalah langkah terbaik.",
+            "C (5): Menghubungi melalui jalur resmi, menjelaskan kebutuhan, dan meminta rekomendasi yang sesuai.",
+            "D (4): Proaktif mencari informasi sendiri, tetapi menghubungi secara pribadi tanpa jalur resmi lembaga.",
+            "A (3): Pasif dan menunggu atasan.",
+            "B (2): Memanfaatkan kenalan tanpa jalur resmi kurang tepat untuk kerja sama lembaga.",
+            "E (1): Menebar informasi di media sosial tidak menjamin narasumber yang kredibel dan sesuai kebutuhan."
+          ],
+          "trik": "Kerja sama baru: gunakan jalur resmi dan jelaskan kebutuhan dengan jelas."
+        },
+        {
+          "id": "tkp-jejaring-kerja-12",
+          "level": "mudah",
+          "tanya": "Anda ditunjuk menjadi penghubung kantor dengan kelurahan untuk program bersama. Anda belum mengenal aparat kelurahan di sana. Sikap Anda adalah ....",
+          "opsi": [
+            "Mendatangi kantor kelurahan, memperkenalkan diri, menjelaskan program, dan menyepakati mekanisme komunikasi.",
+            "Mengirim surat resmi lalu menunggu balasan tanpa menindaklanjuti atau memastikan penerimaannya.",
+            "Meminta warga yang Anda kenal di kelurahan itu menyampaikan program kepada aparat setempat.",
+            "Menunggu lurah atau aparat kelurahan menghubungi kantor Anda lebih dahulu untuk membahas program.",
+            "Menelepon kantor kelurahan untuk menyampaikan program, lalu berharap aparat menghubungi kembali bila diperlukan."
+          ],
+          "skor": [
+            5,
+            3,
+            2,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: membangun jalur koordinasi dengan mitra baru di tingkat kelurahan. Kunjungan dan kesepakatan mekanisme komunikasi adalah langkah terbaik.",
+            "A (5): Proaktif berkenalan, menjelaskan program, dan menyepakati cara berkomunikasi.",
+            "E (4): Sudah menghubungi, tetapi satu arah dan tanpa kepastian tindak lanjut.",
+            "B (3): Jalur resmi benar, tetapi pasif menunggu balasan.",
+            "C (2): Menitipkan pesan lewat pihak lain tanpa jalur resmi.",
+            "D (1): Pasif dan menunggu mitra bergerak lebih dulu."
+          ],
+          "trik": "Mitra baru: datang, kenalan, jelaskan program, sepakati cara komunikasi."
+        },
+        {
+          "id": "tkp-jejaring-kerja-13",
+          "level": "sulit",
+          "tanya": "Rekan dari instansi mitra meminta Anda mengutamakan permintaan datanya karena ia mengaku dekat dengan atasan Anda, padahal permintaan dari instansi lain sudah lebih dulu masuk. Sikap Anda adalah ....",
+          "opsi": [
+            "Mendahulukan permintaannya karena merasa tidak enak kepada mitra yang dekat dengan atasan.",
+            "Menolak permintaannya dan melaporkan upaya penyerobotan antrean itu kepada atasan tanpa berbicara dulu.",
+            "Memproses kedua permintaan bersamaan karena keduanya sama-sama layanan untuk instansi mitra.",
+            "Menjelaskan aturan antrean, memproses sesuai urutan, dan memenuhi tenggatnya tanpa menyerobot permintaan lain.",
+            "Menyarankan ia menghubungi atasan Anda langsung untuk meminta izin percepatan, lalu menunggu keputusan atasan."
+          ],
+          "skor": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: relasi pribadi dipakai untuk menyerobot antrean layanan. Prinsipnya adil dan tetap komunikatif.",
+            "D (5): Menjelaskan aturan antrean, tetap memproses sesuai urutan, dan mencari cara memenuhi tenggat tanpa merugikan pihak lain.",
+            "E (4): Melempar keputusan kepada atasan memang menjaga prosedur, tetapi tidak menyelesaikan antrean secara langsung.",
+            "B (3): Menolak dengan benar, tetapi melaporkan tanpa berkomunikasi lebih dulu terkesan menghakimi.",
+            "C (2): Memproses bersamaan tanpa memperhatikan urutan yang sudah ada berpotensi merugikan pemohon lain.",
+            "A (1): Melanggar prinsip keadilan karena kedekatan pribadi."
+          ],
+          "trik": "Kedekatan pribadi tidak mengubah urutan layanan; jelaskan aturan dengan santun."
+        },
+        {
+          "id": "tkp-jejaring-kerja-14",
+          "level": "sedang",
+          "tanya": "Anda menghadiri acara silaturahmi bersama perwakilan berbagai instansi. Seorang pejabat dari instansi yang selama ini sulit diajak koordinasi ikut hadir. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkannya karena acara ini bersifat santai dan tidak tepat membahas pekerjaan saat itu.",
+            "Menyapa dan memperkenalkan diri, lalu meminta waktu singkat untuk menyampaikan kendala koordinasi yang selama ini terjadi.",
+            "Menyampaikan keluhan tentang kinerja instansinya di depan peserta lain agar ia mendengar langsung.",
+            "Menyapa sekadar basa-basi, lalu menghindarinya agar tidak terkesan memanfaatkan acara santai.",
+            "Menyapa, memperkenalkan diri, lalu memanfaatkan kesempatan untuk menyepakati tindak lanjut koordinasi setelah acara."
+          ],
+          "skor": [
+            2,
+            4,
+            1,
+            3,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: peluang membangun relasi dengan mitra yang sulit diajak koordinasi. Skor tertinggi memanfaatkannya secara santun dan berorientasi tindak lanjut.",
+            "E (5): Menyapa, berkenalan, dan menyepakati tindak lanjut tanpa mengganggu suasana acara.",
+            "B (4): Proaktif menyampaikan kendala, tetapi langsung membahas masalah di acara santai kurang pas.",
+            "D (3): Sopan, tetapi melewatkan peluang perbaikan koordinasi.",
+            "A (2): Terlalu menjaga jarak sehingga peluang kerja sama terbuang.",
+            "C (1): Menyindir di depan orang banyak merusak hubungan kerja."
+          ],
+          "trik": "Acara santai: gunakan untuk membangun relasi dan kesepakatan tindak lanjut, bukan menyindir."
+        },
+        {
+          "id": "tkp-jejaring-kerja-15",
+          "level": "mudah",
+          "tanya": "Dua instansi mitra membutuhkan data yang saling melengkapi, tetapi keduanya belum saling mengenal. Anda mengenal narahubung di kedua instansi tersebut. Sikap Anda adalah ....",
+          "opsi": [
+            "Mempertemukan kedua instansi melalui jalur resmi, menjelaskan kebutuhannya, dan memfasilitasi pertemuan awal.",
+            "Memberikan kontak kedua narahubung, lalu membiarkan mereka menghubungi dan mengatur jadwal pertemuan sendiri.",
+            "Menyampaikan kepada salah satu instansi bahwa instansi lain memiliki data yang mereka butuhkan.",
+            "Tidak ikut campur karena pertukaran data antinstansi dianggap bukan kewenangan Anda.",
+            "Membagikan data yang Anda pegang langsung kepada kedua instansi tanpa sepengetahuan pemilik data."
+          ],
+          "skor": [
+            5,
+            4,
+            3,
+            2,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: menjembatani dua mitra yang saling membutuhkan. Skor tertinggi mampu menyatukan kepentingan keduanya secara resmi.",
+            "A (5): Mempertemukan melalui jalur resmi, menjelaskan kebutuhan, dan memfasilitasi pertemuan awal.",
+            "B (4): Memberikan kontak membantu, tetapi tanpa memfasilitasi pertemuan awal koordinasi bisa tidak berlanjut.",
+            "C (3): Menyampaikan informasi saja belum menjembatani kedua pihak.",
+            "D (2): Tidak ikut campur melewatkan peran penghubung yang Anda miliki.",
+            "E (1): Membagikan data tanpa izin pemilik data melanggar kewenangan dan kerahasiaan."
+          ],
+          "trik": "Menjembatani mitra: pertemukan lewat jalur resmi, jangan hanya melempar kontak."
+        },
+        {
+          "id": "tkp-jejaring-kerja-16",
+          "level": "sedang",
+          "tanya": "Anda memerlukan praktik baik dari instansi lain untuk memperbaiki layanan di kantor Anda. Instansi tersebut tidak mempublikasikan detail praktiknya. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyalin praktik yang Anda ketahui dari sumber lain tanpa berkoordinasi dengan instansi pemilik praktik tersebut.",
+            "Menunggu instansi itu mempublikasikan praktik baiknya sendiri tanpa menghubunginya.",
+            "Menghubungi instansi terkait melalui jalur resmi dan mengusulkan studi banding atau lokakarya bersama.",
+            "Meminta kenalan pribadi yang bekerja di sana menyalinkan dokumen internal instansinya.",
+            "Mengirim surel singkat meminta dokumen praktik baik tanpa menjelaskan tujuan dan kebutuhan kantor."
+          ],
+          "skor": [
+            2,
+            1,
+            5,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: belajar praktik baik dari instansi lain secara etis. Jalur resmi yang saling menguntungkan adalah cara terbaik.",
+            "C (5): Mengusulkan studi banding atau lokakarya bersama melalui jalur resmi.",
+            "E (4): Proaktif meminta dokumen, tetapi tanpa menjelaskan tujuan sehingga kecil kemungkinan ditanggapi.",
+            "D (3): Memanfaatkan kenalan untuk menyalin dokumen internal berisiko melanggar kerahasiaan.",
+            "A (2): Menyalin tanpa koordinasi tidak etis dan belum tentu sesuai.",
+            "B (1): Pasif dan membiarkan masalah berlanjut."
+          ],
+          "trik": "Belajar praktik baik: ajukan jalur resmi, tawarkan kerja sama yang saling menguntungkan."
+        },
+        {
+          "id": "tkp-jejaring-kerja-17",
+          "level": "sulit",
+          "tanya": "Dalam grup koordinasi lintas instansi, seorang anggota mengeluhkan lambatnya layanan instansi Anda dengan menyebut nama seorang pejabat. Beberapa anggota lain ikut menanggapi. Sikap Anda adalah ....",
+          "opsi": [
+            "Membalas keluhan itu di grup dengan menunjukkan bahwa instansi Anda sudah bekerja maksimal sepanjang waktu.",
+            "Keluar dari grup koordinasi karena merasa tidak nyaman dengan diskusi yang berlangsung di dalamnya.",
+            "Mendiamkan grup dan melaporkan anggota tersebut kepada pimpinan instansi asalnya tanpa menanggapi.",
+            "Menanggapi dengan sopan, mencatat substansi keluhan, dan mengajak anggota itu membahas datanya di forum resmi.",
+            "Meminta admin grup menghapus pesan yang menyebut nama pejabat di grup koordinasi."
+          ],
+          "skor": [
+            2,
+            1,
+            4,
+            5,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: kritik terhadap instansi Anda di forum lintas instansi. Respons ideal tetap santun, fokus pada substansi, dan mengarahkan ke forum resmi.",
+            "D (5): Sopan, mencatat substansi keluhan, dan mengajak pembahasan berbasis data di forum resmi.",
+            "C (4): Melaporkan ke pimpinan instansi lain dapat menindaklanjuti etika, tetapi tidak menyelesaikan substansi keluhan.",
+            "E (3): Meminta penghapusan pesan dapat meredam suasana, tetapi tidak menjawab keluhan.",
+            "A (2): Membalas secara defensif di grup memicu perdebatan.",
+            "B (1): Keluar dari forum koordinasi menghindari masalah dan merusak jejaring."
+          ],
+          "trik": "Dikritik di forum lintas instansi: tanggapi sopan, catat substansi, ajak bahas data di forum resmi."
+        },
+        {
+          "id": "tkp-jejaring-kerja-18",
+          "level": "mudah",
+          "tanya": "Seorang rekan lama dari instansi lain menghubungi Anda setelah lama tidak berkomunikasi. Ia menanyakan prosedur layanan kantor Anda untuk warga di daerahnya. Sikap Anda adalah ....",
+          "opsi": [
+            "Menjawab seadanya karena Anda sedang sibuk dan tidak sempat menjelaskan prosedur yang panjang.",
+            "Mengabaikan pesannya karena menganggap pertanyaan itu bukan urusan kantor Anda.",
+            "Menyarankan ia membaca sendiri situs web kantor Anda agar tidak perlu dijelaskan.",
+            "Menjawab dengan sapaan hangat, menjelaskan prosedurnya, lalu mengirimkan tautan informasi resmi kantor Anda.",
+            "Menjawab dengan sapaan hangat, menjelaskan prosedur lengkap, dan menawarkan konsultasi bila warga terkendala."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: menjaga relasi lama sekaligus memberi layanan informasi yang akurat.",
+            "E (5): Hangat, lengkap, dan menawarkan konsultasi bila warga terkendala.",
+            "D (4): Sudah membantu dengan tautan resmi, tetapi tidak menawarkan konsultasi lanjutan.",
+            "C (3): Mengarahkan ke situs web benar, tetapi terkesan dingin.",
+            "A (2): Menjawab seadanya mengecewakan rekan yang membutuhkan.",
+            "B (1): Mengabaikan permintaan bantuan informasi."
+          ],
+          "trik": "Relasi lama: sapa hangat, beri informasi akurat, tawarkan bantuan lanjutan."
+        },
+        {
+          "id": "tkp-jejaring-kerja-19",
+          "level": "sedang",
+          "tanya": "Atasan meminta Anda membangun kerja sama dengan sekolah-sekolah setempat untuk program literasi. Anda belum memiliki hubungan dengan sekolah mana pun. Sikap Anda adalah ....",
+          "opsi": [
+            "Langsung mendatangi beberapa sekolah tanpa pemberitahuan atau perjanjian lebih dahulu.",
+            "Menghubungi dinas pendidikan untuk pengantar resmi, lalu menyusun daftar sekolah sasaran dan jadwalnya.",
+            "Mengirim pesan seragam kepada semua sekolah melalui media sosial agar menghemat waktu.",
+            "Menunggu sekolah menghubungi kantor Anda karena program literasi ini bermanfaat bagi mereka.",
+            "Meminta rekan yang memiliki anak di sekolah setempat untuk menjembatani pertemuan dengan pihak sekolah."
+          ],
+          "skor": [
+            3,
+            5,
+            1,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: membangun jejaring dengan sekolah untuk program literasi. Pengantar resmi dan perencanaan sasaran adalah langkah terbaik.",
+            "B (5): Memanfaatkan jalur resmi dinas pendidikan dan merencanakan pertemuan secara terarah.",
+            "E (4): Melalui orang tua murid bisa membuka pintu, tetapi belum menjamin jalur resmi sekolah.",
+            "A (3): Mendatangi tanpa pemberitahuan berpotensi mengganggu kegiatan sekolah.",
+            "D (2): Pasif dan menunggu sekolah menghubungi.",
+            "C (1): Pesan massal di media sosial tidak efektif untuk kerja sama resmi."
+          ],
+          "trik": "Kerja sama dengan sekolah: mulai dari dinas pendidikan, lalu susun sasaran dan jadwal."
         }
       ]
     },
@@ -1012,6 +1572,286 @@ window.SKD.tes.TKP = {
             "B (2): Menjaga jarak dan membuatnya terasing.",
             "C (1): Diskriminatif dan meremehkan kemampuan rekan."
           ]
+        },
+        {
+          "id": "tkp-sosial-budaya-10",
+          "level": "mudah",
+          "tanya": "Warga di wilayah tugas Anda mayoritas bermata pencaharian nelayan dan menjalankan tradisi syukuran laut setiap tahun. Sebagai ASN yang baru ditempatkan, Anda diminta hadir. Sikap Anda adalah ....",
+          "opsi": [
+            "Menolak hadir karena acara syukuran laut itu bukan kegiatan resmi kantor Anda dan tidak wajib dihadiri.",
+            "Hadir, mengikuti prosesi dengan hormat, tetapi belum berani berkenalan dengan tokoh masyarakat setempat.",
+            "Hadir, menghormati prosesi adat, berpakaian sesuai kebiasaan setempat, dan berkenalan dengan tokoh.",
+            "Hadir sambil merekam seluruh prosesi adat tanpa izin untuk diunggah ke media sosial kantor.",
+            "Mengirim perwakilan lain karena Anda belum terbiasa mengikuti adat dan tradisi setempat."
+          ],
+          "skor": [
+            2,
+            4,
+            5,
+            3,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: menghormati tradisi masyarakat setempat sekaligus membangun kedekatan sebagai ASN baru.",
+            "C (5): Hadir dengan hormat, menyesuaikan diri dengan adat setempat, dan membangun relasi dengan tokoh masyarakat.",
+            "B (4): Hadir dengan hormat, tetapi belum berani membangun relasi dengan tokoh masyarakat.",
+            "D (3): Kehadiran baik, tetapi merekam untuk konten tanpa izin berpotensi dianggap tidak sopan.",
+            "A (2): Menolak hadir menjauhkan diri dari masyarakat.",
+            "E (1): Mengirim perwakilan menunjukkan kurangnya penghormatan pada undangan warga."
+          ],
+          "trik": "Undangan adat setempat: hadir dengan hormat dan gunakan untuk membangun kedekatan."
+        },
+        {
+          "id": "tkp-sosial-budaya-11",
+          "level": "sedang",
+          "tanya": "Di ruang makan kantor, seorang rekan menertawakan cara makan rekan lain yang berasal dari daerah berbeda, lalu mengajak Anda ikut tertawa. Rekan yang ditertawakan tampak diam. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengingatkan dengan santun bahwa cara makan tiap daerah berbeda, lalu mengalihkan topik.",
+            "Ikut tertawa bersama rekan lain agar suasana ruang makan tetap cair dan akrab di tengah istirahat.",
+            "Mendiamkan saja karena menganggapnya candaan biasa yang tidak disengaja.",
+            "Menegur rekan tersebut dengan keras di depan rekan lain agar ia tidak mengulanginya.",
+            "Mengirim pesan pribadi kepada rekan yang ditertawakan agar ia tidak terlalu sensitif."
+          ],
+          "skor": [
+            5,
+            1,
+            3,
+            4,
+            2
+          ],
+          "bahas": [
+            "Inti situasi: candaan yang menyinggung kebiasaan daerah lain di ruang makan. Respons ideal menegur tanpa mempermalukan dan menjaga suasana.",
+            "A (5): Mengingatkan dengan santun dan mengalihkan suasana tanpa mempermalukan siapa pun.",
+            "D (4): Tegas menegur, tetapi nada keras di depan rekan lain berpotensi mempermalukan pelaku.",
+            "C (3): Mendiamkan berarti membiarkan perilaku itu berlanjut.",
+            "E (2): Menyalahkan pihak yang ditertawakan sebagai sensitif tidak tepat.",
+            "B (1): Ikut tertawa memperkuat perilaku yang menyinggung."
+          ],
+          "trik": "Candaan soal kebiasaan daerah: tegur santun, jangan ikut tertawa, alihkan suasana."
+        },
+        {
+          "id": "tkp-sosial-budaya-12",
+          "level": "sulit",
+          "tanya": "Rapat tim membahas hal penting, tetapi seorang rekan yang beragama berbeda meminta izin pulang lebih awal untuk menjalankan ibadah. Sikap Anda adalah ....",
+          "opsi": [
+            "Meminta ia tetap mengikuti rapat sampai selesai karena agenda rapat kali ini sangat penting.",
+            "Menolak permintaannya dan menyarankan ia mengatur waktu ibadahnya di luar jam kerja kantor.",
+            "Mengizinkannya pergi lebih awal tanpa memastikan ia mendapat informasi hasil rapat tersebut.",
+            "Mengizinkannya pergi, lalu meminta rekan lain menyampaikan ringkasan hasil rapat kepadanya secara tertulis.",
+            "Mengizinkannya pergi, memastikan ia mendapat ringkasan, dan menyesuaikan pembahasan bagian relevan."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: kebutuhan ibadah rekan di tengah agenda kerja. Skor tertinggi menghormati ibadah tanpa mengorbankan hak informasi dan kontribusinya.",
+            "E (5): Menghormati ibadah, memastikan informasi rapat tetap diterima, dan menyesuaikan pembahasan.",
+            "D (4): Mengizinkan dan mengirim ringkasan, tetapi belum melibatkan rekan itu dalam pembahasan yang relevan.",
+            "C (3): Mengizinkan tetapi tidak memastikan ia mendapat informasi.",
+            "A (2): Meminta tetap mengikuti rapat mengabaikan hak beribadah.",
+            "B (1): Meminta ibadah diatur di luar jam kerja tidak menghormati keyakinannya."
+          ],
+          "trik": "Ibadah di jam rapat: izinkan, sampaikan informasi, dan sesuaikan agenda."
+        },
+        {
+          "id": "tkp-sosial-budaya-13",
+          "level": "mudah",
+          "tanya": "Saat berkunjung ke rumah warga dalam rangka sosialisasi program, tuan rumah menyuguhkan makanan. Anda sedang menjalankan puasa sunah. Sikap Anda adalah ....",
+          "opsi": [
+            "Menolak suguhan dengan tegas sambil menjelaskan kepada tuan rumah bahwa Anda sedang berpuasa sunah.",
+            "Menerima suguhan dengan sopan, menjelaskan sedang berpuasa, dan menghargai kebaikan tuan rumah.",
+            "Menerima suguhan, lalu mencoba sedikit saja agar tuan rumah tidak merasa tersinggung.",
+            "Meminta tuan rumah tidak perlu menyuguhkan apa pun untuk kunjungan berikutnya.",
+            "Menerima suguhan dan membawanya pulang tanpa menjelaskan apa pun kepada tuan rumah."
+          ],
+          "skor": [
+            2,
+            5,
+            1,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: menghormati adat menjamu tamu berhadapan dengan ibadah puasa. Sikap terbaik sopan dan jujur.",
+            "B (5): Menerima dengan sopan, menjelaskan dengan halus, dan menghargai kebaikan tuan rumah.",
+            "E (4): Tidak menyinggung tuan rumah, tetapi tidak menjelaskan sehingga bisa menimbulkan salah paham.",
+            "D (3): Meminta tuan rumah tidak menyuguhkan apa pun untuk kunjungan berikutnya terkesan menolak kebaikannya.",
+            "A (2): Menolak tegas terkesan merendahkan suguhan.",
+            "C (1): Membatalkan puasa demi sopan santun bukan sikap yang perlu diambil."
+          ],
+          "trik": "Suguhan saat puasa: terima dengan sopan, jelaskan halus, hargai tuan rumah."
+        },
+        {
+          "id": "tkp-sosial-budaya-14",
+          "level": "sedang",
+          "tanya": "Anda bekerja dalam tim yang anggotanya berasal dari beberapa generasi. Rekan senior terbiasa bekerja manual, sedangkan rekan junior ingin serba aplikasi. Keduanya sempat berselisih paham. Sikap Anda adalah ....",
+          "opsi": [
+            "Memihak rekan junior karena cara kerja digital dinilai lebih efisien dan cepat.",
+            "Membiarkan mereka menyelesaikan sendiri agar Anda tidak terlibat konflik.",
+            "Menyarankan atasan menetapkan satu cara kerja agar tidak ada perdebatan.",
+            "Mengajak keduanya berdiskusi untuk memadukan kelebihan cara lama dan digital, lalu menyepakati cara kerja bersama.",
+            "Mengikuti cara senior untuk sementara agar suasana tidak memanas, lalu mencari waktu membicarakannya dengan kedua pihak."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: perbedaan cara kerja antargenerasi. Skor tertinggi menjembatani kedua pihak dan menghasilkan kesepakatan.",
+            "D (5): Menghargai kelebihan keduanya dan menyepakati cara kerja bersama.",
+            "E (4): Menenangkan suasana lalu mencari waktu berdialog, tetapi belum langsung memadukan cara kerja.",
+            "C (3): Mengatasi perdebatan, tetapi keputusan atasan sepihak belum tentu diterima kedua pihak.",
+            "A (2): Memihak satu generasi memperuncing perpecahan.",
+            "B (1): Membiarkan konflik berarti membiarkan tim terpecah."
+          ],
+          "trik": "Beda generasi: dialog, padukan kelebihan, sepakati cara kerja bersama."
+        },
+        {
+          "id": "tkp-sosial-budaya-15",
+          "level": "sedang",
+          "tanya": "Seorang warga yang berasal dari daerah berbeda datang melapor ke kantor Anda dan tampak gugup karena merasa tidak diterima. Beberapa petugas tampak kurang ramah kepadanya. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkannya karena ini bukan meja layanan Anda dan bukan tanggung jawab Anda melayaninya.",
+            "Menyarankan ia melapor kembali kepada petugas yang tadi melayaninya di loket tersebut.",
+            "Menerimanya dengan ramah, mendengar keluhannya secara adil, dan menindaklanjuti sesuai prosedur.",
+            "Menegur petugas bersangkutan di depan warga agar warga merasa terbela, lalu melaporkannya kepada atasan.",
+            "Mencatat identitas dan daerah asal warga lebih dulu untuk memastikan laporannya benar."
+          ],
+          "skor": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: warga dari latar belakang berbeda merasa tidak diterima. Pelayanan harus adil dan tidak diskriminatif.",
+            "C (5): Ramah, mendengar secara adil, dan menindaklanjuti sesuai prosedur.",
+            "D (4): Membela warga, tetapi menegur petugas di depannya mempermalukan dan memperkeruh suasana.",
+            "E (3): Mencatat identitas diperlukan, tetapi menonjolkan daerah asal justru memperkuat prasangka.",
+            "B (2): Melempar kembali kepada petugas yang bermasalah.",
+            "A (1): Mengabaikan warga yang mengeluh."
+          ],
+          "trik": "Warga berbeda daerah: layani adil, jangan jadikan latar belakang sebagai prasangka."
+        },
+        {
+          "id": "tkp-sosial-budaya-16",
+          "level": "sulit",
+          "tanya": "Seorang donatur menawarkan bantuan untuk kegiatan sosial kantor Anda, tetapi meminta bantuan hanya diberikan kepada warga yang berasal dari suku tertentu. Sikap Anda adalah ....",
+          "opsi": [
+            "Menerima tawaran itu agar bantuan tetap tersalurkan kepada sebagian warga yang membutuhkan di wilayah sekitar.",
+            "Menolak tawaran itu, menjelaskan bantuan harus adil tanpa membedakan suku, dan menawarkan skema penyaluran adil.",
+            "Menolak tawaran itu dengan keras dan melarang donatur meninggalkan kantor tanpa penjelasan apa pun.",
+            "Menerima tawaran itu, tetapi menyalurkan bantuan kepada seluruh warga tanpa memberi tahu donatur.",
+            "Menolak tawaran itu karena syaratnya diskriminatif, tanpa menawarkan skema penyaluran pengganti."
+          ],
+          "skor": [
+            2,
+            5,
+            1,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: bantuan sosial dengan syarat latar belakang suku. Bantuan harus tetap adil dan tidak diskriminatif.",
+            "B (5): Menolak syarat diskriminatif sekaligus menawarkan skema penyaluran yang adil agar bantuan tetap bisa diterima.",
+            "E (4): Menolak tawaran itu dengan benar, tetapi melepas peluang bantuan tanpa menawarkan skema pengganti.",
+            "D (3): Bantuan tersalurkan adil, tetapi mengelabui donatur merusak kepercayaan.",
+            "A (2): Kebutuhan sebagian warga terpenuhi, tetapi instansi ikut melaksanakan syarat diskriminatif.",
+            "C (1): Menolak dengan keras dan melarang donatur meninggalkan kantor berlebihan dan tidak santun."
+          ],
+          "trik": "Bantuan bersyarat diskriminatif: tolak syaratnya, tawarkan skema yang adil."
+        },
+        {
+          "id": "tkp-sosial-budaya-17",
+          "level": "mudah",
+          "tanya": "Tetangga baru Anda dari suku berbeda sering memasak makanan dengan bau menyengat dan membagikannya kepada tetangga. Sikap Anda adalah ....",
+          "opsi": [
+            "Menolak pemberiannya dengan alasan tidak menyukai bau masakan tetangga yang menyengat itu.",
+            "Menerima pemberiannya, lalu membuangnya begitu saja tanpa mencoba sedikit pun.",
+            "Menerima pemberiannya dan mencobanya sedikit demi menjaga perasaan tetangga baru.",
+            "Menerima pemberiannya, mencobanya, dan bertanya resepnya sebagai bahan obrolan.",
+            "Menerimanya dengan terima kasih, mencoba dengan sopan, dan berbagi makanan khas daerah Anda."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: perbedaan kebiasaan dan makanan antarbudaya di lingkungan tempat tinggal.",
+            "E (5): Menghargai pemberian, mencoba dengan sopan, dan membalas dengan kebaikan serupa.",
+            "D (4): Menerima dan mencoba dengan ramah, tetapi belum membalas dengan makanan khas daerah sendiri.",
+            "C (3): Mencoba demi menjaga perasaan, tetapi tanpa interaksi lanjutan.",
+            "B (2): Menerima tetapi membuang tanpa mencoba kurang menghargai.",
+            "A (1): Menolak karena bau merendahkan budaya lain."
+          ],
+          "trik": "Tetangga beda suku: terima kebaikannya dan balas dengan kebaikan serupa."
+        },
+        {
+          "id": "tkp-sosial-budaya-18",
+          "level": "sedang",
+          "tanya": "Seorang warga lansia di desa Anda menolak program bantuan pemerintah karena pengalaman buruk di masa lalu. Ia tampak curiga kepada petugas. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkannya karena menolak bantuan adalah hak penuh setiap warga desa.",
+            "Mendengarkan kekhawatirannya, menjelaskan program secara sederhana, dan melibatkan tokoh yang dipercayainya di desa.",
+            "Meminta aparat desa memaksa warga agar bersedia menerima bantuan pemerintah.",
+            "Menyampaikan bahwa program ini wajib diikuti dan tidak menerima alasan penolakan.",
+            "Mendengarkan kekhawatirannya dan menjelaskan program secara sederhana, tetapi belum melibatkan tokoh masyarakat."
+          ],
+          "skor": [
+            3,
+            5,
+            1,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: warga menolak program karena ketidakpercayaan. Pendekatan yang tepat membangun kepercayaan, bukan memaksa.",
+            "B (5): Mendengarkan, menjelaskan dengan sederhana, dan melibatkan tokoh yang dipercaya warga.",
+            "E (4): Mendengarkan dan menjelaskan, tetapi belum melibatkan tokoh masyarakat yang dipercaya warga.",
+            "A (3): Membiarkan warga berarti pasif meski menghormati haknya.",
+            "D (2): Menyatakan program wajib diikuti menekan warga.",
+            "C (1): Memaksa melalui aparat desa melanggar hak warga dan merusak kepercayaan."
+          ],
+          "trik": "Warga curiga pada program: dengarkan, jelaskan sederhana, libatkan tokoh yang dipercaya."
+        },
+        {
+          "id": "tkp-sosial-budaya-19",
+          "level": "sulit",
+          "tanya": "Seorang tetangga menikahkan anaknya dengan pasangan yang berasal dari suku berbeda. Sebagian warga menolak ikut membantu acara karena tidak menyetujui pilihan tersebut. Sikap Anda adalah ....",
+          "opsi": [
+            "Tidak ikut terlibat karena pernikahan antarsuku itu akan ditolak sebagian besar warga.",
+            "Menyampaikan keprihatinan kepada keluarga agar pernikahan tersebut dipertimbangkan ulang.",
+            "Datang ke acara tanpa ikut membantu persiapan karena masih ragu dengan pilihan keluarga.",
+            "Menghormati pilihan keluarga, membantu persiapan acara, dan mengajak warga lain menjaga kerukunan.",
+            "Menghormati pilihan keluarga dan menghadiri acara, tetapi tidak ikut mengajak warga lain yang menolak."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: pernikahan antarsuku yang memicu penolakan sebagian warga. Sikap ideal menghormati pilihan orang lain dan menjaga kerukunan.",
+            "D (5): Menghormati pilihan keluarga, ikut membantu, dan mengajak warga lain tetap rukun.",
+            "E (4): Menghormati dan hadir, tetapi belum ikut meredakan penolakan warga lain.",
+            "C (3): Hadir menandakan dukungan, tetapi menahan bantuan persiapan kurang konsisten.",
+            "A (2): Tidak terlibat karena takut ditolak warga memilih ikut arus prasangka.",
+            "B (1): Menyampaikan keprihatinan mengganggu kebebasan keluarga memilih pasangan."
+          ],
+          "trik": "Pernikahan antarsuku: hormati pilihan keluarga dan bantu jaga kerukunan warga."
         }
       ]
     },
@@ -1342,6 +2182,276 @@ window.SKD.tes.TKP = {
             "C (3): Ada edukasi, tetapi selama istirahat sistem tetap terbuka.",
             "D (2): Meremehkan risiko keamanan.",
             "E (1): Mengakses data tanpa hak."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-10",
+          "level": "sedang",
+          "tanya": "Instansi Anda akan meluncurkan aplikasi pengaduan masyarakat baru pekan depan, dan Anda ditunjuk menjadi pendamping rekan-rekan di loket layanan. Sikap Anda adalah ....",
+          "opsi": [
+            "Mempelajari seluruh alur aplikasi, menyusun panduan ringkas, dan berlatih bersama rekan sebelum aplikasi diluncurkan.",
+            "Mengikuti peluncurannya nanti saja, lalu mempelajari aplikasi saat sudah dipakai di loket.",
+            "Meminta tim teknologi informasi saja yang menjelaskan aplikasi kepada rekan-rekan di loket.",
+            "Mempelajari aplikasi dan menyiapkan catatan pribadi agar dapat menjawab pertanyaan rekan nanti.",
+            "Menganggap aplikasi baru itu akan menyulitkan warga sehingga lebih baik loket tetap memakai formulir kertas."
+          ],
+          "skor": [
+            5,
+            2,
+            3,
+            4,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: adaptasi aplikasi layanan baru. Skor tertinggi untuk sikap belajar yang aktif sekaligus menyiapkan rekan.",
+            "A (5): Mempelajari, menyusun panduan, dan berlatih bersama rekan sehingga semua siap saat peluncuran.",
+            "D (4): Aktif belajar, tetapi manfaatnya baru untuk diri sendiri. A lebih menyiapkan tim.",
+            "C (3): Menyerahkan tugas pendampingan kepada pihak lain; kurang menunjukkan inisiatif.",
+            "B (2): Menunda belajar sampai aplikasi benar-benar dipakai.",
+            "E (1): Menolak perubahan dan tetap bergantung pada cara lama."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-11",
+          "level": "sulit",
+          "tanya": "Atasan meminta Anda mempercepat penyusunan laporan bulanan dengan bantuan AI generatif. Laporan itu memuat nama dan NIK warga. Sikap Anda adalah ....",
+          "opsi": [
+            "Memasukkan seluruh isi laporan ke chatbot AI publik agar ringkasannya cepat selesai.",
+            "Memakai chatbot AI publik, tetapi mengganti nama warga dengan inisial sebelum mengunggah laporan.",
+            "Menyusun laporan secara manual seluruhnya karena AI dianggap berisiko membocorkan data.",
+            "Menggunakan asisten AI resmi yang disediakan instansi dengan data yang sudah dianonimkan, lalu memverifikasi faktanya.",
+            "Memakai chatbot AI publik hanya untuk menyusun kerangka tanpa memasukkan data warga, lalu memeriksa ulang hasilnya."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: pemanfaatan AI generatif tanpa membocorkan data pribadi. Skor tertinggi memadukan alat resmi, data anonim, dan verifikasi.",
+            "D (5): Memakai alat resmi, tidak memasukkan data pribadi, dan memeriksa ulang hasil sebelum dipakai.",
+            "E (4): Data warga tidak dimasukkan dan hasil diperiksa, tetapi tetap memakai layanan AI publik yang belum tentu diizinkan instansi.",
+            "C (3): Aman, tetapi menolak manfaat AI yang diminta atasan karena tidak mencari jalur yang aman.",
+            "B (2): Inisial tetap berisiko mengidentifikasi warga dan data lain masih terunggah ke layanan publik.",
+            "A (1): Membocorkan nama dan NIK warga ke layanan publik."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-12",
+          "level": "sedang",
+          "tanya": "Di tengah jam kerja, Anda menerima pesan WhatsApp dari nomor tak dikenal yang mengaku sebagai atasan dengan foto profil yang sama. Ia meminta Anda segera mentransfer dana kegiatan ke rekening pribadinya dan merahasiakannya. Sikap Anda adalah ....",
+          "opsi": [
+            "Segera mentransfer dana itu ke rekening pribadi karena pengirimnya mengaku sebagai atasan.",
+            "Membalas pesan dan meminta bukti berupa foto atau surat tugas untuk memastikan pengirim benar-benar atasan.",
+            "Mengabaikan pesan itu tanpa mengonfirmasi karena merasa urusan itu bukan tugas Anda sebagai pegawai.",
+            "Memeriksa nomor itu di grup kantor dan meneruskan pesan ke rekan untuk memastikan kebenarannya.",
+            "Tidak mentransfer, mengonfirmasi ke atasan lewat kontak resmi, lalu melaporkan nomor pelaku ke tim TI."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: rekayasa sosial yang menyamar sebagai atasan. Skor tertinggi adalah tidak menuruti perintah, konfirmasi lewat kanal resmi, dan melaporkan pelaku.",
+            "E (5): Menghentikan penipuan, memastikan keaslian permintaan, dan melindungi rekan lain melalui laporan.",
+            "D (4): Memastikan ke grup, tetapi tidak mengonfirmasi langsung ke atasan dan tidak melaporkan nomor pelaku.",
+            "C (3): Tidak tertipu, tetapi tidak mendeteksi dan melaporkan upaya penipuan.",
+            "B (2): Berinteraksi dengan pelaku; pelaku justru mendapat konfirmasi bahwa nomor aktif.",
+            "A (1): Mengikuti perintah palsu dan berisiko kehilangan dana."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-13",
+          "level": "mudah",
+          "tanya": "Anda baru menerima akun aplikasi kepegawaian. Admin meminta Anda mengganti kata sandi awal dan mengaktifkan verifikasi dua langkah. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengganti kata sandi awal dengan tanggal lahir agar mudah diingat, lalu mengaktifkan verifikasi dua langkah.",
+            "Membiarkan kata sandi awal karena hanya diketahui admin dan Anda.",
+            "Membuat kata sandi panjang yang unik, menyimpannya di pengelola kata sandi resmi, dan mengaktifkan verifikasi dua langkah.",
+            "Menulis kata sandi baru di kertas kecil yang disimpan di laci meja agar tidak lupa.",
+            "Membuat kata sandi panjang yang unik dan mengaktifkan verifikasi dua langkah, tetapi mencatatnya di ponsel pribadi tanpa kunci."
+          ],
+          "skor": [
+            3,
+            1,
+            5,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: keamanan kata sandi. Skor tertinggi: sandi unik, penyimpanan aman, dan verifikasi dua langkah.",
+            "C (5): Kata sandi kuat, tersimpan aman, dan dilindungi dua langkah.",
+            "E (4): Sandi kuat dan dua langkah aktif, tetapi catatan di ponsel tanpa kunci mudah diakses orang lain.",
+            "A (3): Verifikasi dua langkah membantu, tetapi tanggal lahir mudah ditebak.",
+            "D (2): Sandi tertulis di meja mudah terbaca orang lain.",
+            "B (1): Sandi awal tetap dipakai sehingga rentan diketahui pihak lain dan tidak pernah diganti."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-14",
+          "level": "sedang",
+          "tanya": "Saat mencetak dokumen di ruang bersama, Anda menemukan berkas pendaftaran warga berisi fotokopi KTP dan kartu keluarga tertinggal di baki printer. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkannya di baki printer karena mungkin pemiliknya segera kembali untuk mengambil berkas tersebut.",
+            "Mengambil berkas itu, menyerahkannya kepada petugas layanan berwenang untuk disimpan aman, dan mengingatkan petugas.",
+            "Membacanya sekilas untuk mengetahui pemiliknya, lalu mengembalikannya ke baki printer.",
+            "Membuangnya ke tempat sampah agar data pribadi warga tidak terbaca orang lain yang memakai printer.",
+            "Mengambil berkas itu dan menyimpannya di laci meja Anda sampai ada pemilik yang menanyakan berkas tersebut kepada petugas."
+          ],
+          "skor": [
+            3,
+            5,
+            1,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: perlindungan data pribadi warga. Berkas harus segera diamankan dan diserahkan kepada pengelola yang berwenang.",
+            "B (5): Mengamankan dokumen dan mengembalikannya melalui petugas berwenang.",
+            "E (4): Dokumen tidak terbaca orang lain, tetapi tetap di laci pribadi tanpa penyerahan resmi; bisa hilang atau disalahgunakan.",
+            "A (3): Membiarkannya membuat data pribadi tetap terbuka.",
+            "D (2): Membuang dokumen bisa menghilangkan berkas resmi warga dan tidak menjamin musnahnya data.",
+            "C (1): Membaca data pribadi warga tanpa hak."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-15",
+          "level": "sedang",
+          "tanya": "Kantor Anda menerapkan kerja hibrida. Pada hari bekerja dari rumah, koneksi internet Anda putus saat Anda harus memimpin rapat koordinasi daring. Sikap Anda adalah ....",
+          "opsi": [
+            "Mematikan kamera dan menunggu koneksi kembali tanpa memberi tahu peserta rapat.",
+            "Mengumumkan rapat ditunda sepihak lalu menutup aplikasi rapat.",
+            "Meminta rekan di kantor memimpin rapat tanpa menjelaskan kendala kepada peserta.",
+            "Segera memberi tahu peserta dan atasan, memakai jaringan seluler untuk bergabung kembali, lalu menyusul materi yang tertunda.",
+            "Beralih ke panggilan telepon dengan peserta utama sambil menjelaskan kendala jaringan, lalu melanjutkan rapat dan menyampaikan ringkasan kepada peserta lain."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: kendala teknis saat kerja hibrida. Skor tertinggi: transparan, segera mencari jalur pengganti, dan memastikan rapat berjalan.",
+            "D (5): Memberi tahu semua pihak, mencari koneksi pengganti, dan menuntaskan materi yang tertunda.",
+            "E (4): Tetap berkomunikasi dan melanjutkan rapat, tetapi tidak memberi tahu semua peserta dan atasan.",
+            "C (3): Rapat tetap berjalan, tetapi peserta tidak memahami kendala dan komunikasi Anda menjadi tanggung jawab rekan.",
+            "A (2): Pasif; peserta menunggu tanpa penjelasan.",
+            "B (1): Menunda rapat sepihak tanpa koordinasi."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-16",
+          "level": "sedang",
+          "tanya": "Kantor Anda mewajibkan pelatihan daring tentang keamanan informasi pada jam kerja. Sesi berlangsung melalui aplikasi video dan diakhiri kuis. Sikap Anda adalah ....",
+          "opsi": [
+            "Membuka pelatihan di layar sambil mengerjakan tugas lain agar keduanya selesai.",
+            "Mengikuti pelatihan setengah sesi, lalu meminta rekan memberi tahu jawaban kuisnya.",
+            "Mengikuti pelatihan dan mengerjakan kuis sendiri, tetapi tidak mencatat atau membagikan ilmunya kepada tim.",
+            "Merekam pelatihan agar bisa ditonton ulang kapan-kapan tanpa mengikuti sesi.",
+            "Mengikuti seluruh sesi dengan saksama, mengerjakan kuis sendiri, dan mencatat poin penting untuk tim."
+          ],
+          "skor": [
+            2,
+            1,
+            4,
+            3,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: pelatihan daring wajib. Skor tertinggi: mengikuti tuntas, mengerjakan sendiri, dan memanfaatkan ilmunya.",
+            "E (5): Serius, mandiri, dan menularkan ilmu ke tim.",
+            "C (4): Mengikuti dan mengerjakan kuis dengan benar, tetapi manfaatnya berhenti pada diri sendiri.",
+            "D (3): Berupaya menyimak ulang, tetapi melewatkan sesi dan berisiko merekam tanpa izin.",
+            "A (2): Tidak menyimak; kualitas pemahaman rendah.",
+            "B (1): Tidak tuntas dan bergantung pada jawaban orang lain."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-17",
+          "level": "mudah",
+          "tanya": "Seorang warga lanjut usia datang ke loket dan kesulitan mengunggah berkas melalui aplikasi layanan baru. Antrean di belakangnya cukup panjang. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengunggah berkas untuknya agar layanan cepat selesai tanpa menjelaskan langkah-langkah cara mengulanginya di rumah.",
+            "Mendampingi warga mengunggah berkas langkah demi langkah, lalu menjelaskan cara mengulanginya.",
+            "Menyarankan warga pulang dan meminta keluarganya mengurus pendaftaran secara daring.",
+            "Memberikan brosur panduan aplikasi dan memintanya mencoba sendiri di kursi tunggu.",
+            "Mengatakan aplikasi memang hanya untuk warga yang terbiasa memakai ponsel."
+          ],
+          "skor": [
+            4,
+            5,
+            2,
+            3,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: adaptasi layanan digital bagi warga yang belum terbiasa. Skor tertinggi: membantu sekaligus memberdayakan warga.",
+            "B (5): Warga terbantu dan memahami cara mengulanginya.",
+            "A (4): Warga terbantu hari ini, tetapi tidak belajar sehingga akan kesulitan lagi.",
+            "D (3): Memberi panduan, tetapi tidak mendampingi sehingga warga berisiko tetap gagal.",
+            "C (2): Memindahkan tanggung jawab kepada keluarga dan menghambat layanan.",
+            "E (1): Diskriminatif dan menolak melayani."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-18",
+          "level": "mudah",
+          "tanya": "Anda akan mengirim pengumuman undangan layanan kepada puluhan warga melalui surel. Saat menulis surel, Anda melihat daftar alamat warga akan dimasukkan di kolom “Kepada”. Sikap Anda adalah ....",
+          "opsi": [
+            "Memasukkan alamat warga di kolom “BCC” agar tidak saling terlihat, lalu menguji kiriman ke akun sendiri.",
+            "Mengirim surel sesuai rencana karena semua penerima memang warga yang sama dan saling mengenal.",
+            "Mengirim surel satu per satu tanpa memeriksa apakah alamat warga sudah benar dan lengkap.",
+            "Memasukkan seluruh alamat warga di kolom “Kepada” agar mereka tahu siapa saja penerima undangan.",
+            "Mengirim surel dengan seluruh alamat di kolom “BCC” tanpa menguji pengiriman terlebih dahulu ke akun sendiri."
+          ],
+          "skor": [
+            5,
+            1,
+            3,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: perlindungan alamat surel warga. Skor tertinggi: alamat tidak saling terlihat dan pengiriman diuji lebih dulu.",
+            "A (5): Melindungi data warga dan memastikan pengiriman berjalan benar sebelum dikirim massal.",
+            "E (4): Alamat terlindungi, tetapi tanpa uji coba sehingga kesalahan pengiriman bisa terulang ke semua warga.",
+            "C (3): Alamat tidak terlihat, tetapi pengiriman satu per satu rawan salah alamat dan tidak efisien.",
+            "D (2): Membagikan alamat surel warga kepada penerima lain tanpa izin.",
+            "B (1): Membocorkan data pribadi warga meskipun sesama warga."
+          ]
+        },
+        {
+          "id": "tkp-teknologi-informasi-19",
+          "level": "sulit",
+          "tanya": "Anda menemukan tautan unduhan aplikasi layanan instansi yang dikirim seseorang di grup percakapan umum. Aplikasi itu meminta izin akses ke kontak dan lokasi. Sikap Anda adalah ....",
+          "opsi": [
+            "Memasang aplikasi itu karena tampak berasal dari situs instansi resmi yang dikirim teman.",
+            "Memasang aplikasi itu, tetapi menolak semua permintaan izin akses kontak dan lokasinya.",
+            "Mengabaikan tautan itu tanpa memberi tahu anggota grup lain yang mungkin ikut membukanya.",
+            "Meneruskan tautan itu ke grup lain agar anggota lain ikut menilai keaslian aplikasi tersebut.",
+            "Tidak memasangnya, memeriksa aplikasi resmi di situs instansi, mengingatkan grup, dan melaporkan tautan itu."
+          ],
+          "skor": [
+            1,
+            3,
+            4,
+            2,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: aplikasi tidak resmi yang meminta izin berlebihan. Skor tertinggi: tidak memasang, memverifikasi sumber resmi, mengingatkan, dan melaporkan.",
+            "E (5): Menolak risiko, memastikan sumber resmi, dan melindungi anggota grup lain.",
+            "C (4): Tidak memasang dan tidak menyebarkan, tetapi anggota grup lain tetap berisiko karena tidak diingatkan.",
+            "B (3): Masih memasang aplikasi dari tautan tak resmi; penolakan izin tidak menjamin aplikasi aman.",
+            "D (2): Ikut menyebarkan tautan berisiko.",
+            "A (1): Memasang aplikasi tak resmi dan memberikan akses kontak serta lokasi."
           ]
         }
       ]
@@ -1674,6 +2784,276 @@ window.SKD.tes.TKP = {
             "E (2): Mencari pembenaran untuk manipulasi.",
             "B (1): Korupsi yang dianggap wajar."
           ]
+        },
+        {
+          "id": "tkp-profesionalisme-10",
+          "level": "mudah",
+          "tanya": "Anda ditunjuk menjadi ketua tim proyek. Seorang anggota tim yang lebih senior menolak gagasan Anda dan menyampaikannya di depan anggota lain. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkan saja agar tidak memperkeruh suasana, lalu menjalankan gagasan Anda sendiri tanpa melibatkannya.",
+            "Mengganti anggota tim tersebut dengan rekan yang lebih muda agar proyek berjalan lancar.",
+            "Mengajaknya berdiskusi secara pribadi untuk memahami keberatannya, lalu mencari solusi bersama demi kelancaran proyek.",
+            "Menegaskan di depan tim bahwa Anda adalah ketua sehingga keputusan Anda tidak boleh dibantah.",
+            "Menyampaikan keberatan anggota tim itu kepada atasan untuk meminta saran cara menanganinya tanpa memperkeruh suasana kerja."
+          ],
+          "skor": [
+            3,
+            1,
+            5,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: perbedaan pendapat dalam tim. Skor tertinggi: membuka dialog dan mencari solusi bersama.",
+            "C (5): Menghargai senioritas, memahami keberatan, dan menjaga kerja sama tim.",
+            "E (4): Melibatkan atasan itu sah, tetapi kurang membangun hubungan kerja dibanding dialog langsung seperti C.",
+            "A (3): Menghindari konflik, tetapi menjalankan gagasan sepihak sehingga anggota tim tidak terlibat.",
+            "D (2): Menekankan jabatan dan memicu ketegangan.",
+            "B (1): Mengganti anggota tanpa alasan kinerja yang jelas; tidak profesional."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-11",
+          "level": "sedang",
+          "tanya": "Rekan satu tim meminta Anda menandatangani daftar hadir rapat evaluasi yang tidak ia ikuti karena ia sedang berkunjung ke luar kota. Sikap Anda adalah ....",
+          "opsi": [
+            "Menandatanganinya sekali ini saja karena ia rekan dekat dan menurut Anda tidak ada pihak yang dirugikan.",
+            "Menolak dengan santun, menjelaskan daftar hadir harus sesuai kenyataan, dan menyarankan ia melapor ke ketua rapat.",
+            "Menolak permintaan itu, tetapi diam saja tanpa menjelaskan alasan aturan daftar hadir kepada rekan tersebut.",
+            "Menandatangani daftar hadir itu, tetapi meminta ia menggantikan tugas Anda minggu depan sebagai imbalannya.",
+            "Menolak permintaan itu dan melaporkannya kepada atasan agar praktik pemalsuan daftar hadir itu tidak terulang di rapat lain."
+          ],
+          "skor": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: permintaan memalsukan daftar hadir. Skor tertinggi: menolak, menjelaskan alasannya, dan menunjukkan jalur yang benar.",
+            "B (5): Menjaga integritas sekaligus membantu rekan menempuh prosedur yang benar.",
+            "E (4): Menolak dan mencegah pelanggaran, tetapi langsung melapor tanpa memberi kesempatan rekan memperbaiki diri.",
+            "C (3): Menolak, tetapi tanpa penjelasan sehingga rekan tidak memahami alasan aturannya.",
+            "A (2): Ikut memalsukan daftar hadir meskipun sekali saja.",
+            "D (1): Memalsukan daftar hadir sekaligus menukarnya dengan tugas; pelanggaran ganda."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-12",
+          "level": "sulit",
+          "tanya": "Anda menemukan kesalahan data pada laporan yang ditandatangani atasan Anda dan sudah dikirim ke instansi lain. Atasan belum mengetahuinya. Sikap Anda adalah ....",
+          "opsi": [
+            "Membiarkan saja karena laporan sudah dikirim dan tanggung jawab akhir atas laporan tersebut ada pada atasan.",
+            "Memberi tahu rekan lain agar lebih teliti dalam menyusun laporan tanpa memberitahukan kesalahan itu kepada atasan.",
+            "Memperbaiki laporan itu sendiri lalu mengirimkannya ulang ke instansi tujuan tanpa memberi tahu atasan Anda.",
+            "Menyampaikan kesalahan itu kepada atasan secara pribadi dan menunggu arahan perbaikan yang akan diberikan sebelum bertindak lebih lanjut.",
+            "Menyampaikan kesalahan itu kepada atasan disertai data pendukung, menyiapkan draf koreksi, lalu siap mengantarkannya."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: kesalahan pada laporan resmi yang sudah terkirim. Skor tertinggi: jujur kepada atasan dan aktif menyiapkan perbaikan.",
+            "E (5): Transparan, menyertakan bukti, dan proaktif menyiapkan koreksi.",
+            "D (4): Jujur dan sesuai jalur, tetapi masih menunggu perintah tanpa menyiapkan perbaikan.",
+            "C (3): Mengoreksi tanpa sepengetahuan atasan; laporan resmi bisa dipakai dalam versi berbeda.",
+            "B (2): Tidak menyelesaikan akar masalah pada laporan yang sudah terkirim.",
+            "A (1): Membiarkan kesalahan resmi beredar."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-13",
+          "level": "sedang",
+          "tanya": "Menjelang tenggat laporan tahunan, seorang anggota tim jatuh sakit sehingga sebagian tugasnya terbengkalai. Anda juga masih memiliki tugas sendiri. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengerjakan tugas rekan itu sambil tetap menyelesaikan tugas sendiri secara maksimal, lalu melaporkan kondisi ke atasan.",
+            "Menyusun ulang prioritas bersama tim, membagi tugas yang terbengkalai, dan melaporkan penyesuaian ke atasan.",
+            "Menunggu rekan itu sembuh agar tugasnya dikerjakan sendiri olehnya.",
+            "Mengerjakan tugas rekan itu tanpa memberi tahu atasan agar tenggat tetap terpenuhi.",
+            "Meminta atasan menunjuk pengganti karena Anda tidak mampu mengerjakan pekerjaan orang lain."
+          ],
+          "skor": [
+            4,
+            5,
+            1,
+            3,
+            2
+          ],
+          "bahas": [
+            "Inti situasi: tugas tim terbengkalai saat tenggat dekat. Skor tertinggi: koordinasi tim dan komunikasi jadwal ke atasan.",
+            "B (5): Solusi terorganisasi, memanfaatkan kemampuan tim, dan transparan kepada atasan.",
+            "A (4): Berdedikasi, tetapi memikul semuanya sendiri berisiko menurunkan mutu dan tidak melibatkan tim.",
+            "D (3): Menutupi masalah; atasan tidak tahu kondisi sebenarnya dan beban Anda tidak terukur.",
+            "E (2): Menyerahkan masalah tanpa berupaya mencari solusi.",
+            "C (1): Membiarkan tugas terbengkalai menjelang tenggat."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-14",
+          "level": "mudah",
+          "tanya": "Anda diminta melanjutkan pekerjaan yang sebelumnya dikerjakan rekan yang telah pindah unit. Hasilnya masih memiliki banyak kekurangan. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyalahkan rekan sebelumnya kepada atasan agar kekurangan pekerjaan itu tidak dianggap sebagai kesalahan Anda.",
+            "Membiarkan kekurangan itu karena pekerjaan tersebut sudah diterima sebelumnya sebagai hasil akhir yang resmi.",
+            "Memperbaiki kekurangan itu, lalu melaporkan kepada atasan bahwa semuanya sudah dikerjakan sendiri oleh Anda.",
+            "Memperbaiki kekurangan sambil mempelajari catatan serah terima dan bertanya kepada rekan sebelumnya, lalu melapor ke atasan.",
+            "Mengerjakan ulang seluruh pekerjaan dari awal tanpa mempelajari catatan rekan sebelumnya agar hasilnya sesuai dengan keinginan Anda sendiri."
+          ],
+          "skor": [
+            1,
+            2,
+            3,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: meneruskan pekerjaan dengan mutu belum memadai. Skor tertinggi: memperbaiki dengan belajar dari catatan dan komunikasi ke rekan sebelumnya.",
+            "D (5): Bertanggung jawab, memanfaatkan informasi yang ada, dan transparan.",
+            "E (4): Hasilnya mungkin baik, tetapi mengulang dari awal boros waktu dan mengabaikan catatan yang ada.",
+            "C (3): Memperbaiki, tetapi mengklaim pekerjaan sendiri secara tidak jujur.",
+            "B (2): Membiarkan kekurangan dan menurunkan mutu hasil unit.",
+            "A (1): Melempar kesalahan kepada orang lain."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-15",
+          "level": "sulit",
+          "tanya": "Setelah proses pengadaan selesai, perusahaan vendor mengirimkan hampers ke rumah Anda sebagai ucapan terima kasih. Anda tidak pernah memintanya. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengembalikan atau menolak hampers itu, lalu melaporkan penerimaannya kepada atasan sesuai ketentuan gratifikasi.",
+            "Menerima hampers itu karena nilainya kecil dan sudah biasa dikirimkan vendor.",
+            "Menerima hampers itu, tetapi membagikannya kepada rekan satu kantor.",
+            "Menolak hampers itu tanpa memberi tahu siapa pun.",
+            "Menerima dan menyimpannya, tetapi mencatatnya sebagai barang pribadi agar tidak menimbulkan fitnah."
+          ],
+          "skor": [
+            5,
+            2,
+            3,
+            4,
+            1
+          ],
+          "bahas": [
+            "Inti situasi: pemberian dari vendor setelah pengadaan. Skor tertinggi: menolak dan melaporkan sesuai ketentuan gratifikasi.",
+            "A (5): Menjaga integritas dan memenuhi kewajiban pelaporan gratifikasi.",
+            "D (4): Menolak pemberian, tetapi tidak melapor sehingga pemberian serupa bisa terulang dan tidak tercatat.",
+            "C (3): Tetap menerima pemberian lalu membagikannya; penerimaan tetap tidak pantas.",
+            "B (2): Menerima karena menganggapnya hal biasa.",
+            "E (1): Menerima dan menyembunyikannya; berpotensi konflik kepentingan."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-16",
+          "level": "mudah",
+          "tanya": "Anda ditugaskan mendampingi mahasiswa magang di unit Anda. Ia sudah dua kali mengumpulkan tugas dengan format yang salah. Sikap Anda adalah ....",
+          "opsi": [
+            "Memberikan contoh format yang benar, menjelaskan letak kesalahannya, lalu memeriksa ulang hasil perbaikannya.",
+            "Mengambil alih seluruh pekerjaan mahasiswa itu agar hasilnya benar dan cepat selesai tanpa ada lagi kendala format.",
+            "Melaporkan kebiasaan salah format itu kepada atasan agar mahasiswa tersebut diberi teguran secara resmi.",
+            "Mengatakan kepadanya bahwa ia harus belajar format sendiri karena sudah dewasa dan mandiri dalam bekerja.",
+            "Membiarkannya karena kesalahan format kecil tidak memengaruhi hasil akhir laporan unit secara keseluruhan."
+          ],
+          "skor": [
+            5,
+            4,
+            3,
+            1,
+            2
+          ],
+          "bahas": [
+            "Inti situasi: membimbing rekan yang masih belajar. Skor tertinggi: membimbing dengan contoh dan memastikan perbaikan.",
+            "A (5): Membimbing secara konkret dan memastikan komitmen perbaikan.",
+            "B (4): Hasil kerja terselesaikan, tetapi kesempatan belajar mahasiswa itu hilang.",
+            "C (3): Melapor ke atasan tanpa lebih dulu membimbing; pengembangan diri mahasiswa terhambat.",
+            "E (2): Membiarkan kesalahan yang berulang sehingga mahasiswa tidak pernah tahu format yang benar.",
+            "D (1): Membiarkan mahasiswa bingung tanpa arahan sama sekali."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-17",
+          "level": "sulit",
+          "tanya": "Anda menjabat sebagai bendahara pengeluaran kecil di unit. Seorang rekan yang juga kerabat Anda meminta agar pengeluaran pribadinya dibayarkan lebih dulu dan diganti bulan depan. Sikap Anda adalah ....",
+          "opsi": [
+            "Meminta kerabat itu berbicara langsung kepada atasan agar Anda tidak terlibat dalam permintaan tersebut.",
+            "Membantunya sekali ini karena ia kerabat dekat dan dana tersebut akan diganti bulan depan.",
+            "Menolak permintaan kerabat itu, tetapi tidak menjelaskan alasan aturan yang berlaku kepadanya.",
+            "Membantu dengan mencatatnya sebagai pengeluaran lain asalkan ada nota yang bisa dipertanggungjawabkan.",
+            "Menolaknya tegas karena menyalahi prosedur, menjelaskan aturannya kepada kerabat, dan melapor ke atasan bila memaksa."
+          ],
+          "skor": [
+            4,
+            1,
+            3,
+            2,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: penyalahgunaan wewenang bendahara atas dasar kekerabatan. Skor tertinggi: menolak sesuai prosedur dan melaporkan bila ada tekanan.",
+            "E (5): Menjaga integritas keuangan negara sekaligus tetap transparan.",
+            "A (4): Tidak terlibat langsung, tetapi melempar persoalan ke atasan tanpa menegaskan penolakan.",
+            "C (3): Menolak secara benar, tetapi tanpa penjelasan sehingga kerabat tidak memahami aturannya.",
+            "D (2): Mencatat pengeluaran pribadi sebagai pengeluaran unit; manipulasi laporan.",
+            "B (1): Membayar pengeluaran pribadi dengan uang unit; penyalahgunaan wewenang."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-18",
+          "level": "mudah",
+          "tanya": "Anda baru beberapa bulan bekerja di unit baru dan belum memahami sebagian prosedur internal. Atasan memberi tugas yang Anda rasa belum sepenuhnya pahami. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengerjakan tugas sesuai dugaan sendiri agar tidak terlihat kurang kompeten di mata atasan dan rekan.",
+            "Meminta rekan kerja mengerjakan seluruh tugas itu agar hasilnya yakin benar dan tidak salah prosedur.",
+            "Mempelajari prosedur terkait, bertanya kepada rekan senior, mengerjakan tugas itu, lalu meminta pendapat atas hasilnya.",
+            "Menyatakan kepada atasan bahwa tugas tersebut tidak sesuai dengan keahlian dan pengalaman Anda.",
+            "Menunda mengerjakan tugas itu sampai Anda benar-benar memahami seluruh prosedur yang berlaku di unit dan merasa yakin hasilnya benar."
+          ],
+          "skor": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: pegawai baru menghadapi tugas yang belum dipahami. Skor tertinggi: belajar mandiri, bertanya, lalu meminta umpan balik.",
+            "C (5): Proaktif belajar dan memastikan mutu hasil.",
+            "E (4): Berhati-hati, tetapi menunda pekerjaan; tugas tetap menunggu.",
+            "D (3): Komunikatif, tetapi menghindari kesempatan belajar.",
+            "B (2): Memindahkan tugas kepada rekan; tidak mengembangkan kemampuan.",
+            "A (1): Mengandalkan dugaan; berisiko salah prosedur."
+          ]
+        },
+        {
+          "id": "tkp-profesionalisme-19",
+          "level": "sedang",
+          "tanya": "Sistem informasi kepegawaian di kantor mengubah alur pengajuan cuti. Selama masa transisi, banyak pegawai bingung dan mengeluh. Sikap Anda adalah ....",
+          "opsi": [
+            "Tetap memakai formulir lama dan mengirimkannya langsung ke bagian kepegawaian agar cuti tetap diproses.",
+            "Mengikuti alur baru sambil mempelajarinya, membantu rekan yang bingung, dan meneruskan kendala ke tim pengembang.",
+            "Menunggu sampai alur baru stabil dan dipahami semua pegawai sebelum mengajukan cuti.",
+            "Mengeluh di grup percakapan kantor bersama rekan lainnya tentang alur baru yang membingungkan.",
+            "Mengikuti alur baru dengan benar dan membiarkan rekan lain mencari tahu sendiri cara penggunaannya."
+          ],
+          "skor": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: transisi prosedur baru. Skor tertinggi: adaptif, membantu rekan, dan memberi masukan untuk perbaikan sistem.",
+            "B (5): Menjadi penghubung perubahan sekaligus menyuarakan kendala sistem.",
+            "E (4): Adaptif secara pribadi, tetapi tidak membantu rekan yang bingung.",
+            "C (3): Menunggu kepastian; tidak merugikan, tetapi tidak berkontribusi.",
+            "A (2): Kembali ke cara lama dan melewati prosedur baru.",
+            "D (1): Mengeluh tanpa mencari solusi."
+          ]
         }
       ]
     },
@@ -2002,6 +3382,276 @@ window.SKD.tes.TKP = {
             "E (3): Ikut-ikutan, bukan kesadaran sendiri.",
             "A (2): Mengabaikan niat baik tetangga.",
             "B (1): Intoleran dan merusak kerukunan."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-10",
+          "level": "sedang",
+          "tanya": "Anda menjadi moderator grup percakapan alumni sekolah. Seorang anggota membagikan tangkapan layar yang menghina suku tertentu dan memancing perdebatan. Sikap Anda adalah ....",
+          "opsi": [
+            "Menghapus unggahan itu, mengingatkan grup bebas ujaran kebencian, dan mengajak tidak membalas provokasi.",
+            "Membiarkan unggahan itu agar tidak dituduh membatasi kebebasan berpendapat anggota grup.",
+            "Menghapus unggahan itu dan memberi tahu anggota bahwa konten yang menghina suku tertentu itu melanggar aturan grup.",
+            "Membalas unggahan itu dengan sindiran agar pengirimnya sadar bahwa ucapannya keliru.",
+            "Keluar dari grup karena merasa tidak nyaman dengan perdebatan yang muncul akibat unggahan itu."
+          ],
+          "skor": [
+            5,
+            1,
+            4,
+            2,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: konten intoleran di grup daring. Moderator ideal menindak, menegaskan aturan, dan mencegah perdebatan memanas.",
+            "A (5): Menghapus, mengingatkan, dan mengajak anggota menahan diri.",
+            "C (4): Menindak konten dan menegaskan aturan, tetapi tidak mengajak anggota lain menahan diri.",
+            "E (3): Menjaga diri, tetapi grup tetap terpapar konten intoleransi karena moderator meninggalkannya.",
+            "D (2): Membalas dengan sindiran justru memperpanjang keributan.",
+            "B (1): Membiarkan ujaran kebencian berkembang atas nama kebebasan."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-11",
+          "level": "sedang",
+          "tanya": "Di grup percakapan keluarga, seorang paman membagikan video yang menyebut seluruh pemeluk agama tertentu sebagai musuh dan mendorong anggota grup memusuhi mereka. Sikap Anda adalah ....",
+          "opsi": [
+            "Mengabaikan video itu saja karena tidak nyaman berdebat dengan anggota keluarga yang lebih tua.",
+            "Keluar dari grup keluarga tanpa menjelaskan apa pun kepada paman dan anggota keluarga lain.",
+            "Membalas video itu dengan mencela paman di depan anggota keluarga lain agar ia merasa malu.",
+            "Menegur paman lewat pesan pribadi, meminta menghapus video intoleran itu, lalu melaporkannya ke platform.",
+            "Menghapus video itu dari grup, tetapi tidak menegur atau menjelaskan kepada paman mengapa video tersebut intoleran dan menyesatkan."
+          ],
+          "skor": [
+            2,
+            3,
+            1,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: konten intoleran dari anggota keluarga. Pendekatan ideal: menegur secara pribadi dengan santun, meminta menghapus, dan melaporkan ke platform.",
+            "D (5): Menjaga hubungan keluarga sekaligus menghentikan penyebaran konten.",
+            "E (4): Menghentikan penyebaran di grup, tetapi paman tidak memahami mengapa video itu salah.",
+            "B (3): Melindungi diri, tetapi konten tetap tersebar di grup lain yang diikuti paman.",
+            "A (2): Membiarkan anggota keluarga lain percaya pada konten intoleran.",
+            "C (1): Mempermalukan paman di depan keluarga dan memicu perpecahan."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-12",
+          "level": "mudah",
+          "tanya": "Rekan kerja Anda mulai menjaga jarak dan menolak duduk satu meja dengan rekan lain yang berbeda agama. Ia beralasan keyakinannya melarang bergaul dengan pemeluk agama lain. Sikap Anda adalah ....",
+          "opsi": [
+            "Mendiamkan sikapnya karena menurut Anda itu urusan keyakinan pribadi masing-masing pegawai.",
+            "Mengajaknya makan siang bersama, berdialog santun tentang toleransi, lalu melibatkan atasan bila mengganggu tim.",
+            "Mengajak rekan lain menjauhi dia agar ia menyadari sikapnya yang eksklusif dan keliru.",
+            "Melaporkan sikapnya kepada atasan agar ia diingatkan dan bila perlu dipindahkan ke unit lain.",
+            "Mengajaknya berdebat keras di ruang kerja agar ia tahu pandangannya salah dan mengubah sikapnya."
+          ],
+          "skor": [
+            2,
+            5,
+            1,
+            4,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: rekan mulai eksklusif atas dasar keyakinan. Pendekatan ideal: merangkul dan berdialog, lalu melibatkan atasan bila mengganggu kerja tim.",
+            "B (5): Mencoba merangkul, menjaga toleransi, dan punya langkah lanjutan bila perlu.",
+            "D (4): Melapor lewat jalur atasan, tetapi tanpa upaya dialog lebih dulu.",
+            "E (3): Niat meluruskan, tetapi berdebat keras di ruang kerja memicu konflik.",
+            "A (2): Membiarkan sikap eksklusif tumbuh dan merusak kerja sama.",
+            "C (1): Mengucilkan rekan; bisa membuatnya makin tertutup."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-13",
+          "level": "sedang",
+          "tanya": "Anda petugas loket layanan. Seorang warga menolak dilayani oleh petugas yang mengenakan atribut keagamaan tertentu dan meminta Anda menangani berkasnya karena latar belakang Anda dianggap sama dengannya. Sikap Anda adalah ....",
+          "opsi": [
+            "Memenuhi permintaannya agar layanan cepat selesai dan tidak menimbulkan keributan di loket.",
+            "Menolak melayaninya dan memintanya datang lagi di hari lain agar dilayani petugas lain.",
+            "Menjelaskan bahwa layanan diberikan tanpa membeda-bedakan petugas, lalu tetap melayani berkasnya sesuai antrean.",
+            "Menyarankan rekan yang bersangkutan bertukar posisi dengannya agar warga merasa tenang.",
+            "Mendiamkan permintaannya dan tetap melayani berkasnya sesuai antrean serta prosedur yang berlaku tanpa membeda-bedakan petugas."
+          ],
+          "skor": [
+            2,
+            1,
+            5,
+            3,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: toleransi di layanan publik. Layanan harus adil tanpa memihak atas dasar latar belakang. Skor tertinggi: menegaskan prinsip dan tetap melayani.",
+            "C (5): Menolak diskriminasi sekaligus tetap melayani warga dengan baik.",
+            "E (4): Tetap adil, tetapi tidak memberikan penjelasan sehingga warga mungkin mengulangi permintaan serupa.",
+            "D (3): Mengalah pada permintaan diskriminatif; prosedur layanan jadi tidak konsisten.",
+            "A (2): Memenuhi permintaan diskriminatif dan membenarkan sikap itu.",
+            "B (1): Menolak melayani warga; melanggar kewajiban pelayanan."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-14",
+          "level": "sulit",
+          "tanya": "Di lingkungan tempat tinggal Anda, sekelompok pemuda mengajak warga membentuk “paguyuban” yang hanya boleh diikuti warga dari suku tertentu dan melarang anggota bergaul dengan warga suku lain. Sikap Anda adalah ....",
+          "opsi": [
+            "Bergabung agar diterima warga setempat dan tidak dianggap berbeda atau sombong oleh tetangga.",
+            "Menolak ajakan itu dan membiarkan saja karena menurut Anda hal itu hanya berlaku di lingkungan tempat tinggal Anda sendiri.",
+            "Menolak ajakan itu, menjelaskan sikap eksklusif merusak kerukunan, dan mengajak warga bermusyawarah.",
+            "Mengajak penggagas berdebat di depan warga lain agar ia merasa malu dan mengurungkan niatnya.",
+            "Menolak ajakan itu, tetapi melarang keluarga Anda bergaul dengan anggota paguyuban tersebut."
+          ],
+          "skor": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: gerakan eksklusif berbasis suku di lingkungan. Skor tertinggi: menolak, meluruskan, dan mengajak musyawarah.",
+            "C (5): Menolak eksklusivitas sekaligus merangkul warga lewat jalur musyawarah.",
+            "B (4): Tidak ikut, tetapi membiarkan eksklusivitas tumbuh di lingkungan.",
+            "E (3): Menolak, tetapi melarang keluarga bergaul justru membuat jarak dan memicu ketegangan.",
+            "D (2): Menghadapi dengan konfrontatif sehingga memicu perselisihan.",
+            "A (1): Ikut mendukung sikap eksklusif yang mengancam kerukunan."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-15",
+          "level": "mudah",
+          "tanya": "Anda diminta menyusun jadwal ibadah bagi pegawai di kantor. Seorang pegawai meminta ruang khusus untuk beribadah sesuai keyakinannya, sedangkan kantor belum pernah menyediakan ruang serupa untuk agama lain. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyampaikan usulan itu kepada pimpinan dan mengusulkan ruang ibadah disediakan secara adil untuk semua pegawai.",
+            "Menolak permintaannya karena selama ini kantor memang belum pernah menyediakan ruang ibadah.",
+            "Memenuhi permintaannya untuk satu agama saja agar urusannya cepat selesai dan pegawai tersebut tidak lagi mengeluh kepada pimpinan.",
+            "Menyarankan pegawai itu beribadah di rumah saja karena kantor tidak memiliki fasilitas khusus.",
+            "Membiarkan permintaannya tanpa memberi jawaban yang jelas mengenai ketersediaan ruang ibadah."
+          ],
+          "skor": [
+            5,
+            1,
+            3,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: hak beribadah pegawai dan keadilan layanan internal. Skor tertinggi: mengupayakan fasilitas secara adil untuk semua.",
+            "A (5): Responsif terhadap permintaan sekaligus adil untuk seluruh pegawai.",
+            "E (4): Tidak menolak, tetapi tidak memberi kepastian; pegawai tidak tahu tindak lanjutnya.",
+            "C (3): Memenuhi satu pihak, tetapi menimbulkan ketidakadilan bagi pegawai lain.",
+            "D (2): Mengabaikan kebutuhan beribadah di kantor.",
+            "B (1): Menolak karena alasan kebiasaan, tanpa mempertimbangkan hak pegawai."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-16",
+          "level": "sedang",
+          "tanya": "Anda menerima pesan berantai berisi ajakan memboikot usaha milik warga yang berbeda etnis karena dianggap “tidak pantas” berdagang di daerah itu. Pesan itu berasal dari tetangga Anda sendiri. Sikap Anda adalah ....",
+          "opsi": [
+            "Meneruskan pesan itu ke grup lain agar lebih banyak warga mengetahui ajakan boikot tersebut.",
+            "Mengabaikan pesan itu dan tetap berbelanja di usaha warga tersebut seperti biasa.",
+            "Membalas sopan bahwa boikot berbasis etnis itu intoleran dan melanggar hukum, lalu melapor ke ketua lingkungan.",
+            "Membalas dengan ucapan terima kasih agar tidak menyinggung tetangga yang mengirim pesan itu.",
+            "Menghapus pesan itu tanpa memberi tahu tetangga bahwa ajakan boikot berbasis etnis itu keliru dan melanggar hukum."
+          ],
+          "skor": [
+            1,
+            3,
+            5,
+            2,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: ajakan boikot berbasis etnis. Skor tertinggi: menolak dengan tegas, menjelaskan, dan melibatkan ketua lingkungan.",
+            "C (5): Menolak sikap diskriminatif, mengedukasi, dan mencegah penyebaran lebih luas.",
+            "E (4): Tidak ikut menyebarkan, tetapi tetangga dan warga lain tetap berisiko terpengaruh.",
+            "B (3): Menolak secara diam-diam; ajakan tetap beredar.",
+            "D (2): Menerima pesan tanpa menjelaskan kesalahannya.",
+            "A (1): Ikut menyebarkan ajakan boikot yang intoleran."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-17",
+          "level": "mudah",
+          "tanya": "Kantor Anda mengadakan peringatan hari besar keagamaan untuk pegawai yang merayakannya, dan Anda bukan pemeluk agama tersebut. Sikap Anda adalah ....",
+          "opsi": [
+            "Tidak datang dan tidak mengucapkan apa pun agar tidak dianggap berpindah keyakinan.",
+            "Datang hanya sebentar untuk makan hidangan, lalu pulang tanpa mengikuti acara.",
+            "Menolak acara itu dan meminta kantor hanya merayakan hari besar agama Anda saja.",
+            "Mengucapkan selamat dan datang menghadiri acara dengan tetap menghormati keyakinan masing-masing.",
+            "Mengucapkan selamat melalui pesan, tetapi tidak datang ke acara karena merasa tidak pantas hadir di perayaan agama lain."
+          ],
+          "skor": [
+            3,
+            2,
+            1,
+            5,
+            4
+          ],
+          "bahas": [
+            "Inti situasi: toleransi di lingkungan kantor. Skor tertinggi: menghormati dan ikut serta tanpa melanggar keyakinan sendiri.",
+            "D (5): Menjaga kerukunan dan menunjukkan sikap toleran.",
+            "E (4): Menghormati secara lisan, tetapi tidak ikut hadir sehingga interaksi antarkerja lebih minim.",
+            "A (3): Tidak mengganggu, tetapi bersikap dingin terhadap kerukunan.",
+            "B (2): Datang hanya untuk hidangan menunjukkan sikap tidak hormat.",
+            "C (1): Intoleran dan menuntut perlakuan istimewa bagi agamanya."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-18",
+          "level": "mudah",
+          "tanya": "Seorang teman mengirimkan gambar meme yang menertawakan tradisi adat suku tertentu di daerah Anda, lalu mengajak Anda ikut menyebarkannya ke grup kampus. Sikap Anda adalah ....",
+          "opsi": [
+            "Menyebarkan gambar itu ke grup kampus karena menurut Anda itu hanya candaan biasa.",
+            "Tidak menyebarkannya ke grup mana pun, tetapi juga tidak menanggapi atau menegur teman yang mengirimkan gambar itu ke grup kampus.",
+            "Menyebarkan gambar itu ke grup lain agar lebih banyak orang menikmati candaan tersebut.",
+            "Tidak menyebarkannya, menegur teman dengan santun bahwa gambar itu merendahkan suku, dan meminta menghapusnya.",
+            "Membalas teman dengan candaan yang lebih keras tanpa menyebarkan gambar itu."
+          ],
+          "skor": [
+            2,
+            4,
+            1,
+            5,
+            3
+          ],
+          "bahas": [
+            "Inti situasi: lelucon yang merendahkan suku. Skor tertinggi: menolak menyebarkan, menegur dengan santun, dan meminta menghapus.",
+            "D (5): Menghentikan penyebaran dan mengedukasi teman.",
+            "B (4): Tidak ikut menyebarkan, tetapi teman tidak diberi tahu bahwa gambar itu merendahkan suku.",
+            "E (3): Tidak menyebarkan, tetapi membalas dengan candaan lebih keras justru melanggengkan penghinaan.",
+            "A (2): Menyebarkan konten yang merendahkan suku.",
+            "C (1): Memperluas penyebaran konten yang merendahkan suku."
+          ]
+        },
+        {
+          "id": "tkp-anti-radikalisme-19",
+          "level": "sedang",
+          "tanya": "Anda anggota panitia perayaan hari kemerdekaan di lingkungan tempat tinggal. Seorang warga mengusulkan agar anak-anak dari keluarga pendatang tidak diikutkan dalam lomba karena “bukan warga asli”. Sikap Anda adalah ....",
+          "opsi": [
+            "Menerima usulan itu agar tidak menyinggung warga asli setempat yang hadir dalam rapat panitia.",
+            "Menolak usulan itu dan mengajak warga lain mengucilkan pengusulnya dari kegiatan lingkungan.",
+            "Menyarankan warga tersebut menyampaikan usulannya langsung kepada ketua panitia perayaan.",
+            "Menolak usulan itu, tetapi tidak menjelaskan alasannya sehingga warga tersebut tidak memahami kesalahannya.",
+            "Menolak usulan itu, menjelaskan lomba terbuka bagi semua anak tanpa memandang asal-usul, lalu meminta panitia mengumumkannya."
+          ],
+          "skor": [
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          "bahas": [
+            "Inti situasi: diskriminasi atas dasar asal-usul di kegiatan warga. Skor tertinggi: menolak dan menegaskan inklusivitas secara terbuka.",
+            "E (5): Menolak diskriminasi dan memastikan seluruh warga memahami aturan yang adil.",
+            "D (4): Menolak dengan benar, tetapi tanpa penjelasan sehingga warga lain bisa meniru usulan serupa.",
+            "C (3): Melempar keputusan ke ketua panitia tanpa menyatakan sikap sendiri.",
+            "A (2): Membenarkan diskriminasi agar tidak menyinggung sebagian warga.",
+            "B (1): Mengucilkan pengusul; menggantikan satu diskriminasi dengan diskriminasi lain."
           ]
         }
       ]

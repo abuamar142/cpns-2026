@@ -231,6 +231,175 @@ window.SKD.tes.TWK = {
             'Nilai praksis akan berupa tindakan nyata, misalnya guru mengajar atau orang tua menyekolahkan anak. "Nilai ideal" dan "nilai material" bukan pembagian tingkat nilai yang dimaksud.'
           ],
           trik: 'Ada kata "UU", "peraturan", "kebijakan", "program" → instrumental.'
+        },
+        {
+          id: 'twk-pancasila-10',
+          level: 'mudah',
+          tanya: 'Lima dasar negara yang disampaikan Mr. Soepomo dalam sidang pertama BPUPKI pada 31 Mei 1945 adalah ....',
+          opsi: [
+            'Persatuan, kekeluargaan, keseimbangan lahir dan batin, musyawarah, keadilan rakyat',
+            'Kebangsaan Indonesia, internasionalisme, mufakat, kesejahteraan sosial, ketuhanan yang berkebudayaan',
+            'Peri kebangsaan, peri kemanusiaan, peri ketuhanan, peri kerakyatan, kesejahteraan rakyat',
+            'Ketuhanan Yang Maha Esa, kemanusiaan, persatuan, kerakyatan, keadilan sosial',
+            'Gotong royong, kekeluargaan, musyawarah, kesejahteraan, persatuan'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pasangkan tokoh, tanggal, dan rumusannya: Yamin (29 Mei), Soepomo (31 Mei), Soekarno (1 Juni).',
+            'Soepomo mengusulkan lima dasar: **persatuan, kekeluargaan, keseimbangan lahir dan batin, musyawarah, keadilan rakyat**.',
+            'Opsi kedua adalah usulan Soekarno 1 Juni; opsi ketiga usulan Yamin; opsi keempat rumusan Pancasila dalam UUD 1945; opsi kelima hanya campuran istilah yang tidak sesuai usulan tokoh mana pun.'
+          ],
+          trik: 'Soepomo = negara kekeluargaan: persatuan, kekeluargaan, keseimbangan, musyawarah, keadilan.'
+        },
+        {
+          id: 'twk-pancasila-11',
+          level: 'mudah',
+          tanya: 'Lambang sila keempat Pancasila pada perisai Garuda Pancasila adalah ....',
+          opsi: ['Bintang', 'Rantai', 'Pohon beringin', 'Kepala banteng', 'Padi dan kapas'],
+          kunci: 3,
+          bahas: [
+            'Urutan lambang pada perisai Garuda: bintang (sila 1), rantai (sila 2), pohon beringin (sila 3), kepala banteng (sila 4), padi dan kapas (sila 5).',
+            'Sila keempat, yaitu kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, dilambangkan dengan **kepala banteng**, hewan yang suka berkumpul dan bermusyawarah.',
+            'Bintang melambangkan sila pertama, rantai sila kedua, pohon beringin sila ketiga, sedangkan padi dan kapas melambangkan sila kelima.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-12',
+          level: 'mudah',
+          tanya: 'Lembaga yang mengesahkan UUD 1945 beserta Pancasila di dalam Pembukaannya pada 18 Agustus 1945 adalah ....',
+          opsi: [
+            'BPUPKI, badan penyelidik bentukan Jepang',
+            'Panitia Sembilan, perumus Piagam Jakarta',
+            'Panitia Perancang UUD, dibentuk pada sidang II BPUPKI',
+            'Komite Nasional Indonesia Pusat (KNIP)',
+            'Panitia Persiapan Kemerdekaan Indonesia'
+          ],
+          kunci: 4,
+          bahas: [
+            'Ingat pembagian tugas: BPUPKI merumuskan rancangan, PPKI mengesahkan, KNIP dibentuk setelah pengesahan.',
+            'Pada 18 Agustus 1945, **PPKI** (Panitia Persiapan Kemerdekaan Indonesia) mengesahkan UUD 1945 yang Pembukaannya memuat Pancasila, lalu memilih Presiden dan Wakil Presiden.',
+            'BPUPKI bertugas merumuskan rancangan UUD; Panitia Sembilan menyusun Piagam Jakarta pada 22 Juni 1945; Panitia Perancang UUD dibentuk dalam sidang II BPUPKI; KNIP baru dibentuk pada 22 Agustus 1945 sehingga bukan lembaga yang mengesahkan UUD.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-13',
+          level: 'sedang',
+          tanya: 'Pemerintah daerah mengeluarkan peraturan daerah yang menyesuaikan tata cara pelayanan publik dengan teknologi digital, tanpa mengubah nilai musyawarah dan gotong royong. Dalam kerangka Pancasila sebagai ideologi terbuka, hal tersebut menunjukkan bahwa ....',
+          opsi: [
+            'nilai dasar Pancasila dapat diubah mengikuti perkembangan zaman dan kebutuhan',
+            'nilai instrumental dapat menyesuaikan zaman tanpa mengubah nilai dasar',
+            'nilai praksis kedudukannya lebih tinggi daripada nilai dasar',
+            'Pancasila tidak mengikat kebijakan pemerintah daerah',
+            'setiap perubahan kebijakan berarti perubahan ideologi negara'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pancasila sebagai ideologi terbuka memiliki nilai dasar yang tetap, sedangkan nilai instrumental dan nilai praksisnya dapat berkembang mengikuti kebutuhan zaman.',
+            'Peraturan daerah adalah **nilai instrumental**, yaitu penjabaran nilai dasar. Menyesuaikannya dengan teknologi diperbolehkan selama tidak mengubah nilai dasar Pancasila.',
+            'Opsi pertama keliru karena yang berubah bukan nilai dasar; opsi ketiga salah karena nilai dasar justru menjadi acuan tertinggi; opsi keempat salah karena Pancasila adalah sumber segala sumber hukum yang mengikat pusat dan daerah; opsi kelima salah karena penyesuaian instrumental bukan perubahan ideologi.'
+          ],
+          trik: 'Ideologi terbuka = nilai dasar tetap, cara dan aturan pelaksanaannya boleh berkembang.'
+        },
+        {
+          id: 'twk-pancasila-14',
+          level: 'sedang',
+          tanya: 'Pak Harun pemilik warung di dekat panti asuhan. Ia menjual kebutuhan pokok dengan harga wajar dan mengajari pengurus panti mengelola stok serta memasarkan kerajinan agar panti mandiri. Sikap Pak Harun paling mencerminkan pengamalan sila ....',
+          opsi: ['Pertama', 'Kedua', 'Ketiga', 'Keempat', 'Kelima'],
+          kunci: 4,
+          bahas: [
+            'Tindakan inti Pak Harun: memberi pertolongan agar pihak lain dapat berdiri sendiri dan bersikap adil dalam berdagang.',
+            'Butir pengamalan **sila kelima** antara lain "suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri" dan "mengembangkan sikap adil terhadap sesama".',
+            'Sila pertama berkaitan dengan keimanan dan ibadah; sila kedua menekankan kemanusiaan dan tenggang rasa; sila ketiga tentang persatuan; sila keempat tentang musyawarah. Tidak ada musyawarah atau persoalan persatuan yang menjadi inti kasus ini.'
+          ],
+          trik: 'Menolong orang lain sampai mandiri = butir sila kelima, bukan sekadar belas kasihan.'
+        },
+        {
+          id: 'twk-pancasila-15',
+          level: 'sedang',
+          tanya: 'Pancasila menempatkan "Ketuhanan Yang Maha Esa" sebagai sila pertama. Konsekuensi yang paling tepat bagi kehidupan beragama di Indonesia adalah ....',
+          opsi: [
+            'negara hanya mengakui satu agama tertentu',
+            'setiap daerah boleh menetapkan agama resmi bagi warganya',
+            'setiap penduduk dijamin kebebasan memeluk agama dan beribadat',
+            'warga yang tidak beragama wajib memeluk salah satu agama resmi',
+            'pelaksanaan ibadah harus diatur pemerintah pusat setiap kali'
+          ],
+          kunci: 2,
+          bahas: [
+            'Sila pertama menegaskan bahwa manusia Indonesia percaya dan takwa kepada Tuhan Yang Maha Esa sesuai agama dan kepercayaannya, serta tidak memaksakan agama kepada orang lain.',
+            'Pasal 29 ayat (2) menyatakan: "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu." Ketentuan ini diperkuat Pasal 28E ayat (1) dan ayat (2).',
+            'Opsi satu agama, agama resmi daerah, dan pemaksaan agama bertentangan dengan butir sila pertama serta pasal tersebut. Opsi terakhir salah karena ibadah merupakan hubungan pribadi manusia dengan Tuhan, bukan urusan pengaturan pemerintah setiap kali.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-16',
+          level: 'sulit',
+          tanya: 'Sebuah organisasi kemasyarakatan mengusulkan agar salah satu sila Pancasila diganti dengan rumusan baru melalui kongres organisasi. Sikap yang paling tepat ditinjau dari kedudukan Pancasila sebagai dasar negara adalah ....',
+          opsi: [
+            'mendukung karena Pancasila adalah ideologi terbuka sehingga dapat diubah kapan saja',
+            'mendukung karena kongres organisasi mewakili kehendak rakyat banyak',
+            'menolak karena penggantian rumusan dasar negara hanya dapat dilakukan melalui ketetapan Presiden',
+            'menolak karena Pancasila tercantum dalam Pembukaan UUD 1945 dan bukan wewenang kongres',
+            'menolak, tetapi mengusulkan agar yang diganti hanya nama Pancasila'
+          ],
+          kunci: 3,
+          bahas: [
+            'Rumusan Pancasila yang sah sebagai dasar negara tercantum dalam **Pembukaan UUD 1945 alinea keempat**, dan MPR menyepakati bahwa Pembukaan UUD 1945 tidak diubah.',
+            'Kongres organisasi kemasyarakatan bukan lembaga berwenang mengubah dasar negara. Menolak usulan tersebut adalah sikap yang tepat.',
+            'Ideologi terbuka memungkinkan penjabaran nilai instrumental, bukan penggantian nilai dasar. Kongres ormas tidak mewakili MPR sebagai lembaga yang berwenang mengubah UUD. Ketetapan Presiden juga bukan mekanisme perubahan konstitusi, dan mengganti nama tidak menyelesaikan masalah karena yang diusulkan adalah perubahan dasar negara.'
+          ],
+          trik: 'Ideologi terbuka ≠ nilai dasar bisa diganti; Pembukaan UUD 1945 tidak diubah.'
+        },
+        {
+          id: 'twk-pancasila-17',
+          level: 'sulit',
+          tanya: 'Dalam rapat OSIS, ketua memaksa agar dilakukan pemungutan suara cepat tanpa memberi kesempatan kelompok minoritas menyampaikan pendapat. Seorang anggota mengusulkan agar keputusan ditinjau ulang melalui musyawarah dengan mendengarkan semua pihak, tetapi tetap menjalankan keputusan sementara yang sudah sah. Sikap anggota tersebut paling tepat dinilai sebagai ....',
+          opsi: [
+            'pengamalan sila keempat karena mengutamakan musyawarah dan menjalankan keputusan yang sah',
+            'pelanggaran sila keempat karena menolak hasil pemungutan suara yang telah sah dan mengikat',
+            'pengamalan sila ketiga karena menjaga persatuan kelompok mayoritas warga',
+            'pengamalan sila kedua karena membela hak minoritas semata',
+            'sikap tidak konsisten karena mengusulkan peninjauan hasil keputusan'
+          ],
+          kunci: 0,
+          bahas: [
+            'Sila keempat menuntut musyawarah untuk mufakat dengan semangat kekeluargaan, kesempatan setiap anggota menyampaikan pendapat, serta iktikad baik menerima dan melaksanakan keputusan yang sah.',
+            'Anggota itu tetap menjalankan keputusan sementara yang sah sambil mengusulkan peninjauan secara musyawarah agar semua pihak didengar. Sikapnya sejalan dengan sila keempat.',
+            'Ia tidak menolak hasil lebih dahulu karena keputusan sementara tetap dijalankan. Silanya bukan sekadar sila ketiga (persatuan) atau sila kedua (kemanusiaan), karena intinya prosedur musyawarah dan pelaksanaan keputusan. Mengusulkan peninjauan justru konsisten dengan perbaikan musyawarah.'
+          ],
+          trik: 'Menjalankan keputusan sah sambil membuka ruang musyawarah = sila 4.'
+        },
+        {
+          id: 'twk-pancasila-18',
+          level: 'sulit',
+          tanya: 'Di sebuah kantor, seorang petugas kebersihan kerap diolok-olok rekan kerja karena berasal dari keluarga sederhana. Seorang pegawai lain menghentikan olok-olok itu, membela petugas kebersihan, dan mengajak semua bersikap setara tanpa memandang kedudukan sosial. Sikap pegawai tersebut paling mencerminkan pengamalan sila ....',
+          opsi: ['Pertama', 'Kedua', 'Ketiga', 'Keempat', 'Kelima'],
+          kunci: 1,
+          bahas: [
+            'Tindakan inti pegawai: membela korban olok-olok dan menegaskan persamaan derajat manusia tanpa memandang kedudukan sosial.',
+            'Sila **kedua** menuntut pengakuan persamaan derajat, hak, dan kewajiban tanpa membeda-bedakan kedudukan sosial, serta keberanian membela kebenaran dan keadilan.',
+            'Sila kelima lebih menekankan keadilan sosial dalam pembagian manfaat ekonomi, bukan sikap setara terhadap sesama manusia. Sila pertama, ketiga, dan keempat tidak menjadi inti tindakan tersebut.'
+          ],
+          trik: 'Membela martabat manusia dan menolak merendahkan orang karena kedudukan sosial = sila kedua.'
+        },
+        {
+          id: 'twk-pancasila-19',
+          level: 'sedang',
+          tanya: 'Peringatan Hari Kesaktian Pancasila setiap 1 Oktober berkaitan dengan peristiwa ....',
+          opsi: [
+            'Sumpah Pemuda tahun 1928',
+            'Konferensi Meja Bundar tahun 1949',
+            'Gerakan 30 September tahun 1965',
+            'Agresi Militer Belanda II tahun 1948',
+            'Pembentukan BPUPKI tahun 1945'
+          ],
+          kunci: 2,
+          bahas: [
+            'Hari Kesaktian Pancasila diperingati setiap **1 Oktober** untuk mengenang peristiwa Gerakan 30 September 1965 dan meneguhkan Pancasila sebagai dasar negara.',
+            'Jangan tertukar dengan Hari Lahir Pancasila yang diperingati setiap 1 Juni.',
+            'Sumpah Pemuda diperingati 28 Oktober; Konferensi Meja Bundar menghasilkan RIS pada 1949; Agresi Militer Belanda II terjadi Desember 1948; BPUPKI dibentuk 29 April 1945.'
+          ],
+          trik: '1 Juni = Lahir Pancasila; 1 Oktober = Kesaktian Pancasila.'
         }
       ]
     },
@@ -473,6 +642,189 @@ window.SKD.tes.TWK = {
             'MK hanya menguji UU terhadap UUD. KY, DPD, dan BPK bukan lembaga yang menguji peraturan.'
           ],
           trik: 'Kata "daerah" di DPD sering menjebak; perda tetap diuji di MA.'
+        },
+        {
+          id: 'twk-uud-10',
+          level: 'mudah',
+          tanya: 'Pasal 31 ayat (4) UUD NRI Tahun 1945 hasil amendemen keempat mengamanatkan anggaran pendidikan sekurang-kurangnya ....',
+          opsi: [
+            '10 persen dari APBN dan APBD',
+            '15 persen dari APBN dan APBD',
+            '20 persen dari APBN dan APBD',
+            '25 persen dari APBN dan APBD',
+            '30 persen dari APBN dan APBD'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pasal 31 ayat (4) UUD NRI Tahun 1945 hasil amendemen keempat (2002) menyatakan: "Negara memprioritaskan anggaran pendidikan sekurang-kurangnya **dua puluh persen** dari anggaran pendapatan dan belanja negara serta dari anggaran pendapatan dan belanja daerah untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional."',
+            'Jadi angka yang tepat adalah 20 persen dari APBN dan APBD, sesuai opsi C.',
+            'Angka 10, 15, 25, dan 30 persen tidak tercantum dalam Pasal 31 ayat (4).'
+          ],
+          trik: 'Pendidikan = 20 persen APBN dan APBD.'
+        },
+        {
+          id: 'twk-uud-11',
+          level: 'mudah',
+          tanya: 'Lembaga negara yang berwenang mengusulkan pengangkatan hakim agung dan menjaga kehormatan, keluhuran martabat, serta perilaku hakim adalah ....',
+          opsi: [
+            'Komisi Yudisial',
+            'Mahkamah Agung',
+            'Mahkamah Konstitusi',
+            'Dewan Perwakilan Rakyat',
+            'Majelis Permusyawaratan Rakyat'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pasal 24B ayat (1) UUD NRI Tahun 1945 menyebut Komisi Yudisial bersifat mandiri yang berwenang mengusulkan pengangkatan hakim agung dan mempunyai wewenang lain dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim.',
+            'Jadi lembaga yang dimaksud adalah **Komisi Yudisial**.',
+            'Mahkamah Agung dan Mahkamah Konstitusi adalah lembaga peradilan; DPR dan MPR adalah lembaga politik yang tidak mengusulkan pengangkatan hakim agung.'
+          ]
+        },
+        {
+          id: 'twk-uud-12',
+          level: 'mudah',
+          tanya: 'Menurut Pasal 22E ayat (1) UUD NRI Tahun 1945, pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, adil, dan ....',
+          opsi: [
+            'setiap dua tahun sekali',
+            'setiap tiga tahun sekali',
+            'setiap empat tahun sekali',
+            'setiap lima tahun sekali',
+            'setiap enam tahun sekali'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 22E ayat (1): "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali."',
+            'Periode lima tahun sesuai masa jabatan Presiden, DPR, DPD, dan DPRD.',
+            'Angka dua, tiga, empat, dan enam tahun tidak sesuai dengan bunyi pasal tersebut.'
+          ],
+          trik: 'Pemilu = lima tahun sekali (Pasal 22E ayat 1).'
+        },
+        {
+          id: 'twk-uud-13',
+          level: 'sedang',
+          tanya: 'Dalam mengangkat duta, menurut Pasal 13 ayat (2) UUD NRI Tahun 1945, Presiden memperhatikan pertimbangan ....',
+          opsi: [
+            'Majelis Permusyawaratan Rakyat',
+            'Dewan Perwakilan Rakyat',
+            'Dewan Perwakilan Daerah',
+            'Mahkamah Agung',
+            'Mahkamah Konstitusi'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pasal 13 ayat (1) menyatakan Presiden mengangkat duta dan konsul; ayat (2) menyatakan dalam hal mengangkat duta, Presiden memperhatikan pertimbangan **Dewan Perwakilan Rakyat**.',
+            'Pasal 13 ayat (3) juga menyebut Presiden menerima penempatan duta negara lain dengan memperhatikan pertimbangan DPR.',
+            'MPR, DPD, MA, dan MK tidak diberi kewenangan memberi pertimbangan dalam pengangkatan duta menurut Pasal 13.'
+          ],
+          trik: 'Duta = ranah diplomasi Presiden, tetapi tetap memperhatikan pertimbangan DPR.'
+        },
+        {
+          id: 'twk-uud-14',
+          level: 'sedang',
+          tanya: 'Menjelang unjuk rasa yang dinilai berpotensi memicu bentrokan, pemerintah daerah dan aparat keamanan membatasi lokasi serta waktu penyampaian pendapat melalui ketentuan yang berlandaskan undang-undang. Ditinjau dari UUD NRI Tahun 1945, tindakan tersebut ....',
+          opsi: [
+            'tidak dapat dibenarkan karena kebebasan berpendapat termasuk hak yang tidak dapat dikurangi dalam keadaan apa pun',
+            'tidak dapat dibenarkan karena pembatasan hanya boleh dilakukan oleh Presiden secara langsung',
+            'dapat dibenarkan karena seluruh hak konstitusional warga dapat dibatasi kapan saja oleh aparat',
+            'dapat dibenarkan meskipun tanpa dasar undang-undang asalkan ada persetujuan lisan pejabat setempat',
+            'dapat dibenarkan sepanjang diatur dengan undang-undang untuk menjamin hak orang lain serta ketertiban umum'
+          ],
+          kunci: 4,
+          bahas: [
+            'Kebebasan berserikat, berkumpul, dan mengeluarkan pendapat dijamin Pasal 28E ayat (3), tetapi tidak termasuk daftar hak yang tidak dapat dikurangi dalam Pasal 28I ayat (1).',
+            'Pasal 28J ayat (2) membolehkan pembatasan hak dengan undang-undang semata-mata untuk menjamin pengakuan serta penghormatan atas hak dan kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai pertimbangan moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam suatu masyarakat demokratis.',
+            'Opsi pertama salah karena hak ini dapat dibatasi undang-undang; opsi kedua dan keempat salah karena pembatasan harus berdasarkan undang-undang, bukan keputusan Presiden atau izin lisan; opsi ketiga salah karena pembatasan tidak boleh sewenang-wenang dan tetap terikat syarat Pasal 28J ayat (2).'
+          ],
+          trik: 'Kebebasan berpendapat bisa dibatasi, tetapi harus dengan UU dan beralasan kuat (Pasal 28J ayat 2).'
+        },
+        {
+          id: 'twk-uud-15',
+          level: 'sulit',
+          tanya: 'Seorang anggota DPD mengklaim bahwa DPD berwenang menetapkan undang-undang tentang pemekaran daerah. Ia juga berpendapat bahwa DPD dapat mengajukan rancangan undang-undang tersebut kepada DPR dan ikut membahasnya. Penilaian yang paling tepat berdasarkan UUD NRI Tahun 1945 adalah ....',
+          opsi: [
+            'kedua klaim benar karena DPD adalah bagian dari MPR',
+            'klaim pertama benar karena DPD ikut menetapkan undang-undang bersama DPR',
+            'kedua klaim salah karena DPD hanya berwenang mengawasi pemerintah daerah',
+            'klaim pertama salah, klaim kedua benar: DPD dapat mengajukan dan ikut membahas RUU pemekaran',
+            'klaim pertama benar dan klaim kedua salah karena DPD hanya memberi pertimbangan atas RUU tersebut'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 22D ayat (1) menyatakan DPD dapat mengajukan RUU kepada DPR yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah; ayat (2) menyatakan DPD ikut membahas RUU tersebut.',
+            'Namun kekuasaan membentuk undang-undang dipegang DPR (Pasal 20 ayat 1). DPD tidak ikut menetapkan undang-undang, sehingga klaim pertama salah dan klaim kedua benar.',
+            'Opsi A salah karena susunan MPR (DPR dan DPD) tidak memberi DPD kekuasaan membentuk UU; opsi B salah karena penetapan UU adalah wewenang DPR; opsi C salah karena wewenang DPD tidak terbatas pada pengawasan pemerintah daerah; opsi E keliru karena DPD tidak sekadar memberi pertimbangan untuk RUU otonomi daerah, melainkan dapat mengajukan dan ikut membahasnya.'
+          ],
+          trik: 'DPD: mengajukan RUU + ikut membahas + memberi pertimbangan; DPR: menetapkan UU.'
+        },
+        {
+          id: 'twk-uud-16',
+          level: 'sedang',
+          tanya: 'Seorang anggota DPD menyatakan dirinya ikut memilih anggota Badan Pemeriksa Keuangan karena BPK memeriksa keuangan daerah. Berdasarkan UUD NRI Tahun 1945, pernyataan yang paling tepat adalah ....',
+          opsi: [
+            'Anggota BPK dipilih oleh DPD dan diresmikan oleh Presiden tanpa melibatkan DPR sama sekali dalam pemilihan',
+            'Anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD dan diresmikan oleh Presiden',
+            'Anggota BPK dipilih oleh Presiden dengan persetujuan DPR',
+            'Anggota BPK dipilih oleh MPR atas usul DPD',
+            'Anggota BPK dipilih oleh DPR dan diresmikan oleh Ketua DPD'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pasal 23F ayat (1): "Anggota Badan Pemeriksa Keuangan dipilih oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dan diresmikan oleh Presiden."',
+            'Jadi DPD hanya memberi pertimbangan; pemilihan tetap oleh DPR dan peresmian oleh Presiden.',
+            'Opsi yang menempatkan DPD sebagai pemilih, Presiden sebagai pemilih, MPR sebagai pemilih, atau Ketua DPD sebagai peresmian tidak sesuai dengan Pasal 23F.',
+            'Sebagai catatan, Pasal 23E ayat (2) memang menyatakan hasil pemeriksaan BPK diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya, tetapi penyerahan hasil pemeriksaan bukan berarti DPD memilih anggota BPK.'
+          ],
+          trik: 'DPR memilih, DPD memberi pertimbangan, Presiden meresmikan (Pasal 23F).'
+        },
+        {
+          id: 'twk-uud-17',
+          level: 'sedang',
+          tanya: 'Sebuah pabrik membuang limbah ke sungai yang menjadi sumber air bersih warga. Warga mengadu karena kesehatan dan lingkungan tempat tinggal mereka terancam. Hak konstitusional warga yang paling langsung dilanggar diatur dalam Pasal ....',
+          opsi: ['28A', '28B', '28C', '28D', '28H'],
+          kunci: 4,
+          bahas: [
+            'Pasal 28H ayat (1) menyatakan setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan mendapatkan lingkungan hidup yang baik dan sehat serta berhak memperoleh pelayanan kesehatan.',
+            'Pencemaran sungai yang mengancam kesehatan dan lingkungan tempat tinggal paling langsung melanggar hak atas lingkungan hidup yang baik dan sehat dalam Pasal 28H.',
+            'Pasal 28A mengatur hak hidup; Pasal 28B keluarga dan anak; Pasal 28C pengembangan diri dan pendidikan; Pasal 28D kepastian hukum dan perlakuan yang sama. Meskipun Pasal 28A terkait hidup, yang paling langsung adalah lingkungan sehat dan pelayanan kesehatan di 28H.'
+          ]
+        },
+        {
+          id: 'twk-uud-18',
+          level: 'sulit',
+          tanya: 'Wakil Presiden mengundurkan diri di tengah masa jabatan. Menurut Pasal 8 ayat (2) UUD NRI Tahun 1945, langkah yang harus dilakukan adalah ....',
+          opsi: [
+            'Presiden mengangkat Wakil Presiden baru tanpa perlu persetujuan lembaga negara lain',
+            'DPR memilih Wakil Presiden baru dalam waktu 30 hari',
+            'MPR memilih Wakil Presiden dari dua calon usulan Presiden paling lambat 60 hari',
+            'Mahkamah Konstitusi menetapkan Wakil Presiden baru atas usul DPR',
+            'pemilihan umum Presiden dan Wakil Presiden diulang'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pasal 8 ayat (2): "Dalam hal terjadi kekosongan Wakil Presiden, selambat-lambatnya dalam waktu enam puluh hari, Majelis Permusyawaratan Rakyat menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan oleh Presiden."',
+            'Jadi mekanismenya: Presiden mengusulkan dua calon, MPR bersidang memilih selambat-lambatnya 60 hari.',
+            'Opsi pengangkatan langsung oleh Presiden atau penetapan oleh MK tidak sesuai pasal; DPR tidak memilih Wakil Presiden dalam mekanisme ini; pemilu ulang tidak diperlukan karena pengisian kekosongan dilakukan oleh MPR.'
+          ],
+          trik: 'Kekosongan Wapres = 60 hari, MPR pilih dari 2 calon usulan Presiden.'
+        },
+        {
+          id: 'twk-uud-19',
+          level: 'sedang',
+          tanya: 'Pasal 33 ayat (4) UUD NRI Tahun 1945 hasil amendemen keempat menyatakan bahwa perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip ....',
+          opsi: [
+            'kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional',
+            'persaingan bebas, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta keseimbangan ekonomi nasional',
+            'kekeluargaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, monopoli negara, serta keseimbangan kemajuan ekonomi nasional',
+            'kebersamaan, efisiensi berkeadilan, berkelanjutan, liberalisme, kemandirian, serta keseimbangan anggaran dan kesatuan ekonomi nasional',
+            'kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, sentralisasi ekonomi, kemandirian, serta keseimbangan kemajuan dan kesatuan ekonomi nasional'
+          ],
+          kunci: 0,
+          bahas: [
+            'Bunyi Pasal 33 ayat (4): "Perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional."',
+            'Opsi pertama memuat keenam prinsip tersebut secara lengkap.',
+            'Opsi lain memasukkan unsur yang tidak ada dalam pasal, yaitu persaingan bebas, monopoli negara, liberalisme, atau sentralisasi ekonomi, dan ada pula yang mengubah frasa keseimbangan kemajuan dan kesatuan ekonomi nasional. Pasal 33 ayat (1) memang menyebut asas kekeluargaan, tetapi itu aturan tersendiri, bukan rumusan prinsip Pasal 33 ayat (4).'
+          ],
+          trik: 'Pasal 33 ayat 4 = demokrasi ekonomi: kebersamaan, efisiensi berkeadilan, berkelanjutan, wawasan lingkungan, kemandirian, keseimbangan.'
         }
       ]
     },
@@ -708,6 +1060,173 @@ window.SKD.tes.TWK = {
             'Opsi pertama sesuai dengan garis waktu tersebut.',
             'Dekret 1959 justru mengembalikan UUD 1945 dalam negara kesatuan; 1945 Indonesia berbentuk kesatuan; Deklarasi Djuanda soal wilayah laut; amandemen 1999 tidak mengubah bentuk negara.'
           ]
+        },
+        {
+          id: 'twk-nkri-10',
+          level: 'mudah',
+          tanya: 'Empat konsensus dasar kebangsaan yang menjadi kesepakatan bersama bangsa Indonesia dalam kehidupan berbangsa dan bernegara adalah ....',
+          opsi: [
+            'Pancasila, UUD 1945, NKRI, dan Sumpah Pemuda',
+            'Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika',
+            'Pancasila, Piagam Jakarta, NKRI, dan Bhinneka Tunggal Ika',
+            'UUD 1945, Deklarasi Djuanda, NKRI, dan Sumpah Pemuda',
+            'Pancasila, UUD 1945, Deklarasi Djuanda, dan Bhinneka Tunggal Ika'
+          ],
+          kunci: 1,
+          bahas: [
+            'Empat konsensus dasar berbangsa dan bernegara yang biasa dirumuskan adalah **Pancasila**, **UUD 1945**, **Negara Kesatuan Republik Indonesia**, dan **Bhinneka Tunggal Ika**.',
+            'Keempatnya saling menguatkan: Pancasila sebagai dasar negara, UUD 1945 sebagai konstitusi, NKRI sebagai bentuk negara, dan Bhinneka Tunggal Ika sebagai semboyan pemersatu keberagaman.',
+            'Sumpah Pemuda, Piagam Jakarta, dan Deklarasi Djuanda adalah tonggak sejarah penting, tetapi bukan bagian dari rumusan empat konsensus dasar tersebut.'
+          ],
+          trik: 'Konsensus dasar: Pancasila – UUD 1945 – NKRI – Bhinneka Tunggal Ika.'
+        },
+        {
+          id: 'twk-nkri-11',
+          level: 'mudah',
+          tanya: 'Gagasan pendirian Budi Utomo pada 1908 berawal dari saran dr. Wahidin Soedirohoesodo kepada pelajar STOVIA agar membentuk organisasi yang bertujuan ....',
+          opsi: [
+            'memajukan pengajaran dan kebudayaan',
+            'menuntut kemerdekaan Indonesia segera',
+            'membentuk tentara rakyat bersenjata',
+            'menggulingkan pemerintah kolonial dengan kekerasan',
+            'menyatukan kerajaan-kerajaan Nusantara'
+          ],
+          kunci: 0,
+          bahas: [
+            'Budi Utomo didirikan di Jakarta pada 20 Mei 1908 oleh pelajar STOVIA, antara lain dr. Soetomo, atas gagasan dr. Wahidin Soedirohoesodo.',
+            'Tujuan awal Budi Utomo bersifat sosial budaya, yaitu **memajukan pengajaran dan kebudayaan**, belum menuntut kemerdekaan secara politik.',
+            'Opsi kemerdekaan segera, tentara rakyat, kekerasan, dan penyatuan kerajaan tidak sesuai dengan tujuan awal Budi Utomo yang moderat dan berfokus pada pendidikan serta kebudayaan.'
+          ],
+          trik: 'Budi Utomo awal: pendidikan dan kebudayaan, belum politik.'
+        },
+        {
+          id: 'twk-nkri-12',
+          level: 'mudah',
+          tanya: 'Kongres Pemuda II yang menghasilkan Sumpah Pemuda diselenggarakan pada 27–28 Oktober 1928 di ....',
+          opsi: ['Surabaya', 'Yogyakarta', 'Bandung', 'Batavia', 'Semarang'],
+          kunci: 3,
+          bahas: [
+            'Kongres Pemuda II diselenggarakan di Batavia (sekarang Jakarta) pada 27–28 Oktober 1928 dan menghasilkan Sumpah Pemuda.',
+            'Sidang terakhirnya digelar di Gedung Kramat 106, tempat lagu Indonesia Raya karya W.R. Supratman juga diperdengarkan.',
+            'Surabaya, Yogyakarta, Bandung, dan Semarang pernah menjadi kota pergerakan, tetapi bukan tempat Kongres Pemuda II.'
+          ]
+        },
+        {
+          id: 'twk-nkri-13',
+          level: 'mudah',
+          tanya: 'Naskah Proklamasi Kemerdekaan Indonesia yang dibacakan Soekarno pada 17 Agustus 1945 diketik oleh ....',
+          opsi: ['Ahmad Soebardjo', 'Mohammad Hatta', 'Latief Hendraningrat', 'Sukarni', 'Sayuti Melik'],
+          kunci: 4,
+          bahas: [
+            'Naskah proklamasi dirumuskan di rumah Laksamana Maeda oleh Soekarno, Mohammad Hatta, dan Ahmad Soebardjo, lalu diketik oleh **Sayuti Melik**.',
+            'Pembacaan teks proklamasi dilakukan Soekarno didampingi Hatta di Jalan Pegangsaan Timur 56, Jakarta.',
+            'Ahmad Soebardjo ikut merumuskan naskah; Hatta mendampingi pembacaan; Latief Hendraningrat mengibarkan bendera bersama Suhud; Sukarni mengusulkan agar naskah ditandatangani Soekarno dan Hatta.'
+          ],
+          trik: 'Perumus: Soekarno–Hatta–Soebardjo; pengetik: Sayuti Melik.'
+        },
+        {
+          id: 'twk-nkri-14',
+          level: 'sedang',
+          tanya: 'Di kantor pelayanan, seorang warga bernama Pak Imron mendapat informasi antrean yang lebih lambat karena logat dan asal daerahnya. Seorang ASN yang menyaksikan hal itu sebaiknya ....',
+          opsi: [
+            'membiarkan agar tidak mencampuri urusan pegawai lain',
+            'meminta Pak Imron pulang dan kembali pada hari lain',
+            'menegur praktik itu, memastikan Pak Imron dilayani sesuai urutan, lalu melapor ke atasan',
+            'meminta Pak Imron menggunakan bahasa daerah yang sama dengan petugas',
+            'memindahkan Pak Imron ke loket lain tanpa menyinggung petugas yang bersangkutan agar cepat selesai'
+          ],
+          kunci: 2,
+          bahas: [
+            'Rasa kebangsaan dan Bhinneka Tunggal Ika menuntut perlakuan setara terhadap setiap warga tanpa membeda-bedakan suku, asal daerah, atau logat.',
+            'Sikap terbaik adalah menegur, memastikan layanan sesuai urutan, dan melaporkan agar praktik diskriminatif tidak berulang.',
+            'Membiarkan atau meminta warga kembali tidak menyelesaikan keluhan; meminta warga mengganti bahasa justru membebani korban; memindahkan tanpa menyinggung petugas hanya menutupi masalah tanpa memperbaiki layanan.'
+          ]
+        },
+        {
+          id: 'twk-nkri-15',
+          level: 'sedang',
+          tanya: 'Warga sebuah desa terdiri atas pemeluk beberapa agama. Saat musim kemarau, kelompok pemuda dari satu agama mengusulkan pembangunan sumur bersama, tetapi sebagian warga lain ragu ikut karena perbedaan keyakinan. Sikap kepala desa yang paling sesuai dengan Bhinneka Tunggal Ika adalah ....',
+          opsi: [
+            'mengajak warga bermusyawarah agar sumur dikelola bersama secara gotong royong',
+            'meminta kelompok yang mengusulkan membangun sumur hanya untuk warganya sendiri',
+            'menyerahkan seluruh urusan air kepada pemerintah kabupaten saja tanpa musyawarah',
+            'menetapkan bahwa sumur hanya boleh dipakai oleh warga yang ikut membangun',
+            'menunda musyawarah sampai semua warga menganut agama yang sama'
+          ],
+          kunci: 0,
+          bahas: [
+            'Bhinneka Tunggal Ika memandang keberagaman sebagai kekayaan yang tetap terikat dalam persatuan; kerja sama sosial tidak boleh terhalang perbedaan keyakinan.',
+            'Musyawarah untuk menjelaskan manfaat bersama dan pengelolaan gotong royong tanpa diskriminasi adalah tindakan yang paling tepat.',
+            'Opsi sumur khusus satu kelompok, hanya untuk yang membangun, menunda sampai agama sama, atau melempar seluruh tanggung jawab ke kabupaten tidak membangun kerukunan dan dapat memicu perpecahan.'
+          ]
+        },
+        {
+          id: 'twk-nkri-16',
+          level: 'sedang',
+          tanya: 'Sebuah perusahaan di Papua memerlukan tenaga kerja. Sebagian karyawan dari luar daerah enggan bekerja sama dengan karyawan lokal karena perbedaan budaya. Tindakan manajemen yang paling sesuai dengan wawasan nusantara dalam aspek sosial budaya adalah ....',
+          opsi: [
+            'memisahkan tim berdasarkan daerah asal masing-masing agar tidak terjadi gesekan',
+            'memprioritaskan karyawan dari daerah yang sama dengan pimpinan',
+            'melarang karyawan membawa kebiasaan budaya daerah masing-masing',
+            'membiarkan karyawan menyelesaikan masalahnya sendiri',
+            'mengadakan dialog dan kerja sama lintas budaya agar saling menghargai'
+          ],
+          kunci: 4,
+          bahas: [
+            'Wawasan nusantara aspek sosial budaya memandang masyarakat Indonesia sebagai satu kesatuan dengan keragaman budaya yang dihargai, bukan dijadikan sekat.',
+            'Dialog dan kerja sama lintas budaya membangun pemahaman dan persatuan di tempat kerja.',
+            'Memisahkan tim, memprioritaskan satu daerah, atau melarang ekspresi budaya memperkuat primordialisme; membiarkan masalah justru berisiko menimbulkan konflik.'
+          ]
+        },
+        {
+          id: 'twk-nkri-17',
+          level: 'sedang',
+          tanya: 'Wawasan nusantara mewujudkan kepulauan Indonesia sebagai satu kesatuan dalam bidang ....',
+          opsi: [
+            'politik dan ekonomi saja tanpa aspek lain',
+            'politik, ekonomi, dan sosial budaya saja tanpa hankam',
+            'politik, ekonomi, sosial budaya, serta pertahanan dan keamanan',
+            'sosial budaya dan pertahanan keamanan saja tanpa politik dan ekonomi',
+            'ekonomi, pertahanan dan keamanan, serta hukum internasional saja'
+          ],
+          kunci: 2,
+          bahas: [
+            'Wawasan nusantara memandang wilayah Indonesia sebagai satu kesatuan **politik, ekonomi, sosial budaya, serta pertahanan dan keamanan**.',
+            'Keempat aspek itu tidak dipisahkan karena keempatnya saling menopang keutuhan negara kepulauan.',
+            'Opsi yang hanya menyebut satu, dua, atau tiga bidang tidak lengkap; hukum internasional bukan salah satu dari empat kesatuan wilayah tersebut.'
+          ],
+          trik: 'Wawasan nusantara: satu kesatuan politik, ekonomi, sosial budaya, hankam.'
+        },
+        {
+          id: 'twk-nkri-18',
+          level: 'sulit',
+          tanya: 'Berdasarkan hukum laut internasional yang diratifikasi Indonesia melalui UU No. 17 Tahun 1985, lebar laut teritorial Indonesia diukur dari garis pangkal kepulauan adalah ....',
+          opsi: ['3 mil laut', '6 mil laut', '9 mil laut', '12 mil laut', '200 mil laut'],
+          kunci: 3,
+          bahas: [
+            'UNCLOS 1982 mengakui konsep negara kepulauan yang diperjuangkan Indonesia melalui Deklarasi Djuanda 1957.',
+            'Laut teritorial negara pantai dan negara kepulauan adalah **12 mil laut** dari garis pangkal; ZEE adalah 200 mil laut dari garis pangkal.',
+            'Angka 3 mil adalah aturan lama TZMKO 1939 sebelum Deklarasi Djuanda; 200 mil adalah lebar ZEE, bukan laut teritorial; 6 dan 9 mil tidak diatur dalam UNCLOS untuk laut teritorial.'
+          ],
+          trik: 'Laut teritorial 12 mil; ZEE 200 mil.'
+        },
+        {
+          id: 'twk-nkri-19',
+          level: 'sulit',
+          tanya: 'Seorang ASN melihat unggahan di media sosial yang mengajak warga suatu daerah memboikot produk dari daerah lain karena perbedaan suku. Unggahan itu mulai ramai dibagikan. Tindakan ASN yang paling tepat adalah ....',
+          opsi: [
+            'membagikan unggahan itu ke grup warga agar mereka tahu siapa yang memulai',
+            'tidak menyebarkan ulang, melapor ke kanal resmi, dan mengajak warga menolak boikot',
+            'membalas unggahan itu dengan ejekan terhadap suku pembuatnya',
+            'diam saja karena unggahan itu bukan urusan dirinya sebagai ASN',
+            'menyarankan warga hanya membeli produk dari daerahnya sendiri agar ekonomi daerahnya maju'
+          ],
+          kunci: 1,
+          bahas: [
+            'Ajakan memboikot produk berbasis suku berpotensi memecah belah persatuan dan melanggar prinsip Bhinneka Tunggal Ika.',
+            'Sikap terbaik adalah tidak memperluas penyebaran, melaporkan konten melalui saluran resmi, dan mengedukasi warga agar menolak provokasi kebencian.',
+            'Membagikan atau membalas dengan ejekan justru memperkeruh konflik; diam tidak meredam penyebaran hoaks; saran membeli produk daerah sendiri mengarah pada chauvinisme kedaerahan.'
+          ]
         }
       ]
     },
@@ -928,6 +1447,188 @@ window.SKD.tes.TWK = {
             'Fokus kasus adalah **kesiapan diri**: kebugaran fisik, kesehatan mental, disiplin, dan keterampilan menghadapi keadaan darurat.',
             'Kesiapan seperti itu adalah inti nilai **kemampuan awal bela negara**.',
             'Rela berkorban menuntut adanya pengorbanan nyata untuk kepentingan umum; cinta tanah air, kesadaran berbangsa, dan kesetiaan pada Pancasila tidak secara khusus menyoroti kesiapan fisik dan mental.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-10',
+          level: 'mudah',
+          tanya: 'Rani selalu memilih produk lokal ketika kualitas dan harganya setara dengan produk impor, lalu merekomendasikannya kepada rekan-rekannya. Perilaku Rani paling mencerminkan nilai dasar bela negara ....',
+          opsi: [
+            'Cinta tanah air',
+            'Sadar berbangsa dan bernegara',
+            'Setia pada Pancasila sebagai ideologi negara',
+            'Rela berkorban untuk bangsa dan negara',
+            'Kemampuan awal bela negara'
+          ],
+          kunci: 0,
+          bahas: [
+            'Membeli dan merekomendasikan produk dalam negeri yang setara mutunya adalah wujud kebanggaan pada bangsa sendiri, yaitu nilai **cinta tanah air**.',
+            'Sadar berbangsa dan bernegara tampak pada ketaatan hukum serta pelaksanaan hak dan kewajiban; setia pada Pancasila tampak pada pengamalan nilai sila dan penolakan paham anti-Pancasila.',
+            'Rela berkorban menuntut pengorbanan tenaga, waktu, atau harta untuk kepentingan umum; kemampuan awal bela negara menyangkut kesiapan fisik, mental, dan keterampilan menghadapi ancaman.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-11',
+          level: 'mudah',
+          tanya: 'Warga sebuah desa bergotong royong memperbaiki jembatan desa pada akhir pekan tanpa mengharapkan imbalan. Dalam konteks bela negara, tindakan tersebut mencerminkan nilai ....',
+          opsi: [
+            'Sadar berbangsa dan bernegara',
+            'Setia pada Pancasila sebagai ideologi negara',
+            'Rela berkorban untuk bangsa dan negara',
+            'Cinta tanah air',
+            'Kemampuan awal bela negara'
+          ],
+          kunci: 2,
+          bahas: [
+            'Menyerahkan waktu dan tenaga untuk kepentingan umum tanpa pamrih adalah ciri nilai **rela berkorban untuk bangsa dan negara**.',
+            'Cinta tanah air lebih menonjol pada kebanggaan terhadap produk dan budaya bangsa; sadar berbangsa dan bernegara menekankan ketaatan hukum serta hak dan kewajiban.',
+            'Kesetiaan pada Pancasila tampak pada pengamalan nilai sila, sedangkan kemampuan awal bela negara menyangkut kesiapan diri. Keduanya tidak menjadi penekanan kasus.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-12',
+          level: 'mudah',
+          tanya: 'Menurut UU No. 3 Tahun 2002 tentang Pertahanan Negara, salah satu wujud keikutsertaan warga negara dalam upaya bela negara adalah ....',
+          opsi: [
+            'Mengikuti pendidikan kewarganegaraan',
+            'Mengikuti pelatihan bela negara yang dikelola partai politik',
+            'Menolak pelatihan dasar kemiliteran secara wajib',
+            'Menyerahkan seluruh urusan keamanan kepada TNI dan Polri',
+            'Menghindari kegiatan pengabdian sesuai profesi'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pasal 9 ayat (2) UU No. 3 Tahun 2002 menyebut empat wujud keikutsertaan: pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI, dan pengabdian sesuai profesi.',
+            'Opsi A tepat karena pendidikan kewarganegaraan termasuk salah satu wujud yang diatur undang-undang.',
+            'B bukan wujud yang diatur; C dan E justru menolak atau menghindari wujud yang sah; D bertentangan dengan sistem pertahanan dan keamanan rakyat semesta yang melibatkan rakyat sebagai kekuatan pendukung.'
+          ],
+          trik: 'Empat wujud bela negara: pendidikan kewarganegaraan, pelatihan dasar kemiliteran, prajurit TNI, dan pengabdian sesuai profesi.'
+        },
+        {
+          id: 'twk-belanegara-13',
+          level: 'sedang',
+          tanya: 'Seorang pegawai dinas kependudukan menerima surel berisi tautan yang meminta nama pengguna dan kata sandi aplikasi pelayanan warga. Pengirim surel mengaku sebagai tim teknologi informasi pusat.\nTindakan pegawai tersebut yang paling tepat adalah ....',
+          opsi: [
+            'Membuka tautan yang ada di surel untuk memastikan pengirimnya benar-benar tim teknologi informasi resmi pusat',
+            'Meneruskan surel itu ke seluruh rekan kerja agar mereka juga waspada terhadap tautan tersebut',
+            'Mengganti kata sandi menjadi nama panggilan agar mudah diingat dan tidak lupa',
+            'Memverifikasi pengirim lewat kanal resmi, tidak membuka tautan, dan melapor ke pengelola keamanan informasi',
+            'Mengabaikan surel itu dan tidak melaporkannya kepada pengelola keamanan informasi'
+          ],
+          kunci: 3,
+          bahas: [
+            'Surel semacam itu berciri phishing: meminta data rahasia dengan mengaku pihak berwenang. Membuka tautan atau memasukkan kata sandi berisiko membocorkan akses layanan.',
+            'Langkah tepat: verifikasi pengirim lewat kanal resmi instansi, tidak membuka tautan, lalu melaporkan insiden kepada pengelola keamanan informasi.',
+            'Meneruskan surel memperluas risiko; kata sandi yang mudah ditebak melanggar prinsip keamanan; mengabaikan tanpa melapor membuat ancaman tidak tertangani.'
+          ],
+          trik: 'Surel mencurigakan: jangan klik, verifikasi lewat kanal resmi, laporkan.'
+        },
+        {
+          id: 'twk-belanegara-14',
+          level: 'sedang',
+          tanya: 'Di grup keluarga beredar pesan berantai berisi foto bencana disertai ajakan menyerang warga dari daerah lain. Seorang kerabat langsung meneruskannya kepada semua anggota.\nSikap Anda yang paling tepat adalah ....',
+          opsi: [
+            'Keluar dari grup percakapan agar tidak ikut diberi label penyebar hoaks dan berharap masalah itu selesai dengan sendirinya',
+            'Membalas pesan itu dengan kata-kata keras agar kerabat jera dan tidak mengulanginya',
+            'Menyebarkan ulang pesan itu agar lebih banyak orang mengetahui isi dan kebenarannya',
+            'Menyimpan pesan itu dan menunggu sampai ada pihak lain yang mengklarifikasinya',
+            'Memeriksa kebenaran di sumber resmi, mengingatkan kerabat dengan santun, dan melaporkan konten ke kanal resmi'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pesan berantai bernuansa SARA tanpa sumber jelas berpotensi menjadi disinformasi yang memecah persatuan, termasuk ancaman nirmiliter.',
+            'Sikap terbaik memuat verifikasi ke sumber resmi, pencegahan penyebaran dengan cara santun, dan pelaporan melalui kanal resmi.',
+            'Keluar dari grup bersifat pasif; membalas keras memperkeruh suasana; menyebarkan ulang berarti ikut menyebarkan hoaks; menyimpan tanpa tindakan membiarkan pesan terus beredar.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-15',
+          level: 'sedang',
+          tanya: 'Dewi bekerja di perusahaan multinasional di Jakarta. Ia tetap memakai bahasa Indonesia dalam rapat internal, memilih desainer lokal untuk proyek kantor bila mutunya setara, dan terbuka mempelajari praktik terbaik dari kantor luar negeri.\nSikap Dewi paling mencerminkan nasionalisme yang tepat adalah ....',
+          opsi: [
+            'Mengutamakan karya dalam negeri, tetapi tetap terbuka belajar dari bangsa lain',
+            'Menolak seluruh masukan kantor luar negeri agar tidak terpengaruh budaya asing',
+            'Menganggap semua karya luar negeri selalu lebih rendah mutunya daripada karya lokal',
+            'Memakai bahasa Indonesia hanya agar dianggap lebih patriotik daripada rekan kerja',
+            'Meniru semua kebiasaan kantor asing agar terlihat lebih modern dan maju'
+          ],
+          kunci: 0,
+          bahas: [
+            'Nasionalisme yang tepat adalah bangga dan mengutamakan karya bangsa sendiri tanpa merendahkan atau menutup diri dari bangsa lain.',
+            'Dewi memilih desainer lokal yang mutunya setara, tetap memakai bahasa Indonesia, dan terbuka belajar dari luar. Opsi A merangkum sikap cinta tanah air yang rasional itu.',
+            'B menolak pembelajaran luar secara berlebihan; C merendahkan karya asing tanpa dasar; D menjadikan bahasa Indonesia sekadar simbol; E kehilangan jati diri.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-16',
+          level: 'sedang',
+          tanya: 'Di sebuah kampus, sekelompok mahasiswa mengajak seluruh sivitas akademika memboikot semua produk dan layanan dari negara tertentu karena perbedaan pandangan politik. Sebagian anggota lain ragu.\nSikap yang paling tepat dalam kerangka bela negara adalah ....',
+          opsi: [
+            'Ikut memboikot semua produk negara itu agar dianggap paling nasionalis di antara anggota kampus dan sivitas akademika',
+            'Menolak ajakan memboikot semua produk negara tertentu secara santun dan tetap mendukung produk dalam negeri',
+            'Membalas ajakan itu dengan menyerang para pendukung boikot di media sosial kampus',
+            'Membiarkan konflik itu berkembang karena dianggap bukan urusan warga kampus',
+            'Mengajak membubarkan kegiatan kampus karena kampus dianggap tidak nasionalis'
+          ],
+          kunci: 1,
+          bahas: [
+            'Bela negara menuntut sikap cinta tanah air yang rasional, bukan chauvinisme yang menolak segala hal dari bangsa lain tanpa pertimbangan.',
+            'Mendukung produk dalam negeri adalah sikap positif; menolak ajakan boikot generalisasi secara santun menjaga persatuan serta kebebasan berpendapat.',
+            'A dan E justru memaksakan sikap berlebihan; C membalas dengan serangan yang memperkeruh; D bersikap pasif.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-17',
+          level: 'sulit',
+          tanya: 'Seorang petugas pengelola data kependudukan menerima pesan dari peneliti asing yang menawarkan honor besar untuk mengirim data seluruh warga tanpa sensor. Ia diminta menjawab dalam waktu singkat dan merahasiakan permintaan itu.\nTindakan yang paling tepat adalah ....',
+          opsi: [
+            'Mengirim data karena penelitian itu dapat bermanfaat bagi ilmu pengetahuan dan kepentingan warga',
+            'Mengirim hanya sebagian data agar tidak ketahuan oleh atasan dan pihak lain',
+            'Meminta honor yang lebih besar sebelum memutuskan untuk menerima atau menolak',
+            'Menghapus pesan itu agar tidak perlu melaporkan tawaran tersebut kepada siapa pun',
+            'Menolak permintaan, tidak mengirim data, lalu melapor ke atasan dan pengelola keamanan informasi'
+          ],
+          kunci: 4,
+          bahas: [
+            'Data kependudukan adalah data pribadi warga yang wajib dilindungi. Permintaan data mentah tanpa sensor dari pihak asing tidak boleh dipenuhi tanpa dasar hukum dan prosedur resmi.',
+            'Menolak, tidak mengirim data, dan melaporkan permintaan tersebut kepada atasan serta pengelola keamanan informasi adalah wujud bela negara nonmiliter di bidang siber dan perlindungan data.',
+            'A dan B sama-sama membocorkan data; C memperjualbelikan akses; D menghilangkan jejak padahal pelaporan justru melindungi instansi dan warga.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-18',
+          level: 'sulit',
+          tanya: 'Sebuah akun anonim menyebarkan tangkapan layar percakapan pribadi pejabat daerah yang sudah disunting agar tampak menyerang satu agama. Unggahan itu viral dan memicu saling menghina di kolom komentar.\nSikap Anda sebagai warga negara yang paling tepat adalah ....',
+          opsi: [
+            'Ikut membagikan unggahan akun anonim itu kepada publik agar orang lain mengetahui keburukan pejabat daerah tersebut',
+            'Menulis komentar yang menghina kelompok warga yang membela pejabat tersebut',
+            'Menilai isi unggahan itu benar hanya karena banyaknya penyuka di kolom komentar',
+            'Menahan diri, memeriksa klarifikasi sumber resmi, dan melaporkan indikasi ujaran kebencian ke kanal resmi',
+            'Mengajak warga turun ke jalan menuntut hukuman bagi pejabat tersebut tanpa melalui proses hukum'
+          ],
+          kunci: 3,
+          bahas: [
+            'Tangkapan layar yang disunting dan memicu kebencian SARA adalah disinformasi yang mengancam persatuan. Menyebarkannya memperbesar perpecahan.',
+            'Sikap tepat adalah menahan diri, memeriksa klarifikasi dari sumber resmi, dan melaporkan indikasi ujaran kebencian atau konten yang dimanipulasi kepada kanal resmi.',
+            'A dan B ikut menyebarkan permusuhan; C menjadikan jumlah penyuka sebagai ukuran kebenaran; E menghasut tindakan main hakim sendiri di luar proses hukum.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-19',
+          level: 'sulit',
+          tanya: 'Di sebuah perusahaan rintisan, tim pengembang diminta memilih pustaka perangkat lunak. Pustaka A dikembangkan komunitas dalam negeri, terbuka, aktif diperbarui, dan lulus uji keamanan yang sama dengan Pustaka B buatan luar negeri. Biayanya 20% lebih murah, tetapi mereknya belum terkenal.\nKeputusan yang paling sesuai dengan semangat bela negara adalah ....',
+          opsi: [
+            'Memilih Pustaka B semata-mata karena merek asing lebih dikenal dan bergengsi',
+            'Memilih Pustaka A berdasarkan hasil uji dan berbagi temuan perbaikan kepada komunitasnya',
+            'Memilih Pustaka A tanpa uji karena buatan dalam negeri pasti lebih aman dan murah',
+            'Menolak kedua pustaka itu dan membangun semuanya dari nol agar tidak bergantung pada pihak luar',
+            'Memilih Pustaka B dan menyembunyikan fakta bahwa Pustaka A lebih murah serta lulus uji'
+          ],
+          kunci: 1,
+          bahas: [
+            'Semangat bela negara di bidang teknologi adalah kemandirian berbasis mutu, bukan menolak produk asing atau memilih produk lokal tanpa bukti.',
+            'Pustaka A lulus uji yang sama dan lebih murah; memilihnya berdasarkan data, lalu berkontribusi ke komunitasnya, memperkuat ekosistem teknologi dalam negeri secara sehat.',
+            'A memilih karena merek asing; C mengabaikan uji; D memilih isolasi yang tidak efisien; E menyembunyikan data dan merugikan perusahaan.'
           ]
         }
       ]
@@ -1150,6 +1851,163 @@ window.SKD.tes.TWK = {
             'Kata kunci kasus: hidup sesuai kebutuhan, tidak pamer, dan tidak memaksakan gaya hidup. Itu ciri nilai **sederhana**.',
             'Gaya hidup sederhana menutup salah satu pendorong korupsi, yaitu tuntutan gaya hidup di luar kemampuan.',
             'Mandiri berarti tidak bergantung pada orang lain; disiplin berarti taat aturan dan waktu; peduli berarti memperhatikan orang lain; adil berarti memperlakukan secara seimbang. Tidak satu pun yang menjadi fokus kasus.'
+          ]
+        },
+        {
+          id: 'twk-integritas-10',
+          level: 'mudah',
+          tanya: 'Berikut ini yang tidak termasuk sembilan nilai antikorupsi KPK adalah ....',
+          opsi: ['Jujur', 'Adil', 'Loyal', 'Sederhana', 'Berani'],
+          kunci: 2,
+          bahas: [
+            'Sembilan nilai antikorupsi KPK: jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, adil.',
+            'Loyal adalah nilai dasar ASN dalam BerAKHLAK, bukan bagian dari sembilan nilai antikorupsi KPK.',
+            'Jujur, adil, sederhana, dan berani semuanya tercantum dalam sembilan nilai tersebut.'
+          ],
+          trik: 'Nilai antikorupsi berawalan J-P-M-D-T-K-S-B-A; Loyal dan Akuntabel milik BerAKHLAK.'
+        },
+        {
+          id: 'twk-integritas-11',
+          level: 'mudah',
+          tanya: 'Pegawai yang melaporkan dugaan pelanggaran atau tindak pidana korupsi di instansinya kepada pihak berwenang melalui saluran resmi disebut ....',
+          opsi: ['Auditor internal', 'Saksi pelaku', 'Whistleblower', 'Saksi ahli', 'Ombudsman'],
+          kunci: 2,
+          bahas: [
+            'Orang yang membuka dan melaporkan dugaan pelanggaran atau korupsi kepada pihak berwenang disebut **whistleblower** (pelapor pelanggaran).',
+            'Auditor internal memeriksa pengelolaan keuangan dan kinerja; ombudsman adalah lembaga pengawas layanan publik; saksi pelaku dan saksi ahli adalah istilah peran yang lain.',
+            'Oleh karena itu, opsi C paling tepat untuk pengertian pelapor pelanggaran tersebut.'
+          ]
+        },
+        {
+          id: 'twk-integritas-12',
+          level: 'mudah',
+          tanya: 'Rani, petugas layanan perizinan, biasa menyelesaikan pekerjaan rumit dengan mempelajari panduan sendiri tanpa menunggu bantuan orang lain serta tidak memanfaatkan jabatannya untuk keuntungan pribadi. Sikap Rani mencerminkan nilai antikorupsi ....',
+          opsi: ['Mandiri', 'Peduli', 'Disiplin', 'Adil', 'Berani'],
+          kunci: 0,
+          bahas: [
+            'Nilai **mandiri** berarti tidak bergantung pada pihak lain serta tidak memanfaatkan jabatan untuk keuntungan pribadi.',
+            'Rani menyelesaikan pekerjaan dengan kemampuan sendiri dan tidak memanfaatkan jabatan, sehingga sesuai dengan nilai mandiri.',
+            'Peduli berarti memperhatikan kebutuhan orang lain; disiplin berarti taat aturan dan waktu; adil berarti memperlakukan secara seimbang; berani berarti tegas dan tidak takut menghadapi pelanggaran.'
+          ]
+        },
+        {
+          id: 'twk-integritas-13',
+          level: 'sedang',
+          tanya: 'Andi, ASN di dinas perizinan, menerima berkas izin usaha milik perusahaan kakak kandungnya. Ia bertugas merekomendasikan kelayakan berkas tersebut.\nTindakan Andi yang paling tepat adalah ....',
+          opsi: [
+            'Memproses sendiri berkas itu karena yakin dapat bersikap adil dan tidak memihak kakak kandungnya',
+            'Menyampaikan hubungan keluarga kepada atasan dan meminta penilaian dialihkan kepada pegawai lain',
+            'Mengembalikan berkas itu agar kakaknya mengurus izin di kantor lain yang berbeda wilayah',
+            'Memberi catatan tambahan agar berkas kakaknya cepat disetujui tanpa melalui prosedur yang berlaku',
+            'Meminta rekan menilai berkas itu asal tidak membocorkan hubungan keluarga kepada atasan'
+          ],
+          kunci: 1,
+          bahas: [
+            'Kedudukan Andi sebagai penilai berkas milik keluarganya menimbulkan konflik kepentingan yang dapat mengganggu objektivitas.',
+            'Langkah baku: **mengungkapkan** konflik kepada atasan dan **mundur dari penilaian**, sementara layanan berkas tetap berjalan lewat prosedur normal.',
+            'A dan D mengabaikan konflik; C menolak berkas warga tanpa dasar aturan; E menyembunyikan konflik meskipun penilainya rekan lain.'
+          ]
+        },
+        {
+          id: 'twk-integritas-14',
+          level: 'sedang',
+          tanya: 'Seorang pegawai pajak menerima paket tiket wisata keluarga dari wajib pajak yang sedang dalam proses pemeriksaan. Paket itu dikirim ke rumah pegawai dengan surat bertuliskan "untuk kelancaran pemeriksaan".\nPenilaian yang paling tepat atas pemberian tersebut adalah ....',
+          opsi: [
+            'Boleh diterima karena tiket wisata bukan uang tunai dan nilainya tidak seberapa dibanding gaji',
+            'Boleh diterima asalkan nilainya tidak melebihi gaji bulanan pegawai tersebut',
+            'Termasuk gratifikasi yang berhubungan dengan jabatan sehingga harus ditolak atau dilaporkan',
+            'Boleh diterima karena diberikan di luar kantor dan bukan pada jam kerja',
+            'Bukan gratifikasi karena pegawai belum menyelesaikan pemeriksaan berkas pajak itu'
+          ],
+          kunci: 2,
+          bahas: [
+            'Gratifikasi mencakup pemberian dalam arti luas, termasuk fasilitas wisata. Pemberian dari wajib pajak yang sedang diperiksa berhubungan dengan jabatan pegawai.',
+            'Maka pemberian itu harus **ditolak**; bila terlanjur diterima, wajib dilaporkan kepada KPK atau Unit Pengendalian Gratifikasi paling lambat 30 hari kerja sejak diterima.',
+            'Bentuk selain uang dan lokasi pemberian tidak mengubah status gratifikasi; batas "tidak melebihi gaji" bukan pengecualian; pemeriksaan yang belum selesai justru menunjukkan hubungan dengan tugas.'
+          ]
+        },
+        {
+          id: 'twk-integritas-15',
+          level: 'sedang',
+          tanya: 'Rina menemukan bahwa rekan satu timnya memalsukan daftar hadir lembur sehingga sejumlah uang lembur dibayarkan kepada orang yang tidak bekerja. Rekannya meminta Rina ikut menandatangani daftar itu.\nSikap Rina yang paling tepat adalah ....',
+          opsi: [
+            'Menandatangani daftar hadir itu agar hubungan kerja dengan rekan satu tim tetap harmonis',
+            'Menolak menandatangani, mengingatkan rekan, lalu melaporkan bukti ke atasan atau inspektorat',
+            'Menyebarkan bukti pemalsuan itu ke grup media sosial kantor agar cepat ditindaklanjuti oleh atasan',
+            'Mengundurkan diri dari tim agar tidak ikut diperiksa sebagai saksi dalam kasus pemalsuan itu',
+            'Menolak menandatangani, tetapi tidak melakukan apa pun karena menganggap bukan urusannya'
+          ],
+          kunci: 1,
+          bahas: [
+            'Memalsukan daftar hadir lembur untuk memperoleh pembayaran yang tidak sah merugikan keuangan negara dan termasuk perbuatan curang.',
+            'Sikap terbaik: tidak terlibat, menolak menandatangani, dan melaporkan bukti kepada atasan atau inspektorat/APIP melalui saluran resmi.',
+            'A ikut serta dalam kecurangan; E pasif membiarkan pelanggaran; C menyebarkan bukti ke publik tidak melalui jalur resmi dan dapat merugikan proses pemeriksaan; D mengundurkan diri tidak menyelesaikan masalah.'
+          ]
+        },
+        {
+          id: 'twk-integritas-16',
+          level: 'sedang',
+          tanya: 'Kepala seksi memberikan penilaian kinerja bawahannya berdasarkan capaian kerja yang terukur, bukan kedekatan pribadi atau kesamaan suku. Sikap tersebut mencerminkan nilai antikorupsi ....',
+          opsi: ['Tanggung jawab', 'Berani', 'Peduli', 'Adil', 'Disiplin'],
+          kunci: 3,
+          bahas: [
+            'Kata kunci kasus: penilaian berdasarkan capaian yang terukur tanpa membedakan kedekatan atau latar belakang. Itu inti nilai **adil**.',
+            'Tanggung jawab menyangkut kesungguhan memenuhi kewajiban; berani berarti tegas dalam menegakkan kebenaran; peduli berarti memperhatikan orang lain; disiplin berarti taat aturan dan waktu.',
+            'Keempat nilai lain tidak menonjol pada kasus penilaian yang setara dan tidak memihak ini.'
+          ]
+        },
+        {
+          id: 'twk-integritas-17',
+          level: 'sulit',
+          tanya: 'Seorang bendahara instansi diminta atasannya menyetorkan pajak penghasilan pegawai dalam jumlah lebih kecil dari yang dipotong, lalu selisihnya dimasukkan ke "kas bersama" untuk kegiatan kantor. Atasan menegaskan semua bagian sudah melakukannya.\nTindakan bendahara yang paling tepat adalah ....',
+          opsi: [
+            'Menolak permintaan itu, menyetorkan pajak sesuai potongan, lalu melapor ke inspektorat',
+            'Menyetorkan sesuai perintah atasan karena menganggap selisih itu untuk kepentingan kantor bersama',
+            'Menyetorkan sesuai perintah atasan, lalu meminta tanda terima resmi untuk menyimpan bukti bagi dirinya',
+            'Menyetorkan sebagian pajak dan menyimpan selisihnya di rekening pribadi untuk sementara waktu',
+            'Diam saja, tidak menolak, dan menyerahkan tugas penyetoran kepada rekan lain di bagian keuangan'
+          ],
+          kunci: 0,
+          bahas: [
+            'Menyetorkan pajak lebih kecil dari yang dipotong berarti menggelapkan uang pegawai dan merugikan negara, terlepas dari tujuannya untuk kegiatan kantor.',
+            'Bendahara harus menolak, menyetorkan sesuai ketentuan, dan melaporkan tekanan atasan kepada inspektorat atau saluran pengaduan resmi.',
+            'B dan C mengikuti perintah yang melanggar hukum; D menambah pelanggaran; E mengabaikan tanggung jawab dan membiarkan pelanggaran tetap berjalan.'
+          ]
+        },
+        {
+          id: 'twk-integritas-18',
+          level: 'sulit',
+          tanya: 'Seorang pejabat dinas perizinan ditawari jabatan komisaris di perusahaan yang izin usahanya dikeluarkan oleh dinas tempat ia bertugas. Ia tidak akan menerima gaji, hanya uang rapat setiap bulan.\nKeputusan yang paling tepat adalah ....',
+          opsi: [
+            'Menerima karena tidak menerima gaji bulanan sehingga tidak ada masalah hukum bagi saya',
+            'Menerima asalkan tidak ikut menangani proses izin perusahaan itu selama menjabat',
+            'Menerima karena jabatan komisaris hanya bersifat kehormatan dan tidak menjalankan tugas harian',
+            'Menunda keputusan hingga izin perusahaan itu terbit agar tidak terlihat sebagai konflik kepentingan',
+            'Menolak tawaran itu dan melaporkan potensi konflik kepentingan kepada atasan dan pihak berwenang'
+          ],
+          kunci: 4,
+          bahas: [
+            'Perusahaan tersebut memiliki kepentingan langsung dengan kewenangan pejabat. Menjadi komisaris di perusahaan yang diawasi dinasnya menimbulkan konflik kepentingan, bahkan bila hanya menerima uang rapat.',
+            'Sikap tepat adalah menolak tawaran dan melaporkan potensi konflik tersebut kepada atasan serta pihak berwenang.',
+            'A, B, dan C sama-sama menerima hubungan yang dapat memengaruhi objektivitas jabatan; D tetap membuka pintu konflik kepentingan setelah izin terbit.'
+          ]
+        },
+        {
+          id: 'twk-integritas-19',
+          level: 'sulit',
+          tanya: 'Seorang pegawai menemukan bukti penggelembungan harga barang di kantornya. Ia ingin melapor, tetapi yakin saluran pengaduan internal tidak akan ditindaklanjuti. Ia juga memegang dokumen yang memuat data pribadi pegawai lain.\nLangkah pelaporan yang paling tepat adalah ....',
+          opsi: [
+            'Mengunggah semua dokumen termasuk data pribadi pegawai lain ke media sosial agar kasus itu viral',
+            'Mengirim dokumen itu ke grup percakapan warga tanpa menyensor data pribadi apa pun',
+            'Membiarkan masalah itu karena yakin saluran pengaduan internal tidak akan menindaklanjuti laporan',
+            'Melapor ke inspektorat atau KPK dengan bukti inti dan menyensor data pribadi yang tidak relevan',
+            'Meminta sejumlah uang kepada rekan yang terlibat agar kasus penggelembungan itu ditutup'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pelaporan pelanggaran perlu memakai jalur yang berwenang agar dapat ditindaklanjuti. Saluran internal yang tidak berfungsi dapat ditempuh lewat saluran eksternal seperti inspektorat, APIP, atau KPK.',
+            'Data pribadi pegawai lain yang tidak relevan harus disensor untuk melindungi hak orang lain. Opsi D memenuhi kedua prinsip tersebut.',
+            'A dan B membuka data pribadi ke publik dan tidak melalui jalur resmi; C pasif membiarkan dugaan korupsi; E berarti pemerasan dan melanggar hukum.'
           ]
         }
       ]
@@ -1414,6 +2272,188 @@ window.SKD.tes.TWK = {
             '"Lambang identitas nasional" adalah fungsi bahasa **nasional**, sehingga menjadi jawaban soal KECUALI ini.'
           ],
           trik: 'Ada kata "resmi" → bahasa negara; ada kata "lambang" atau "pemersatu" → bahasa nasional.'
+        },
+        {
+          id: 'twk-bahasa-10',
+          level: 'mudah',
+          tanya: 'Kalimat berikut yang mengandung kata tidak baku adalah ....',
+          opsi: [
+            'Peserta wajib membawa surat ijin dari instansi asal.',
+            'Panitia menyediakan jadwal pemeriksaan berkas yang jelas.',
+            'Ia menyampaikan nasihat kepada rekan kerjanya dengan santun.',
+            'Panitia mencatat banyak aktivitas lapangan selama kegiatan berlangsung.',
+            'Pemohon dapat mengajukan keberatan sesuai prosedur.'
+          ],
+          kunci: 0,
+          bahas: [
+            'Bentuk baku dari kata dalam opsi A adalah **izin**, bukan "ijin". Jadi opsi A mengandung kata tidak baku.',
+            'Opsi B memakai "jadwal" (bukan jadual), C memakai "nasihat" (bukan nasehat), D memakai "aktivitas" (bukan aktifitas), dan E memakai "prosedur". Semuanya baku.',
+            'Maka hanya opsi A yang tidak seluruh katanya baku.'
+          ],
+          trik: 'Hafalkan pasangan: izin–ijin, jadwal–jadual, nasihat–nasehat, aktivitas–aktifitas.'
+        },
+        {
+          id: 'twk-bahasa-11',
+          level: 'mudah',
+          tanya: 'Kalimat yang paling efektif adalah ....',
+          opsi: [
+            'Bagi para peserta harus hadir tepat waktu.',
+            'Kepada peserta agar hadir tepat waktu.',
+            'Peserta-peserta sekalian diminta untuk datang hadir tepat waktu.',
+            'Semua peserta diminta supaya datang pada waktu tepat waktu.',
+            'Para peserta dimohon hadir tepat waktu.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Kalimat efektif harus memiliki subjek dan predikat yang jelas serta hemat kata.',
+            'Opsi E memiliki subjek "para peserta" dan predikat "dimohon hadir tepat waktu".',
+            'A tanpa subjek karena diawali kata depan "bagi"; B tidak memiliki predikat jelas; C pleonasme dan pemborosan; D berlebihan ("supaya", "waktu tepat waktu").'
+          ]
+        },
+        {
+          id: 'twk-bahasa-12',
+          level: 'mudah',
+          tanya: 'Penulisan huruf kapital yang tepat terdapat pada kalimat ....',
+          opsi: [
+            'Budi lahir di kota makassar.',
+            'Kami berkunjung ke Danau Toba pada hari Minggu.',
+            'Ayah membaca buku tentang suku jawa.',
+            'Ia pandai berbahasa Inggris dan berbahasa jepang.',
+            'Setiap tanggal 17 agustus diperingati Hari Kemerdekaan.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Unsur nama geografi ditulis kapital: "Danau Toba"; nama hari juga kapital. Opsi B benar.',
+            'A salah karena nama kota "Makassar" harus diawali huruf kapital. C salah karena nama suku harus kapital: "suku Jawa".',
+            'D salah karena nama bahasa kapital: "bahasa Jepang". E salah karena bulan harus kapital: "Agustus".'
+          ]
+        },
+        {
+          id: 'twk-bahasa-13',
+          level: 'sedang',
+          tanya: 'Kalimat yang penggunaan tanda bacanya sesuai kaidah ejaan adalah ....',
+          opsi: [
+            'Oleh karena itu kita perlu menyusun laporan dengan teliti dan lengkap.',
+            'Kita perlu menyusun laporan dengan teliti oleh karena itu.',
+            'Oleh karena itu, kita perlu menyusun laporan dengan teliti.',
+            'Laporan harus teliti, agar dapat diperiksa pimpinan.',
+            'Kita menyusun laporan, dan memeriksa ulang hasilnya.'
+          ],
+          kunci: 2,
+          bahas: [
+            'Ungkapan penghubung antarkalimat seperti "Oleh karena itu" diikuti koma. Opsi C benar.',
+            'A salah karena tidak ada koma setelah "Oleh karena itu". B menempatkan ungkapan penghubung tanpa koma di akhir kalimat sehingga tidak sesuai kaidah.',
+            'D salah karena koma tidak dipakai sebelum anak kalimat "agar dapat diperiksa pimpinan" yang mengikuti induk kalimat. E salah karena koma tidak dipakai untuk memisahkan dua predikat yang dihubungkan "dan".'
+          ]
+        },
+        {
+          id: 'twk-bahasa-14',
+          level: 'sedang',
+          tanya: 'Penulisan gabungan kata yang tepat terdapat pada kalimat ....',
+          opsi: [
+            'Tim itu bertanggungjawab atas seluruh kegiatan tersebut.',
+            'Ia mempertanggung jawabkan seluruh dana kegiatan kepada bendahara.',
+            'Program pascasarjana itu dilaksanakan secara non formal bagi pegawai.',
+            'Kedua pihak menjalin kerja sama; mereka bekerja sama dengan baik.',
+            'Hubungan antar daerah semakin lancar setelah perbaikan jalan.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Gabungan kata "kerja sama" ditulis terpisah sebagai nomina dan tetap terpisah bila hanya mendapat awalan ("bekerja sama"). Opsi D benar.',
+            'A salah karena seharusnya "bertanggung jawab" (terpisah); B salah karena mendapat awalan dan akhiran sekaligus sehingga ditulis serangkai: "mempertanggungjawabkan".',
+            'C salah karena unsur terikat "non-" ditulis serangkai: "nonformal"; E salah karena "antar-" ditulis serangkai: "antardaerah".'
+          ],
+          trik: 'Gabungan kata: awalan saja → pisah ("bekerja sama"); awalan + akhiran → serangkai ("mempertanggungjawabkan"); unsur terikat → serangkai ("nonformal", "antardaerah").'
+        },
+        {
+          id: 'twk-bahasa-15',
+          level: 'sedang',
+          tanya: 'Bacalah paragraf berikut.\nSampah plastik di sungai menyumbat aliran air sehingga banjir meluas di permukiman. Sampah yang sama mencemari air sumur warga sehingga biaya kesehatan meningkat. Sampah juga menurunkan harga jual hasil pertanian karena lahan tercemar.\nSimpulan yang paling tepat untuk paragraf tersebut adalah ....',
+          opsi: [
+            'Sampah plastik di sungai hanya berdampak pada lingkungan dan tidak merugikan ekonomi',
+            'Banjir di permukiman disebabkan oleh curah hujan yang tinggi pada musim penghujan',
+            'Sampah plastik di sungai menimbulkan kerugian lingkungan sekaligus sosial-ekonomi',
+            'Warga sebaiknya menghindari sumur dan membeli air bersih untuk keperluan sehari-hari',
+            'Harga hasil pertanian turun karena berkurangnya permintaan pasar dari luar daerah'
+          ],
+          kunci: 2,
+          bahas: [
+            'Paragraf menyebut tiga akibat sampah plastik: banjir (lingkungan), biaya kesehatan naik (sosial), dan harga jual hasil pertanian turun (ekonomi).',
+            'Simpulan yang mencakup ketiganya adalah kerugian lingkungan sekaligus sosial-ekonomi.',
+            'A bertentangan dengan isi; B dan E menyebut sebab yang tidak ada di paragraf; D adalah saran, bukan simpulan, dan tidak mewakili seluruh isi.'
+          ]
+        },
+        {
+          id: 'twk-bahasa-16',
+          level: 'sedang',
+          tanya: 'Bacalah paragraf berikut.\nPemerintah daerah berencana menambah ruang terbuka hijau di kawasan perkotaan. Ruang hijau membantu menurunkan suhu udara di sekitar permukiman. Ruang hijau juga menjadi tempat warga berolahraga dan berinteraksi. Namun, lahan kosong di pusat kota semakin terbatas.\nKalimat yang tidak mendukung gagasan utama paragraf tersebut adalah ....',
+          opsi: [
+            'Pemerintah daerah berencana menambah ruang terbuka hijau di kawasan perkotaan.',
+            'Ruang hijau membantu menurunkan suhu udara di sekitar permukiman.',
+            'Ruang hijau juga menjadi tempat warga berolahraga dan berinteraksi.',
+            'Namun, lahan kosong di pusat kota semakin terbatas.',
+            'Warga lebih memilih berlibur ke luar kota pada hari libur.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Gagasan utama paragraf adalah rencana penambahan ruang terbuka hijau di perkotaan dan manfaatnya.',
+            'Kalimat tentang warga berlibur ke luar kota tidak berkaitan dengan ruang terbuka hijau maupun kendalanya, sehingga menjadi kalimat sumbang.',
+            'Kalimat pertama adalah gagasan utama; kalimat kedua dan ketiga menjelaskan manfaat ruang hijau; kalimat keempat menjelaskan kendala yang relevan.'
+          ]
+        },
+        {
+          id: 'twk-bahasa-17',
+          level: 'sedang',
+          tanya: 'Bacalah paragraf berikut.\nDokumen resmi instansi perlu memakai tanda baca yang cermat. Kesalahan koma dapat mengubah makna ketentuan. Kata baku memudahkan pembaca memahami istilah teknis. Jika penulisan kata tidak konsisten, pembaca harus menebak maksud penulis.\nGagasan utama paragraf tersebut adalah ....',
+          opsi: [
+            'Tanda koma dapat dihilangkan pada dokumen resmi agar penulisan lebih sederhana dan mudah',
+            'Pembaca sulit memahami istilah teknis karena tidak tersedia kamus istilah di instansi tersebut',
+            'Dokumen resmi instansi hanya berisi ketentuan hukum yang harus dipahami oleh seluruh pegawai',
+            'Kata baku dipakai penulis agar tulisannya terlihat lebih pandai di mata atasan dan pembaca',
+            'Dokumen resmi instansi perlu ditulis dengan tanda baca dan kata baku yang cermat'
+          ],
+          kunci: 4,
+          bahas: [
+            'Kalimat pertama menyampaikan gagasan umum: dokumen resmi perlu memakai tanda baca yang cermat. Kalimat 2–4 memberikan alasan terkait koma dan kata baku.',
+            'Maka gagasan utamanya adalah penulisan dokumen resmi dengan tanda baca dan kata baku yang cermat, yang terdapat pada opsi E.',
+            'A bertentangan dengan isi; B, C, dan D tidak dinyatakan atau menambah motif yang tidak ada di paragraf.'
+          ]
+        },
+        {
+          id: 'twk-bahasa-18',
+          level: 'sulit',
+          tanya: 'Bacalah paragraf berikut.\nPelatihan literasi digital bagi pelaku usaha mikro mulai diuji coba. Peserta dilatih mengambil foto produk, menulis deskripsi singkat, dan menanggapi pembeli daring. Setelah pelatihan, sebagian peserta mengaku pesanan produknya bertambah. Namun, hasil ini belum diukur dalam periode yang panjang dan baru melibatkan sedikit peserta.\nSimpulan paragraf tersebut adalah ....',
+          opsi: [
+            'Pelatihan literasi digital sudah terbukti meningkatkan penjualan peserta secara permanen dan merata',
+            'Pelatihan literasi digital berpotensi meningkatkan penjualan, tetapi perlu dievaluasi lebih lanjut',
+            'Pelaku usaha mikro tidak mampu memakai media sosial tanpa pendampingan rutin dari dinas',
+            'Pesanan produk peserta bertambah karena kualitas produknya membaik setelah pelatihan',
+            'Pelatihan literasi digital hanya bermanfaat bagi usaha besar di kota-kota besar'
+          ],
+          kunci: 1,
+          bahas: [
+            'Paragraf menunjukkan pelatihan baru diuji coba dan hasilnya baru terlihat pada sebagian peserta. Karena belum diukur dalam periode panjang, dampaknya belum dapat dipastikan.',
+            'Simpulan yang tepat: pelatihan itu berpotensi meningkatkan penjualan, tetapi perlu dievaluasi lebih lanjut. Opsi B sesuai dengan isi paragraf.',
+            'A melebih-lebihkan karena menyebut "terbukti permanen"; C dan E tidak dinyatakan; D menyebut sebab yang tidak ada di paragraf.'
+          ]
+        },
+        {
+          id: 'twk-bahasa-19',
+          level: 'sulit',
+          tanya: 'Bacalah paragraf berikut.\nAplikasi pengaduan layanan publik diluncurkan agar warga dapat melapor tanpa datang ke kantor. Aplikasi itu menyediakan formulir digital yang sederhana. Warga dapat memantau status laporan secara langsung. Aplikasi tersebut memiliki fitur musik yang dapat diputar selama menunggu giliran layanan. Dengan kemudahan itu, pengaduan menjadi lebih cepat ditanggapi.\nKalimat yang merusak kepaduan paragraf tersebut adalah ....',
+          opsi: [
+            'Aplikasi pengaduan layanan publik diluncurkan agar warga dapat melapor tanpa datang ke kantor.',
+            'Aplikasi itu menyediakan formulir digital yang sederhana.',
+            'Warga dapat memantau status laporan secara langsung.',
+            'Aplikasi tersebut memiliki fitur musik yang dapat diputar selama menunggu giliran layanan.',
+            'Dengan kemudahan itu, pengaduan menjadi lebih cepat ditanggapi.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Paragraf membahas kemudahan pelaporan dan pemantauan status pengaduan melalui aplikasi.',
+            'Kalimat tentang fitur musik tidak berkaitan dengan alur pengaduan maupun kecepatan penanggapan, sehingga merusak kepaduan.',
+            'Kalimat 1 adalah gagasan utama; kalimat 2 dan 3 menjelaskan fitur pelaporan dan pemantauan; kalimat 5 melanjutkan manfaat fitur pengaduan.'
+          ]
         }
       ]
     }
