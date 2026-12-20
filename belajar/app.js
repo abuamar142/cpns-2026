@@ -14,13 +14,10 @@
     mini: { label: 'Tryout mini', n: { TWK: 10, TIU: 10, TKP: 10 }, menit: 27 },
   };
   const STORE_KEY = 'skd-belajar-v1';
-  const LETTERS = ['A', 'B', 'C', 'D', 'E'];
-  const LEVEL = { mudah: 'Mudah', sedang: 'Sedang', sulit: 'Sulit' };
-  const nf = new Intl.NumberFormat('id-ID');
-  const pct = new Intl.NumberFormat('id-ID', { style: 'percent', maximumFractionDigits: 0 });
-  const dateFmt = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
-  const dateTimeFmt = new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
-  const longDate = new Intl.DateTimeFormat('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Jakarta' });
+  const {
+    nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock,
+  } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- index */
 
@@ -88,122 +85,6 @@
   /* ---------------------------------------------------------------- dom */
 
   const app = document.getElementById('app');
-  const live = document.getElementById('live');
-
-  function h(tag, attrs, ...children) {
-    const el = document.createElement(tag);
-    if (attrs) {
-      for (const [k, v] of Object.entries(attrs)) {
-        if (v === null || v === undefined || v === false) continue;
-        if (k === 'class') el.className = v;
-        else if (k === 'text') el.textContent = v;
-        else if (k.startsWith('on') && typeof v === 'function') el.addEventListener(k.slice(2), v);
-        else if (k === 'dataset') Object.assign(el.dataset, v);
-        else if (v === true) el.setAttribute(k, '');
-        else el.setAttribute(k, String(v));
-      }
-    }
-    for (const c of children.flat(Infinity)) {
-      if (c === null || c === undefined || c === false) continue;
-      el.append(c instanceof Node ? c : document.createTextNode(String(c)));
-    }
-    return el;
-  }
-
-  /** Teks data: baris baru → <br>, **tebal** → <strong>. Tanpa HTML lain. */
-  function rich(text) {
-    const frag = document.createDocumentFragment();
-    String(text).split('\n').forEach((line, i) => {
-      if (i) frag.append(h('br'));
-      line.split(/(\*\*[^*]+\*\*)/).forEach((part) => {
-        if (/^\*\*[^*]+\*\*$/.test(part)) frag.append(h('strong', null, part.slice(2, -2)));
-        else if (part) frag.append(part);
-      });
-    });
-    return frag;
-  }
-
-  const svgParser = new DOMParser();
-  function svgNode(markup, label) {
-    // Tanpa xmlns, parser XML menaruh elemen di namespace null sehingga tidak dirender.
-    const src = /^<svg[^>]*\sxmlns=/.test(markup) ? markup : markup.replace(/^<svg\b/, '<svg xmlns="http://www.w3.org/2000/svg"');
-    const doc = svgParser.parseFromString(src, 'image/svg+xml');
-    const root = doc.documentElement;
-    if (!root || root.nodeName.toLowerCase() !== 'svg' || doc.querySelector('parsererror')) {
-      return h('span', { class: 'svg-missing' }, 'Gambar tidak dapat ditampilkan');
-    }
-    root.querySelectorAll('script, foreignObject, image').forEach((n) => n.remove());
-    root.setAttribute('role', 'img');
-    root.setAttribute('aria-label', label);
-    root.removeAttribute('width');
-    root.removeAttribute('height');
-    return document.importNode(root, true);
-  }
-
-  const ICONS = {
-    left: '<path d="m15 18-6-6 6-6"/>',
-    right: '<path d="m9 18 6-6-6-6"/>',
-    check: '<path d="M20 6 9 17l-5-5"/>',
-    x: '<path d="M18 6 6 18M6 6l12 12"/>',
-    flag: '<path d="M4 22V4"/><path d="M4 4h13l-2 4 2 4H4"/>',
-    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-    rotate: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
-    arrow: '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
-    book: '<path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M20 19v3H6.5"/>',
-    bulb: '<path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2Z"/>',
-    alert: '<path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/>',
-  };
-  function icon(name, size = 16) {
-    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('width', size);
-    svg.setAttribute('height', size);
-    svg.setAttribute('fill', 'none');
-    svg.setAttribute('stroke', 'currentColor');
-    svg.setAttribute('stroke-width', '1.5');
-    svg.setAttribute('stroke-linecap', 'round');
-    svg.setAttribute('stroke-linejoin', 'round');
-    svg.setAttribute('aria-hidden', 'true');
-    svg.innerHTML = ICONS[name];
-    return svg;
-  }
-
-  let liveTimer = 0;
-  function announce(msg) {
-    clearTimeout(liveTimer);
-    live.textContent = '';
-    liveTimer = setTimeout(() => (live.textContent = msg), 60);
-  }
-
-  const confirmDialog = document.getElementById('confirm');
-  function confirmBox(title, body, okLabel = 'Lanjutkan') {
-    document.getElementById('confirm-title').textContent = title;
-    document.getElementById('confirm-body').textContent = body;
-    document.getElementById('confirm-ok').textContent = okLabel;
-    confirmDialog.returnValue = '';
-    confirmDialog.showModal();
-    return new Promise((resolve) => {
-      confirmDialog.addEventListener('close', () => resolve(confirmDialog.returnValue === 'ok'), { once: true });
-    });
-  }
-  if (!('closedBy' in HTMLDialogElement.prototype)) {
-    confirmDialog.addEventListener('click', (e) => {
-      if (e.target === confirmDialog) confirmDialog.close('cancel');
-    });
-  }
-
-  function bar(value, max, marker) {
-    const wrap = h('span', { class: 'meter', 'aria-hidden': 'true' });
-    const fill = h('span', { class: 'meter-fill' });
-    fill.style.inlineSize = `${Math.max(0, Math.min(1, value / max)) * 100}%`;
-    wrap.append(fill);
-    if (marker !== undefined) {
-      const m = h('span', { class: 'meter-mark' });
-      m.style.insetInlineStart = `${(marker / max) * 100}%`;
-      wrap.append(m);
-    }
-    return wrap;
-  }
 
   /* ---------------------------------------------------------------- dates */
 
@@ -222,28 +103,6 @@
     const weeks = RENCANA?.minggu || [];
     return weeks.find((w) => today >= isoDay(w.mulai) && today <= isoDay(w.selesai))
       || (weeks.length && today < isoDay(weeks[0].mulai) ? weeks[0] : null);
-  }
-
-  /* ---------------------------------------------------------------- shared bits */
-
-  function pageHead(title, lead, extra) {
-    return h('header', { class: 'page-head' },
-      h('h1', { class: 'page-title', tabindex: '-1' }, title),
-      lead ? h('p', { class: 'page-lead' }, lead) : null,
-      extra || null);
-  }
-
-  function crumbs(items) {
-    return h('nav', { class: 'crumbs', 'aria-label': 'Jejak halaman' },
-      h('ol', null, items.map(([label, href]) => h('li', null, href ? h('a', { href }, label) : h('span', { 'aria-current': 'page' }, label)))));
-  }
-
-  function actionLink(href, label) {
-    return h('a', { class: 'action-link', href }, label, icon('arrow', 15));
-  }
-
-  function emptyState(title, body, cta) {
-    return h('div', { class: 'empty' }, h('p', { class: 'empty-title' }, title), h('p', { class: 'empty-body' }, body), cta || null);
   }
 
   /* ---------------------------------------------------------------- soal renderer */
@@ -590,20 +449,6 @@
       h('ol', null, tes.topik.map((t) => h('li', null, h('a', { href: `#/materi/${kode.toLowerCase()}/${t.id}`, 'aria-current': t.id === activeId ? 'page' : null }, t.judul)))));
   }
 
-  function renderBlok(b) {
-    if (b.p) return h('p', null, rich(b.p));
-    if (b.ul) return h('ul', null, b.ul.map((t) => h('li', null, rich(t))));
-    if (b.ol) return h('ol', null, b.ol.map((t) => h('li', null, rich(t))));
-    if (b.tip) return h('p', { class: 'callout callout-tip' }, icon('bulb', 16), h('span', null, rich(b.tip)));
-    if (b.awas) return h('p', { class: 'callout callout-warn' }, icon('alert', 16), h('span', null, rich(b.awas)));
-    if (b.tabel) {
-      return h('div', { class: 'table-wrap' }, h('table', { class: 'data-table materi-table' },
-        h('thead', null, h('tr', null, b.tabel.kolom.map((c) => h('th', { scope: 'col' }, rich(c))))),
-        h('tbody', null, b.tabel.baris.map((r) => h('tr', null, r.map((c, i) => (i === 0 ? h('th', { scope: 'row' }, rich(c)) : h('td', null, rich(c)))))))));
-    }
-    return null;
-  }
-
   function viewTopik(kodeLower, topikId) {
     const kode = kodeLower.toUpperCase();
     const found = topikByKey.get(`${kode}/${topikId}`);
@@ -659,15 +504,6 @@
       backHref: `#/materi/${kodeLower}/${topikId}`,
       crumbsItems: [['Materi', '#/materi'], [kode, `#/materi/${kodeLower}`], [topik.judul, `#/materi/${kodeLower}/${topikId}`], ['Latihan']],
     });
-  }
-
-  function shuffle(arr) {
-    const a = arr.slice();
-    for (let i = a.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-    return a;
   }
 
   /** Ambil n soal dari satu tes, merata antar-topik (round robin acak). */
@@ -786,14 +622,6 @@
     store.active = { id: now.toString(36), mode, mulai: now, endAt: now + m.menit * 60000, idx: 0, items: ids.map((id) => ({ id, p: null, ragu: false })) };
     save();
     location.hash = '#/tryout/jalan';
-  }
-
-  function fmtClock(ms) {
-    const s = Math.ceil(ms / 1000);
-    const hh = Math.floor(s / 3600);
-    const mm = Math.floor((s % 3600) / 60);
-    const ss = s % 60;
-    return `${hh ? `${hh}:` : ''}${String(mm).padStart(2, '0')}:${String(ss).padStart(2, '0')}`;
   }
 
   function finishTryout() {
@@ -1227,25 +1055,6 @@
       Object.assign(store, JSON.parse(e.newValue || '{}'));
     } catch { /* abaikan */ }
   });
-
-  /* ---------------------------------------------------------------- theme */
-
-  const themeBtn = document.getElementById('theme-toggle');
-  const themeMeta = document.getElementById('meta-theme-color');
-  function syncTheme() {
-    const dark = document.documentElement.getAttribute('data-theme') === 'portfolio-dark';
-    themeBtn.setAttribute('aria-label', dark ? 'Aktifkan tema terang' : 'Aktifkan tema gelap');
-    themeMeta?.setAttribute('content', dark ? '#14161a' : '#f3f4ef');
-  }
-  themeBtn.addEventListener('click', () => {
-    const root = document.documentElement;
-    const dark = root.getAttribute('data-theme') === 'portfolio-dark';
-    if (dark) root.removeAttribute('data-theme');
-    else root.setAttribute('data-theme', 'portfolio-dark');
-    try { localStorage.setItem('cpns-theme', dark ? 'light' : 'dark'); } catch { /* abaikan */ }
-    syncTheme();
-  });
-  syncTheme();
 
   if (!TES.some((k) => SKD.tes[k])) {
     app.replaceChildren(h('div', { class: 'wrap page' }, pageHead('Bank soal belum termuat', 'File data materi tidak ditemukan.')));
