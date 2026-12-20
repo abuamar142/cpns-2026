@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Formasi CPNS 2026 · S-1 Informatika, Bahasa Arab & Statistika — Visualisasi Data</title>
-  <meta name="description" content="Visualisasi formasi CPNS 2026 untuk S-1 Informatika, Bahasa Arab, dan Statistika: filter jurusan, pencarian, grafik, estimasi pelamar per formasi, dan detail syarat.">
+  <title>Formasi CPNS 2026 · S-1 Informatika, Bahasa Arab, Statistika, Teknik Sipil & Teknik Perkapalan — Visualisasi Data</title>
+  <meta name="description" content="Visualisasi formasi CPNS 2026 untuk S-1 Informatika, Bahasa Arab, Statistika, Teknik Sipil, dan Teknik Perkapalan: filter jurusan, pencarian, grafik, estimasi pelamar per formasi, dan detail syarat.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f3f4ef" id="meta-theme-color">
   <script>
@@ -70,6 +70,8 @@
               <button type="button" class="seg-btn" data-jurusan="S-1 INFORMATIKA" aria-pressed="true">S-1 Informatika</button>
               <button type="button" class="seg-btn" data-jurusan="S-1 BAHASA ARAB" aria-pressed="false">S-1 Bahasa Arab</button>
               <button type="button" class="seg-btn" data-jurusan="S-1 STATISTIKA" aria-pressed="false">S-1 Statistika</button>
+              <button type="button" class="seg-btn" data-jurusan="S-1 TEKNIK SIPIL" aria-pressed="false">S-1 Teknik Sipil</button>
+              <button type="button" class="seg-btn" data-jurusan="S-1 TEKNIK PERKAPALAN" aria-pressed="false">S-1 Teknik Perkapalan</button>
               <button type="button" class="seg-btn" data-jurusan="__all" aria-pressed="false">Semua</button>
             </div>
           </div>
@@ -83,7 +85,7 @@
         <aside class="summary" aria-label="Ringkasan data">
           <div class="summary-head">
             <span>Ringkasan berkas</span>
-            <span class="mono">Data 15–16 Des 2026</span>
+            <span class="mono">Data 19–20 Des 2026</span>
           </div>
           <dl class="metrics">
             <div><dt>Formasi</dt><dd id="stat-formasi">428</dd></div>
@@ -94,7 +96,7 @@
             <div><dt>Jatim · DIY · Jateng</dt><dd id="stat-lokal">60</dd></div>
           </dl>
           <p class="summary-note">
-            Estimasi pelamar memakai data BKN per instansi (15 Des 2026) yang
+            Estimasi pelamar memakai data BKN per instansi (19 Des 2026) yang
             dialokasikan proporsional ke kuota formasi — bukan angka resmi per formasi.
             Formasi LULUSAN TERBAIK, disabilitas, dan Papua tidak termasuk.
           </p>
@@ -117,7 +119,7 @@
               </span>
             </figcaption>
             <div id="chart-instansi" class="bars" role="group" aria-labelledby="cap-instansi"></div>
-            <p class="chart-note">Mode “Rasio instansi” = pelamar instansi ÷ total kursi instansi (BKN, 15 Des 2026). Batang tetap bisa diklik untuk memfilter.</p>
+            <p class="chart-note">Mode “Rasio instansi” = pelamar instansi ÷ total kursi instansi (BKN, 19 Des 2026). Batang tetap bisa diklik untuk memfilter.</p>
           </figure>
 
           <div class="chart-stack">
@@ -313,8 +315,10 @@
             <p>
               <strong>Cakupan:</strong> formasi UMUM jenjang S-1/Sarjana dengan token pendidikan
               persis <span class="mono-inline">S-1 INFORMATIKA</span>,
-              <span class="mono-inline">S-1 BAHASA ARAB</span>, atau
-              <span class="mono-inline">S-1 STATISTIKA</span> (usia 18–35; sebagian formasi
+              <span class="mono-inline">S-1 BAHASA ARAB</span>,
+              <span class="mono-inline">S-1 STATISTIKA</span>,
+              <span class="mono-inline">S-1 TEKNIK SIPIL</span>, atau
+              <span class="mono-inline">S-1 TEKNIK PERKAPALAN</span> (usia 18–35; sebagian formasi
               18–28). Formasi LULUSAN TERBAIK, penyandang disabilitas, dan putra/putri Papua
               tidak termasuk.
             </p>
@@ -330,6 +334,12 @@
               S-1 Sastra Arab, S-1 Statistika Terapan, atau S-1 Teknik Informatika tidak otomatis
               dihitung; risiko kesesuaian tetap ditentukan verifikator instansi.
             </p>
+            <p>
+              <strong>Teknik Perancangan (dan) Konstruksi Kapal</strong> tidak tercantum di satu pun
+              dari 28.683 formasi. Yang ditampilkan adalah nomenklatur terdekat,
+              <span class="mono-inline">S-1 TEKNIK PERKAPALAN</span>; pastikan ijazahmu diakui setara
+              dengan menanyakan ke instansi sebelum melamar.
+            </p>
           </div>
         </details>
       </section>
@@ -339,12 +349,12 @@
   <footer class="colophon">
     <div class="wrap colophon-grid">
       <div>
-        <p class="colophon-title">Formasi CPNS 2026 · S-1 Informatika</p>
+        <p class="colophon-title">Formasi CPNS 2026 · 5 prodi S-1</p>
         <p>Alat bantu lokal untuk membaca data formasi. Bukan situs resmi BKN atau SSCASN.</p>
       </div>
       <div>
         <p class="colophon-label">Sumber data</p>
-        <p>Formasi: API daftar formasi SSCASN/BKN, event Seleksi CASN Nasional 2026 (diambil 16 Des 2026). Pelamar &amp; submit: rilis BKN per 15 Des 2026, 15.00 WIB — 1.653.481 pelamar, 861.931 submit.</p>
+        <p>Formasi: API daftar formasi SSCASN/BKN, event Seleksi CASN Nasional 2026 (diambil 20 Des 2026). Pelamar &amp; submit: rilis BKN per 19 Des 2026, 12.30 WIB — 2.521.247 pelamar, 1.691.797 submit.</p>
       </div>
       <div>
         <p class="colophon-label">Tautan resmi</p>
@@ -403,7 +413,7 @@
       </section>
 
       <div class="dialog-foot">
-        <p class="dialog-source">Sumber: API SSCASN/BKN · 16 Desember 2026. Verifikasi di pengumuman resmi instansi.</p>
+        <p class="dialog-source">Sumber: API SSCASN/BKN · 20 Desember 2026. Verifikasi di pengumuman resmi instansi.</p>
         <form method="dialog">
           <button type="submit" class="btn btn-outline">Tutup</button>
         </form>

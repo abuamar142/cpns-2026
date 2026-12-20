@@ -17,25 +17,21 @@
   });
   const collator = new Intl.Collator(LOCALE, { numeric: true, sensitivity: 'base' });
 
-  const MAJORS = DATA.meta.jurusanList || [
-    'S-1 INFORMATIKA',
-    'S-1 BAHASA ARAB',
-    'S-1 STATISTIKA',
-  ];
+  const MAJORS = DATA.meta.jurusanList;
   const MAJOR_SHORT = {
     'S-1 INFORMATIKA': 'Informatika',
     'S-1 BAHASA ARAB': 'Bahasa Arab',
     'S-1 STATISTIKA': 'Statistika',
+    'S-1 TEKNIK SIPIL': 'Teknik Sipil',
+    'S-1 TEKNIK PERKAPALAN': 'Teknik Perkapalan',
   };
   const MAJOR_LABEL = {
-    'S-1 INFORMATIKA': 'S-1 Informatika',
-    'S-1 BAHASA ARAB': 'S-1 Bahasa Arab',
-    'S-1 STATISTIKA': 'S-1 Statistika',
-    __all: '3 Prodi S-1',
+    ...Object.fromEntries(Object.entries(MAJOR_SHORT).map(([key, short]) => [key, `S-1 ${short}`])),
+    __all: `${MAJORS.length} Prodi S-1`,
   };
   const NEAR = new Set(['Jawa Timur', 'DI Yogyakarta', 'Jawa Tengah']);
   const PAGE_SIZE = 20;
-  const TOTAL_FORMATIONS = 28683;
+  const TOTAL_FORMATIONS = DATA.meta.totalFormasi;
   const statsByName = DATA.meta.instansiStats || {};
 
   const $ = (id) => document.getElementById(id);
@@ -233,7 +229,7 @@
     lead.appendChild(count);
 
     if (state.jurusan === '__all') {
-      lead.append(' yang mencantumkan salah satu dari tiga kualifikasi ');
+      lead.append(` yang mencantumkan salah satu dari ${MAJORS.length} kualifikasi `);
       MAJORS.forEach((major, index) => {
         if (index > 0) lead.append(index === MAJORS.length - 1 ? ', atau ' : ', ');
         const token = document.createElement('span');
