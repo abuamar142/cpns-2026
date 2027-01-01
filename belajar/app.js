@@ -44,26 +44,33 @@
 
   const isWeak = (entry, s) => (entry.kode === 'TKP' ? s <= 3 : s < 5);
 
+  /** Nilai jawaban pertama; undefined untuk data lama yang soalnya sudah diulang sebelum nilai ini dicatat. */
+  const firstScore = (a) => a.s1 ?? (a.n === 1 ? a.s : undefined);
+
   function recordAnswer(id, p, src) {
     const entry = soalById.get(id);
     if (!entry || p === null || p === undefined) return;
     const prev = store.answers[id];
-    store.answers[id] = { p, s: scoreOf(entry, p), n: (prev?.n || 0) + 1, at: Date.now(), src };
+    const s = scoreOf(entry, p);
+    store.answers[id] = { p, s, s1: prev ? firstScore(prev) : s, n: (prev?.n || 0) + 1, at: Date.now(), src };
   }
 
   function statsFor(ids) {
     let done = 0;
     let points = 0;
-    let weak = 0;
+    let firstN = 0;
+    let firstPoints = 0;
     for (const id of ids) {
       const a = store.answers[id];
-      const entry = soalById.get(id);
-      if (!a || !entry) continue;
+      if (!a || !soalById.has(id)) continue;
       done++;
       points += a.s;
-      if (isWeak(entry, a.s)) weak++;
+      const first = firstScore(a);
+      if (first === undefined) continue;
+      firstN++;
+      firstPoints += first;
     }
-    return { total: ids.length, done, points, weak, rate: done ? points / (done * 5) : null };
+    return { total: ids.length, done, points, rate: done ? points / (done * 5) : null, firstRate: firstN ? firstPoints / (firstN * 5) : null };
   }
 
   /* ---------------------------------------------------------------- dom */
@@ -320,7 +327,7 @@
     const rows = TES.filter((k) => SKD.tes[k]).map((kode) => {
       const st = statsFor(tesSoalIds(kode));
       const m = META[kode];
-      const est = st.rate === null ? null : Math.round(st.rate * m.maks);
+      const est = st.firstRate === null ? null : Math.round(st.firstRate * m.maks);
       return h('a', { class: 'tes-row', href: `#/materi/${kode.toLowerCase()}` },
         h('span', { class: 'tes-code mono' }, kode),
         h('span', { class: 'tes-name' }, m.nama, h('span', { class: 'tes-sub' }, `${m.soal} soal · passing grade ${m.pg}`)),
@@ -335,7 +342,7 @@
     });
     page.append(h('section', { class: 'block', 'aria-labelledby': 'h-progres' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-progres' }, 'Progres per tes'),
-        h('p', { class: 'block-note' }, 'Estimasi = akurasi latihan × nilai maksimal. Garis tegak = passing grade.')),
+        h('p', { class: 'block-note' }, 'Estimasi = akurasi jawaban pertama di tiap soal × nilai maksimal; mengulang soal tidak menaikkannya. Garis tegak = passing grade.')),
       h('div', { class: 'tes-list' }, rows)));
 
     // Agenda minggu ini

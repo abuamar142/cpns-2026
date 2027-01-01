@@ -121,23 +121,33 @@
     answers: {}, tryouts: [], active: null, peta: {}, baca: {}, cek: {}, esai: {}, wawancara: {}, bidang: null,
   }, () => currentView?.onSync?.());
 
+  /** Hasil jawaban pertama; undefined untuk data lama yang soalnya sudah diulang sebelum hasil ini dicatat. */
+  const firstOk = (a) => a.ok1 ?? (a.n === 1 ? a.ok : undefined);
+
   function recordAnswer(id, p, src) {
     const e = soalById.get(id);
     if (!e || p === null || p === undefined) return;
     const prev = store.answers[id];
-    store.answers[id] = { p, ok: p === e.soal.kunci, n: (prev?.n || 0) + 1, at: Date.now(), src };
+    const ok = p === e.soal.kunci;
+    store.answers[id] = { p, ok, ok1: prev ? firstOk(prev) : ok, n: (prev?.n || 0) + 1, at: Date.now(), src };
   }
 
   function statsFor(ids) {
     let done = 0;
     let benar = 0;
+    let firstN = 0;
+    let firstBenar = 0;
     for (const id of ids) {
       const a = store.answers[id];
       if (!a || !soalById.has(id)) continue;
       done++;
       if (a.ok) benar++;
+      const first = firstOk(a);
+      if (first === undefined) continue;
+      firstN++;
+      if (first) firstBenar++;
     }
-    return { total: ids.length, done, benar, rate: done ? benar / done : null };
+    return { total: ids.length, done, benar, rate: done ? benar / done : null, firstRate: firstN ? firstBenar / firstN : null };
   }
 
   /* ---------------------------------------------------------------- chrome */
@@ -521,9 +531,9 @@
   /* ---------------------------------------------------------------- beranda */
 
   function estimasi(kode) {
-    const st = statsFor(topikIds(kode));
-    if (st.rate === null) return null;
-    return isToefl ? skala(kode, Math.round(st.rate * BAGIAN[kode].soal)) : st.rate;
+    const { firstRate } = statsFor(topikIds(kode));
+    if (firstRate === null) return null;
+    return isToefl ? skala(kode, Math.round(firstRate * BAGIAN[kode].soal)) : firstRate;
   }
 
   function viewBeranda() {
@@ -586,7 +596,7 @@
     });
     page.append(h('section', { class: 'block', 'aria-labelledby': 'h-progres' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-progres' }, 'Progres per bagian'),
-        h('p', { class: 'block-note' }, isToefl ? 'Estimasi = akurasi latihan dikonversi ke skala bagian. Garis tegak = skor 50 (setara total 500).' : 'Estimasi = akurasi latihan. Garis tegak = patokan 70%.')),
+        h('p', { class: 'block-note' }, isToefl ? 'Estimasi = akurasi jawaban pertama di tiap soal, dikonversi ke skala bagian. Garis tegak = skor 50 (setara total 500).' : 'Estimasi = akurasi jawaban pertama di tiap soal. Garis tegak = patokan 70%.')),
       h('div', { class: 'tes-list' }, rows)));
 
     const recent = store.tryouts.slice(-5).reverse();
