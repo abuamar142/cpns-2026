@@ -121,7 +121,10 @@
     answers: {}, tryouts: [], active: null, peta: {}, baca: {}, cek: {}, esai: {}, wawancara: {}, bidang: null,
   }, () => currentView?.onSync?.());
 
-  /** Hasil jawaban pertama; undefined untuk data lama yang soalnya sudah diulang sebelum hasil ini dicatat. */
+  /**
+   * Hasil jawaban pertama; undefined bila tidak diketahui: soal sudah diulang sebelum hasil ini
+   * dicatat, atau pertama kali muncul kosong di tryout sehingga kuncinya mungkin sudah terlihat.
+   */
   const firstOk = (a) => a.ok1 ?? (a.n === 1 ? a.ok : undefined);
 
   function recordAnswer(id, p, src) {
@@ -133,6 +136,15 @@
     store.answers[id] = { p, ok, ok1: prev ? firstOk(prev) : ok, n: (prev?.n || 0) + 1, at: Date.now(), src, u };
   }
 
+  /** Soal tryout yang dikosongkan: masuk Catatan, tetapi tidak dihitung sebagai dikerjakan. */
+  function recordBlank(id) {
+    if (!soalById.has(id)) return;
+    const prev = store.answers[id];
+    store.answers[id] = prev ? { ...prev, u: { n: 0, due: 0 } } : { p: null, ok: false, n: 0, at: Date.now(), src: 'tryout' };
+  }
+
+  const answeredCount = () => Object.entries(store.answers).filter(([id, a]) => a.p !== null && soalById.has(id)).length;
+
   function statsFor(ids) {
     let done = 0;
     let benar = 0;
@@ -140,7 +152,7 @@
     let firstBenar = 0;
     for (const id of ids) {
       const a = store.answers[id];
-      if (!a || !soalById.has(id)) continue;
+      if (!a || a.p === null || !soalById.has(id)) continue;
       done++;
       if (a.ok) benar++;
       const first = firstOk(a);
@@ -542,7 +554,7 @@
     const mods = modules();
     const next = mods.find((m) => !m.done);
     const best = store.tryouts.filter((t) => t.mode.startsWith('paket')).map((t) => tryoutScores(t)).sort((a, b) => b.total - a.total)[0];
-    const answered = Object.keys(store.answers).filter((id) => soalById.has(id)).length;
+    const answered = answeredCount();
     const fmtTotal = (r) => (isToefl ? String(r.total) : pct.format(r.total));
     const ulang = dueIds().length;
 
@@ -738,7 +750,7 @@
   function viewLatihanCampuran(kodeLower) {
     const kode = kodeLower.toUpperCase();
     if (!DATA.topik[kode]?.length) return viewNotFound();
-    if (!campuranCache.has(kode)) campuranCache.set(kode, draw(kode, 20, (id) => (store.answers[id] ? 0 : 1)));
+    if (!campuranCache.has(kode)) campuranCache.set(kode, draw(kode, 20, (id) => ((store.answers[id]?.p ?? null) === null ? 1 : 0)));
     const label = `Latihan campuran ${BAGIAN[kode].pendek}`;
     return practiceRunner({
       title: label,
@@ -925,7 +937,7 @@
       id: a.id, mode: a.mode, label: a.label, mulai: a.mulai, selesai: Date.now(),
       sections: a.sections.map((s) => ({ kode: s.kode, items: s.items.map(({ id, p, ragu }) => ({ id, p, ragu })) })),
     };
-    for (const s of a.sections) for (const it of s.items) if (it.p !== null) recordAnswer(it.id, it.p, 'tryout');
+    for (const s of a.sections) for (const it of s.items) it.p === null ? recordBlank(it.id) : recordAnswer(it.id, it.p, 'tryout');
     store.tryouts.push(result);
     if (store.tryouts.length > 30) store.tryouts.splice(0, store.tryouts.length - 30);
     store.active = null;
@@ -1235,7 +1247,7 @@
 
   function viewCatatan() {
     const page = h('div', { class: 'page' });
-    page.append(pageHead('Catatan kesalahan', `Terkumpul otomatis dari latihan dan tryout: semua soal yang jawabannya salah. ${REVIEW_NOTE}`));
+    page.append(pageHead('Catatan kesalahan', `Terkumpul otomatis dari latihan dan tryout: soal yang jawabannya salah dan soal tryout yang kosong. ${REVIEW_NOTE}`));
     const all = dueIds();
     const jadwal = scheduleSection(Object.values(store.answers));
     page.append(h('div', { class: 'catatan-top' },
@@ -1245,7 +1257,7 @@
       all.length ? h('a', { class: 'btn btn-primary', href: '#/latihan/ulang', onclick: () => { ulangIds = null; } }, `Latih ulang ${all.length} soal`) : null));
 
     if (!all.length) {
-      const answered = Object.keys(store.answers).length;
+      const answered = answeredCount();
       page.append(emptyState(answered ? 'Tidak ada soal yang perlu diulang hari ini.' : 'Catatan masih kosong.',
         jadwal ? 'Soal yang pernah salah muncul lagi sesuai jadwal di bawah.' : answered ? 'Semua soal yang pernah kamu kerjakan sudah benar.' : 'Kerjakan latihan atau tryout; soal yang salah akan muncul di sini beserta pembahasannya.',
         h('a', { class: 'btn btn-outline', href: '#/materi' }, 'Mulai latihan')));
@@ -1264,11 +1276,12 @@
         ids.map((id) => {
           const entry = soalById.get(id);
           const a = store.answers[id];
+          const kosong = a.p === null || a.u?.n === 0;
           const plain = entry.soal.tanya.replace(/\[\[(.+?)\]\]/g, '$1').replace(/_{4,}/g, '___').split('\n')[0];
           const det = h('details', { class: 'review' },
             h('summary', null,
               h('span', { class: 'review-q' }, rich(plain.slice(0, 140) + (plain.length > 140 ? '…' : ''))),
-              h('span', { class: `review-status ${a.ok ? 'review-benar' : 'review-salah'} mono` }, a.ok ? `benar ${a.u.n}×` : `jawab ${LETTERS[a.p]}`),
+              h('span', { class: `review-status ${a.ok && !kosong ? 'review-benar' : 'review-salah'} mono` }, kosong ? 'kosong' : a.ok ? `benar ${a.u.n}×` : `jawab ${LETTERS[a.p]}`),
               h('span', { class: 'block-note mono' }, dateFmt.format(a.at))));
           det.addEventListener('toggle', () => {
             if (det.open && det.children.length === 1) det.append(renderSoal(entry, { chosen: a.p, reveal: true, lockOnReveal: true, headingId: `ct-${id}`, audio: 'bebas' }));
@@ -1280,7 +1293,7 @@
     if (jadwal) page.append(jadwal);
     page.append(backupSection(), h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-reset' }, 'Atur ulang progres')),
-      h('p', { class: 'block-lead' }, `Menghapus ${Object.keys(store.answers).length} jawaban, ${store.tryouts.length} riwayat tryout, dan tanda peta belajar dari peramban ini.${isToefl ? '' : ' Draf esai dan catatan wawancara tidak ikut terhapus.'}`),
+      h('p', { class: 'block-lead' }, `Menghapus ${answeredCount()} jawaban, ${store.tryouts.length} riwayat tryout, dan tanda peta belajar dari peramban ini.${isToefl ? '' : ' Draf esai dan catatan wawancara tidak ikut terhapus.'}`),
       h('button', { type: 'button', class: 'btn btn-outline btn-danger', onclick: async () => {
         if (await confirmBox('Hapus progres latihan?', 'Jawaban latihan, riwayat tryout, dan tanda peta belajar akan hilang permanen dari peramban ini.', 'Hapus')) {
           Object.assign(store, { answers: {}, tryouts: [], active: null, peta: {}, baca: {} });

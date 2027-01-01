@@ -275,7 +275,6 @@
     if (!perHari.size) return null;
     return h('section', { class: 'block', 'aria-labelledby': 'h-terjadwal' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-terjadwal' }, 'Ulangan terjadwal')),
-      h('p', { class: 'block-lead' }, REVIEW_NOTE),
       h('dl', { class: 'ladder' }, [...perHari].sort((a, b) => a[0] - b[0]).map(([due, n]) => h('div', null, h('dt', null, dateFmt.format(due)), h('dd', { class: 'mono' }, `${nf.format(n)} soal`)))));
   }
 
@@ -300,7 +299,7 @@
     const tryout = (t) => plain(t) && typeof t.id === 'string'
       && (Array.isArray(t.sections) ? t.sections.every((s) => plain(s) && items(s.items)) : items(t.items));
     return plain(d)
-      && plain(d.answers) && Object.values(d.answers).every((a) => plain(a) && Number.isInteger(a.p))
+      && plain(d.answers) && Object.values(d.answers).every((a) => plain(a) && (a.p === null || Number.isInteger(a.p)))
       && Array.isArray(d.tryouts) && d.tryouts.every(tryout)
       && (d.active === null || d.active === undefined || tryout(d.active))
       && ['plan', 'peta', 'baca', 'cek', 'esai', 'wawancara'].every((k) => d[k] === undefined || plain(d[k]));
