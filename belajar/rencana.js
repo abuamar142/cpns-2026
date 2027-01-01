@@ -1,5 +1,6 @@
 // Rencana belajar SKD 6 minggu (21 Des 2026 – 1 Feb 2027).
 // `ke` pada item: tujuan tautan di dalam aplikasi (hash route), opsional.
+// `tryout: true`: dicentang otomatis setelah simulasi penuh selesai.
 window.SKD = window.SKD || { tes: {} };
 window.SKD.rencana = {
   skdMulai: '2027-02-02',
@@ -15,7 +16,7 @@ window.SKD.rencana = {
       fokus: 'Diagnostik dan fondasi',
       ringkas: 'Ukur posisi awal tanpa persiapan, lalu bangun dasar hitung cepat, Pancasila, dan cara berpikir TKP.',
       item: [
-        { id: 'm1-to1', teks: 'Tryout #1 diagnostik di hari pertama, tanpa persiapan', ke: '#/tryout' },
+        { id: 'm1-to1', tryout: true, teks: 'Tryout #1 diagnostik di hari pertama, tanpa persiapan', ke: '#/tryout' },
         { id: 'm1-berhitung', teks: 'TIU · Berhitung cepat', ke: '#/materi/tiu/berhitung' },
         { id: 'm1-deret', teks: 'TIU · Deret angka dan huruf', ke: '#/materi/tiu/deret' },
         { id: 'm1-pancasila', teks: 'TWK · Pancasila', ke: '#/materi/twk/pancasila' },
@@ -35,7 +36,7 @@ window.SKD.rencana = {
         { id: 'm2-induktif', teks: 'TIU · Penalaran induktif', ke: '#/materi/tiu/penalaran-induktif' },
         { id: 'm2-pelayanan', teks: 'TKP · Pelayanan publik', ke: '#/materi/tkp/pelayanan-publik' },
         { id: 'm2-jejaring', teks: 'TKP · Jejaring kerja', ke: '#/materi/tkp/jejaring-kerja' },
-        { id: 'm2-to2', teks: 'Tryout #2 (Sabtu, 2 Januari)', ke: '#/tryout' }
+        { id: 'm2-to2', tryout: true, teks: 'Tryout #2 (Sabtu, 2 Januari)', ke: '#/tryout' }
       ]
     },
     {
@@ -51,7 +52,7 @@ window.SKD.rencana = {
         { id: 'm3-sosbud', teks: 'TKP · Sosial budaya', ke: '#/materi/tkp/sosial-budaya' },
         { id: 'm3-radikal', teks: 'TKP · Anti-radikalisme', ke: '#/materi/tkp/anti-radikalisme' },
         { id: 'm3-admin', teks: 'Cek hasil seleksi administrasi di SSCASN (5–8 Januari)' },
-        { id: 'm3-to3', teks: 'Tryout #3 (Sabtu, 9 Januari)', ke: '#/tryout' }
+        { id: 'm3-to3', tryout: true, teks: 'Tryout #3 (Sabtu, 9 Januari)', ke: '#/tryout' }
       ]
     },
     {
@@ -65,8 +66,8 @@ window.SKD.rencana = {
         { id: 'm4-integritas', teks: 'TWK · Integritas', ke: '#/materi/twk/integritas' },
         { id: 'm4-prof', teks: 'TKP · Profesionalisme', ke: '#/materi/tkp/profesionalisme' },
         { id: 'm4-tik', teks: 'TKP · Teknologi informasi', ke: '#/materi/tkp/teknologi-informasi' },
-        { id: 'm4-to4', teks: 'Tryout #4 (Rabu, 13 Januari)', ke: '#/tryout' },
-        { id: 'm4-to5', teks: 'Tryout #5 (Sabtu, 16 Januari)', ke: '#/tryout' }
+        { id: 'm4-to4', tryout: true, teks: 'Tryout #4 (Rabu, 13 Januari)', ke: '#/tryout' },
+        { id: 'm4-to5', tryout: true, teks: 'Tryout #5 (Sabtu, 16 Januari)', ke: '#/tryout' }
       ]
     },
     {
@@ -74,9 +75,9 @@ window.SKD.rencana = {
       fokus: 'Simulasi penuh',
       ringkas: 'Tiga simulasi 100 menit dengan urutan pengerjaan yang sama, lalu tinjau semua kesalahan.',
       item: [
-        { id: 'm5-to6', teks: 'Tryout #6 penuh (Senin, 18 Januari)', ke: '#/tryout' },
-        { id: 'm5-to7', teks: 'Tryout #7 penuh (Rabu, 20 Januari)', ke: '#/tryout' },
-        { id: 'm5-to8', teks: 'Tryout #8 penuh (Sabtu, 23 Januari)', ke: '#/tryout' },
+        { id: 'm5-to6', tryout: true, teks: 'Tryout #6 penuh (Senin, 18 Januari)', ke: '#/tryout' },
+        { id: 'm5-to7', tryout: true, teks: 'Tryout #7 penuh (Rabu, 20 Januari)', ke: '#/tryout' },
+        { id: 'm5-to8', tryout: true, teks: 'Tryout #8 penuh (Sabtu, 23 Januari)', ke: '#/tryout' },
         { id: 'm5-ulang', teks: 'Kosongkan Catatan kesalahan: latih ulang sampai benar', ke: '#/catatan' },
         { id: 'm5-hafalan', teks: 'Hafalan TWK: tabel amandemen dan lembaga negara', ke: '#/materi/twk/uud-1945' }
       ]
@@ -86,8 +87,8 @@ window.SKD.rencana = {
       fokus: 'Pemantapan',
       ringkas: 'Jaga stamina. Tryout ringan, tinjau catatan, simulasikan di jam yang sama dengan sesi ujianmu.',
       item: [
-        { id: 'm6-to9', teks: 'Tryout #9 (Senin, 25 Januari)', ke: '#/tryout' },
-        { id: 'm6-to10', teks: 'Tryout #10 (Kamis, 28 Januari)', ke: '#/tryout' },
+        { id: 'm6-to9', tryout: true, teks: 'Tryout #9 (Senin, 25 Januari)', ke: '#/tryout' },
+        { id: 'm6-to10', tryout: true, teks: 'Tryout #10 (Kamis, 28 Januari)', ke: '#/tryout' },
         { id: 'm6-kartu', teks: 'Cek jadwal dan lokasi SKD, cetak Kartu Peserta Ujian (27 Jan – 1 Feb)' },
         { id: 'm6-rute', teks: 'Cek rute dan waktu tempuh ke lokasi ujian' },
         { id: 'm6-istirahat', teks: 'H-1: istirahat, tidak belajar materi baru' }

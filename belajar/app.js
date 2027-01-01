@@ -638,11 +638,28 @@
     location.hash = '#/tryout/jalan';
   }
 
+  /** Tryout terjadwal yang dipenuhi sekarang: milik minggu ini dulu, lalu yang terlewat. */
+  function openPlanTryout() {
+    const now = currentWeek();
+    if (!now) return null;
+    return [now, ...RENCANA.minggu.filter((w) => w.no < now.no)]
+      .flatMap((w) => w.item)
+      .find((it) => it.tryout && !store.plan[it.id]) || null;
+  }
+
   function finishTryout() {
     const a = store.active;
     if (!a) return;
     const result = { id: a.id, mode: a.mode, mulai: a.mulai, selesai: Math.min(Date.now(), a.endAt), lama: a.lama, items: a.items };
     for (const it of a.items) it.p === null ? recordBlank(it.id) : recordAnswer(it.id, it.p, 'tryout');
+    // Simulasi yang ditinggalkan di awal tidak memenuhi jadwal.
+    if (a.mode === 'penuh' && a.items.filter((it) => it.p !== null).length >= a.items.length / 2) {
+      const item = openPlanTryout();
+      if (item) {
+        store.plan[item.id] = true;
+        result.rencana = item.id;
+      }
+    }
     store.tryouts.push(result);
     if (store.tryouts.length > 30) store.tryouts.splice(0, store.tryouts.length - 30);
     store.active = null;
@@ -827,6 +844,9 @@
       h('p', { class: 'verdict-text' }, r.lulus ? 'Semua subtes di atas passing grade.' : 'Belum lolos passing grade. Fokuskan latihan pada subtes yang merah.'),
       mini ? h('p', { class: 'block-note' }, 'Tryout mini: nilai dikonversi ke skala penuh (30/35/45 soal) supaya bisa dibandingkan dengan passing grade.') : null,
       t.lama ? h('p', { class: 'block-note' }, `${t.lama} dari ${t.items.length} soal sudah pernah kamu lihat sebelumnya, jadi nilai ini bisa lebih tinggi dari kemampuan aslimu.`) : null));
+
+    const jadwal = t.rencana && RENCANA.minggu.flatMap((w) => w.item).find((it) => it.id === t.rencana);
+    if (jadwal) page.append(h('p', { class: 'block-note' }, `“${jadwal.teks}” sudah dicentang di `, h('a', { href: '#/rencana' }, 'Rencana'), '.'));
 
     page.append(h('div', { class: 'score-rows' }, TES.map((k) => {
       const m = META[k];
