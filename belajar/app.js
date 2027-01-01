@@ -168,7 +168,8 @@
 
   /* ---------------------------------------------------------------- practice runner */
 
-  function practiceRunner({ title, ids, crumbsItems, backHref, lead }) {
+  /** fresh: mulai tanpa memperlihatkan jawaban dari sesi lama. */
+  function practiceRunner({ title, ids, crumbsItems, backHref, lead, fresh = false }) {
     const container = h('div', { class: 'page runner' });
     const entries = ids.map((id) => soalById.get(id)).filter(Boolean);
     if (!entries.length) {
@@ -178,7 +179,7 @@
     const params = new URLSearchParams(location.hash.split('?')[1] || '');
     let idx = Math.min(entries.length - 1, Math.max(0, Number(params.get('no') || 1) - 1));
     // Jawaban sesi ini: soal yang dibuka ulang dari sesi lama tetap memperlihatkan jawaban terakhir.
-    const session = new Map();
+    const session = new Map(fresh ? entries.map((e) => [e.soal.id, null]) : []);
 
     const progressText = h('p', { class: 'runner-progress mono' });
     const dots = h('ol', { class: 'dots', 'aria-label': 'Daftar soal' });
@@ -212,13 +213,15 @@
           onclick: () => go(i),
         }, String(i + 1)));
       }));
-      const st = statsFor(entries.map((e) => e.soal.id));
+      const scores = entries.filter((e) => answerOf(e) !== null).map((e) => scoreOf(e, answerOf(e)));
+      const avg = scores.length ? scores.reduce((a, s) => a + s, 0) / scores.length : null;
+      const allTkp = entries.every((e) => e.kode === 'TKP');
       container.querySelector('.side-score').replaceChildren(
         h('p', { class: 'side-label' }, 'Ringkasan'),
         h('dl', { class: 'mini-stats' },
-          h('div', null, h('dt', null, 'Dikerjakan'), h('dd', { class: 'mono' }, `${st.done}/${st.total}`)),
-          h('div', null, h('dt', null, entries[0].kode === 'TKP' && entries.every((e) => e.kode === 'TKP') ? 'Rata-rata skor' : 'Akurasi'),
-            h('dd', { class: 'mono' }, st.rate === null ? '—' : entries.every((e) => e.kode === 'TKP') ? (st.points / st.done).toFixed(1).replace('.', ',') : pct.format(st.rate)))));
+          h('div', null, h('dt', null, 'Dikerjakan'), h('dd', { class: 'mono' }, `${scores.length}/${entries.length}`)),
+          h('div', null, h('dt', null, allTkp ? 'Rata-rata skor' : 'Akurasi'),
+            h('dd', { class: 'mono' }, avg === null ? '—' : allTkp ? avg.toFixed(1).replace('.', ',') : pct.format(avg / 5)))));
     }
 
     function paint(focusStem) {
@@ -531,6 +534,7 @@
       title: 'Latih ulang soal yang salah',
       lead: 'Jawaban lama disembunyikan supaya kamu menjawab dari awal. Soal yang sudah benar keluar dari Catatan.',
       ids: ulangIds,
+      fresh: true,
       backHref: '#/catatan',
       crumbsItems: [['Catatan', '#/catatan'], ['Latih ulang']],
     });
