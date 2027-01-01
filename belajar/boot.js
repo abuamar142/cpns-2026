@@ -1,8 +1,9 @@
 // Pemilih jalur: / = CPNS, /toefl = TOEFL ITP, /lpdp = LPDP. Memuat skrip sesuai jalur, berurutan.
+// Akhiran .html untuk server lokal yang tidak memetakan /toefl ke toefl.html.
 (() => {
   'use strict';
   const path = location.pathname.replace(/\/+$/, '');
-  const track = /\/toefl$/.test(path) ? 'toefl' : /\/lpdp$/.test(path) ? 'lpdp' : 'cpns';
+  const track = path.match(/\/(toefl|lpdp)(?:\.html)?$/)?.[1] || 'cpns';
   document.documentElement.dataset.track = track;
   const base = 'belajar/';
   const files = track === 'cpns'

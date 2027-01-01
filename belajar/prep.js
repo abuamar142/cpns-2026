@@ -160,10 +160,6 @@
     document.querySelector('.site-nav').replaceChildren(
       ...NAV.map(([href, key, label]) => h('a', { href, dataset: { nav: key } }, label)),
       h('a', { href: T.lain.href, class: 'nav-switch' }, T.lain.label, icon('arrow', 13)));
-    const desc = document.querySelector('meta[name="description"]');
-    desc?.setAttribute('content', isToefl
-      ? 'Persiapan TOEFL ITP: materi Structure, Written Expression, Listening, Reading, latihan dengan pembahasan, dan tryout 140 soal 115 menit.'
-      : 'Persiapan beasiswa LPDP: tes bakat skolastik, esai komitmen dan kontribusi, latihan wawancara, dan checklist dokumen.');
     const col = document.querySelector('.colophon-grid');
     col.replaceChildren(
       h('div', null,
