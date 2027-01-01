@@ -343,9 +343,11 @@
       container.append(crumbs(crumbsItems), pageHead(title), emptyState('Belum ada soal di sini.', 'Bank soal untuk bagian ini belum tersedia.', actionLink(backHref, 'Kembali')));
       return container;
     }
-    const params = new URLSearchParams(location.hash.split('?')[1] || '');
-    let idx = Math.min(entries.length - 1, Math.max(0, Number(params.get('no') || 1) - 1));
     const session = new Map(fresh ? entries.map((e) => [e.soal.id, null]) : []);
+    const answerOf = (e) => (session.has(e.soal.id) ? session.get(e.soal.id) : store.answers[e.soal.id]?.p ?? null);
+    // Tanpa nomor di alamat: lanjut dari soal pertama yang belum dijawab.
+    const no = Number(new URLSearchParams(location.hash.split('?')[1] || '').get('no'));
+    let idx = no ? Math.min(entries.length, Math.max(1, no)) - 1 : Math.max(0, entries.findIndex((e) => answerOf(e) === null));
 
     const progressText = h('p', { class: 'runner-progress mono' });
     const dots = h('ol', { class: 'dots', 'aria-label': 'Daftar soal' });
@@ -364,8 +366,6 @@
           h('div', { class: 'runner-nav' }, prev, retry, next),
           h('p', { class: 'kbd-hint' }, 'Pintasan: ', h('kbd', null, 'A'), '–', h('kbd', null, lastKey), ' memilih, ', h('kbd', null, '←'), ' ', h('kbd', null, '→'), ' pindah soal.')),
         h('aside', { class: 'runner-side', 'aria-label': 'Navigasi soal' }, h('p', { class: 'side-label' }, 'Soal'), dots, side)));
-
-    const answerOf = (e) => (session.has(e.soal.id) ? session.get(e.soal.id) : store.answers[e.soal.id]?.p ?? null);
 
     function paintDots() {
       dots.replaceChildren(...entries.map((e, i) => {
