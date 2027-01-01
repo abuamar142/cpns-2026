@@ -9,3 +9,4 @@ done
 node tools/validate-bank.mjs
 node tools/validate-track.mjs
 node tools/build-pages.mjs --check
+node tools/check-offline.mjs

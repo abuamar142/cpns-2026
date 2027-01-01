@@ -26,6 +26,8 @@ Buka `http://localhost:8000`, `/toefl.html`, atau `/lpdp.html`.
 - `belajar/app.js` untuk CPNS, `belajar/prep.js` untuk TOEFL dan LPDP.
 - `belajar/data/` bank soal dan materi, `belajar/audio/` audio Listening.
 - `toefl.html` dan `lpdp.html` dibuat dari `index.html`; jangan diedit langsung.
+- `sw.js` membuat situs bisa dibuka tanpa internet setelah kunjungan pertama, kecuali audio Listening.
+  Berkas baru yang dimuat situs harus ditambahkan ke daftar `FILES` di dalamnya.
 
 Progres hanya tersimpan di `localStorage` peramban. Id soal dipakai sebagai kunci progres, jadi jangan
 mengganti id soal yang sudah tayang.

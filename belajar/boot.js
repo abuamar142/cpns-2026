@@ -15,4 +15,7 @@
     s.async = false; // eksekusi berurutan
     document.body.append(s);
   }
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', () => navigator.serviceWorker.register('/sw.js'));
+  }
 })();
