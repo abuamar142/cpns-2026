@@ -963,12 +963,15 @@
       return page;
     }
 
-    const entries = sec.items.map((it) => soalById.get(it.id));
-    if (entries.some((e) => !e)) {
+    if (sec.items.some((it) => !soalById.has(it.id))) {
+      // Bank soal berubah sejak tryout dimulai.
       sec.items = sec.items.filter((it) => soalById.has(it.id));
+      sec.idx = Math.max(0, Math.min(sec.idx, sec.items.length - 1));
+      if (!sec.items.length) a.sec++;
       save();
       return viewTryoutRun();
     }
+    const entries = sec.items.map((it) => soalById.get(it.id));
     const clock = h('p', { class: 'clock mono', role: 'timer', 'aria-label': 'Sisa waktu bagian ini' });
     const stage = h('div', { class: 'runner-stage' });
     const grid = h('ol', { class: 'qgrid-cells' });
