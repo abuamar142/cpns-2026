@@ -245,6 +245,95 @@
     return (id) => -(at.get(id) || 0);
   }
 
+  /* ---------------------------------------------------------------- cadangan */
+
+  function download(name, text, type) {
+    const url = URL.createObjectURL(new Blob([text], { type }));
+    const a = h('a', { href: url, download: name });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  const BACKUP_APP = 'belajar-cpns-2026';
+  const BACKUP_KEYS = { 'skd-belajar-v1': 'CPNS', 'toefl-belajar-v1': 'TOEFL', 'lpdp-belajar-v1': 'LPDP' };
+
+  /** Bentuk minimum yang dipakai halaman; berkas rusak tidak boleh menimpa progres. */
+  function validProgress(d) {
+    const plain = (v) => isObj(v) && !Array.isArray(v);
+    const items = (list) => Array.isArray(list) && list.every((it) => plain(it) && typeof it.id === 'string');
+    const tryout = (t) => plain(t) && typeof t.id === 'string'
+      && (Array.isArray(t.sections) ? t.sections.every((s) => plain(s) && items(s.items)) : items(t.items));
+    return plain(d)
+      && plain(d.answers) && Object.values(d.answers).every((a) => plain(a) && Number.isInteger(a.p))
+      && Array.isArray(d.tryouts) && d.tryouts.every(tryout)
+      && (d.active === null || d.active === undefined || tryout(d.active))
+      && ['plan', 'peta', 'baca', 'cek', 'esai', 'wawancara'].every((k) => d[k] === undefined || plain(d[k]));
+  }
+
+  function readBackup(text) {
+    try {
+      const b = JSON.parse(text);
+      if (b?.app !== BACKUP_APP || Number.isNaN(Date.parse(b.dibuat)) || !isObj(b.data)) return null;
+      const entries = Object.entries(b.data);
+      return entries.length && entries.every(([k, d]) => k in BACKUP_KEYS && validProgress(d)) ? b : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function backupSection() {
+    const status = h('p', { class: 'block-note', role: 'status' });
+    const file = h('input', { type: 'file', accept: '.json,application/json', hidden: true });
+    file.addEventListener('change', async () => {
+      const [picked] = file.files;
+      file.value = '';
+      if (!picked) return;
+      const backup = readBackup(await picked.text());
+      if (!backup) {
+        status.textContent = 'Berkas ini bukan cadangan yang valid. Progresmu tidak diubah.';
+        return;
+      }
+      const isi = Object.entries(backup.data)
+        .map(([k, d]) => `${BACKUP_KEYS[k]}: ${nf.format(Object.keys(d.answers).length)} jawaban, ${d.tryouts.length} tryout`).join('; ');
+      const ok = await confirmBox('Pulihkan cadangan?', `Cadangan ${dateTimeFmt.format(new Date(backup.dibuat))} berisi ${isi}. Progres jalur tersebut di peramban ini akan diganti.`, 'Pulihkan');
+      if (!ok) return;
+      const before = Object.keys(backup.data).map((k) => [k, localStorage.getItem(k)]);
+      try {
+        for (const [k, d] of Object.entries(backup.data)) localStorage.setItem(k, JSON.stringify(d));
+      } catch {
+        for (const [k, raw] of before) raw === null ? localStorage.removeItem(k) : localStorage.setItem(k, raw);
+        status.textContent = 'Cadangan tidak muat di penyimpanan peramban. Progresmu tidak diubah.';
+        return;
+      }
+      location.reload();
+    });
+
+    return h('section', { class: 'block', 'aria-labelledby': 'h-cadangan' },
+      h('div', { class: 'block-head' }, h('h2', { id: 'h-cadangan' }, 'Cadangan progres')),
+      h('p', { class: 'block-lead' }, 'Progres hanya ada di peramban ini dan hilang kalau datanya dibersihkan. Unduh cadangan secara berkala, atau pakai berkasnya untuk pindah perangkat. Isinya mencakup CPNS, TOEFL, dan LPDP.'),
+      h('div', { class: 'backup-actions' },
+        h('button', { type: 'button', class: 'btn btn-outline', onclick: () => {
+          const data = {};
+          for (const k of Object.keys(BACKUP_KEYS)) {
+            const raw = localStorage.getItem(k);
+            if (raw) data[k] = JSON.parse(raw);
+          }
+          if (!Object.keys(data).length) {
+            status.textContent = 'Belum ada progres untuk dicadangkan.';
+            return;
+          }
+          const now = new Date();
+          const day = new Intl.DateTimeFormat('en-CA').format(now);
+          download(`cadangan-belajar-${day}.json`, JSON.stringify({ app: BACKUP_APP, dibuat: now.toISOString(), data }), 'application/json');
+          status.textContent = 'Cadangan diunduh.';
+        } }, icon('download', 15), 'Unduh cadangan'),
+        h('button', { type: 'button', class: 'btn btn-ghost', onclick: () => file.click() }, icon('rotate', 15), 'Pulihkan dari berkas'),
+        file),
+      status);
+  }
+
   /* ---------------------------------------------------------------- theme */
 
   const themeBtn = document.getElementById('theme-toggle');
@@ -266,6 +355,6 @@
 
   window.BelajarCore = {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, download, backupSection,
   };
 })();

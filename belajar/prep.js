@@ -4,7 +4,7 @@
 
   const {
     nf, pct, dateFmt, dateTimeFmt, LETTERS, LEVEL,
-    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
+    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, download, backupSection,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- config */
@@ -1261,7 +1261,7 @@
         })))));
     }
 
-    page.append(h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
+    page.append(backupSection(), h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-reset' }, 'Atur ulang progres')),
       h('p', { class: 'block-lead' }, `Menghapus ${Object.keys(store.answers).length} jawaban, ${store.tryouts.length} riwayat tryout, dan tanda peta belajar dari peramban ini.${isToefl ? '' : ' Draf esai dan catatan wawancara tidak ikut terhapus.'}`),
       h('button', { type: 'button', class: 'btn btn-outline btn-danger', onclick: async () => {
@@ -1279,15 +1279,6 @@
 
   const countWords = (s) => (String(s || '').trim().match(/\S+/g) || []).length;
   const esaiWords = () => (DATA.konten.esai?.bagian || []).reduce((n, b) => n + countWords(store.esai[b.id]), 0);
-
-  function download(name, text, type) {
-    const url = URL.createObjectURL(new Blob([text], { type }));
-    const a = h('a', { href: url, download: name });
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-  }
 
   function bidangChips(current, onPick) {
     const pilihan = [['sipil', 'Teknik Sipil'], ['kapal', 'Perancangan & Konstruksi Kapal']];

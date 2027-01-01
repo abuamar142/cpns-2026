@@ -16,7 +16,7 @@
   const STORE_KEY = 'skd-belajar-v1';
   const {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, backupSection,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- index */
@@ -965,7 +965,7 @@
         })))));
     }
 
-    page.append(h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
+    page.append(backupSection(), h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-reset' }, 'Atur ulang progres')),
       h('p', { class: 'block-lead' }, `Menghapus ${Object.keys(store.answers).length} jawaban latihan, ${store.tryouts.length} riwayat tryout, dan centang rencana dari peramban ini.`),
       h('button', { type: 'button', class: 'btn btn-outline btn-danger', onclick: async () => {

@@ -1788,6 +1788,13 @@ kbd {
   grid-template-columns: minmax(0, 1fr) auto auto auto;
 }
 
+.backup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
 .danger-zone .block-lead {
   margin-top: 0;
 }
