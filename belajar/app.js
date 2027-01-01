@@ -16,7 +16,7 @@
   const STORE_KEY = 'skd-belajar-v1';
   const {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- index */
@@ -605,9 +605,10 @@
 
   function startTryout(mode) {
     const m = MODE_TRYOUT[mode];
-    const ids = TES.filter((k) => SKD.tes[k]).flatMap((k) => draw(k, m.n[k]));
+    const rank = seenRank(store.answers, store.tryouts, (t) => t.items);
+    const ids = TES.filter((k) => SKD.tes[k]).flatMap((k) => draw(k, m.n[k], rank));
     const now = Date.now();
-    store.active = { id: now.toString(36), mode, mulai: now, endAt: now + m.menit * 60000, idx: 0, items: ids.map((id) => ({ id, p: null, ragu: false })) };
+    store.active = { id: now.toString(36), mode, mulai: now, endAt: now + m.menit * 60000, idx: 0, lama: ids.filter((id) => rank(id) < 0).length, items: ids.map((id) => ({ id, p: null, ragu: false })) };
     save();
     location.hash = '#/tryout/jalan';
   }
@@ -615,7 +616,7 @@
   function finishTryout() {
     const a = store.active;
     if (!a) return;
-    const result = { id: a.id, mode: a.mode, mulai: a.mulai, selesai: Math.min(Date.now(), a.endAt), items: a.items };
+    const result = { id: a.id, mode: a.mode, mulai: a.mulai, selesai: Math.min(Date.now(), a.endAt), lama: a.lama, items: a.items };
     for (const it of a.items) if (it.p !== null) recordAnswer(it.id, it.p, 'tryout');
     store.tryouts.push(result);
     if (store.tryouts.length > 30) store.tryouts.splice(0, store.tryouts.length - 30);
@@ -797,7 +798,8 @@
     page.append(h('section', { class: `verdict-box ${r.lulus ? 'is-ok' : 'is-bad'}` },
       h('p', { class: 'verdict-total mono' }, String(r.total), h('span', null, ' / 550')),
       h('p', { class: 'verdict-text' }, r.lulus ? 'Semua subtes di atas passing grade.' : 'Belum lolos passing grade. Fokuskan latihan pada subtes yang merah.'),
-      mini ? h('p', { class: 'block-note' }, 'Tryout mini: nilai dikonversi ke skala penuh (30/35/45 soal) supaya bisa dibandingkan dengan passing grade.') : null));
+      mini ? h('p', { class: 'block-note' }, 'Tryout mini: nilai dikonversi ke skala penuh (30/35/45 soal) supaya bisa dibandingkan dengan passing grade.') : null,
+      t.lama ? h('p', { class: 'block-note' }, `${t.lama} dari ${t.items.length} soal sudah pernah kamu lihat sebelumnya, jadi nilai ini bisa lebih tinggi dari kemampuan aslimu.`) : null));
 
     page.append(h('div', { class: 'score-rows' }, TES.map((k) => {
       const m = META[k];

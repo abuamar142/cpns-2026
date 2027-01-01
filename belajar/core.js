@@ -235,6 +235,16 @@
     return { data, save };
   }
 
+  /**
+   * Urutan pengambilan soal: yang belum pernah terlihat dulu (0), lalu yang paling lama
+   * tidak muncul. Riwayat ikut dihitung karena soal kosong tidak tercatat di answers.
+   */
+  function seenRank(answers, tryouts, itemsOf) {
+    const at = new Map(Object.entries(answers).map(([id, a]) => [id, a.at]));
+    for (const t of tryouts) for (const it of itemsOf(t)) at.set(it.id, Math.max(at.get(it.id) || 0, t.selesai));
+    return (id) => -(at.get(id) || 0);
+  }
+
   /* ---------------------------------------------------------------- theme */
 
   const themeBtn = document.getElementById('theme-toggle');
@@ -256,6 +266,6 @@
 
   window.BelajarCore = {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
   };
 })();

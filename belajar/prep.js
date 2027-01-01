@@ -4,7 +4,7 @@
 
   const {
     nf, pct, dateFmt, dateTimeFmt, LETTERS, LEVEL,
-    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore,
+    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- config */
@@ -775,12 +775,13 @@
 
   function startTryout(mode) {
     const info = modeInfo(mode);
+    const rank = seenRank(store.answers, store.tryouts, (t) => t.sections.flatMap((s) => s.items));
     const now = Date.now();
     store.active = {
       id: now.toString(36), mode, label: info.label, mulai: now, sec: 0, played: {},
       sections: info.sections.map((s) => ({
         kode: s.kode, menit: s.menit, endAt: null, idx: 0,
-        items: (s.ids || draw(s.kode, s.n)).map((id) => ({ id, p: null, ragu: false })),
+        items: (s.ids || draw(s.kode, s.n, rank)).map((id) => ({ id, p: null, ragu: false })),
       })),
     };
     save();
