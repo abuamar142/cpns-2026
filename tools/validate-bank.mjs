@@ -114,6 +114,17 @@ for (const [key, file] of files) {
       if (s.trik !== undefined) checkText(`${sw}.trik`, s.trik);
     }
   }
+  if (kode === 'TKP') {
+    // Panjang opsi tidak boleh membocorkan jawaban; memilih asal rata-rata bernilai 3.
+    const soal = tes.topik.flatMap((t) => t.soal || []).filter((s) => Array.isArray(s.opsi) && Array.isArray(s.skor));
+    const terpanjang = soal.map((s) => {
+      const panjang = s.opsi.map((o) => o.length);
+      return s.skor[panjang.indexOf(Math.max(...panjang))];
+    });
+    const rata = terpanjang.reduce((a, b) => a + b, 0) / Math.max(1, soal.length);
+    if (rata > 3.4) err(kode, `selalu memilih opsi terpanjang bernilai ${rata.toFixed(2)} per soal (maksimal 3,4)`);
+    console.log(`TKP: nilai bila selalu memilih opsi terpanjang = ${rata.toFixed(2)}`);
+  }
   const min = MIN[kode];
   if (tes.topik.length < min.topik) err(kode, `topik ${tes.topik.length} < ${min.topik}`);
   if (total < min.soal) err(kode, `soal ${total} < ${min.soal}`);
