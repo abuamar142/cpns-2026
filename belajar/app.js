@@ -93,7 +93,8 @@
 
   /**
    * @param entry {kode, topik, soal}
-   * @param opts  {chosen, reveal, onChoose, numberLabel, headingId}
+   * @param opts  {chosen, reveal, onChoose, numberLabel, headingId, ujian}
+   *              ujian: sembunyikan topik dan tingkat kesulitan, seperti di CAT
    */
   function renderSoal(entry, opts) {
     const { soal, kode, topik } = entry;
@@ -103,8 +104,10 @@
 
     const head = h('div', { class: 'q-meta' },
       numberLabel ? h('span', { class: 'q-no' }, numberLabel) : null,
-      h('span', null, `${kode} · ${topik.judul}`),
-      h('span', { class: `q-level q-level-${soal.level}` }, LEVEL[soal.level] || soal.level));
+      opts.ujian ? null : [
+        h('span', null, `${kode} · ${topik.judul}`),
+        h('span', { class: `q-level q-level-${soal.level}` }, LEVEL[soal.level] || soal.level),
+      ]);
 
     const stem = h('div', { class: 'q-stem', id: headingId, tabindex: '-1' }, rich(soal.tanya));
     const figure = soal.gambar ? h('figure', { class: 'q-figure' }, svgNode(soal.gambar, 'Gambar soal')) : null;
@@ -704,6 +707,7 @@
       stage.replaceChildren(renderSoal(entries[a.idx], {
         chosen: it.p,
         reveal: false,
+        ujian: true,
         numberLabel: `${String(a.idx + 1).padStart(3, '0')} · ${labelFor(a.idx)}`,
         onChoose: (i) => choose(i),
       }));

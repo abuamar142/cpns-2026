@@ -216,7 +216,8 @@
   }
 
   /**
-   * opts: { chosen, reveal, onChoose, numberLabel, headingId, lockOnReveal, audio }
+   * opts: { chosen, reveal, onChoose, numberLabel, headingId, lockOnReveal, audio, ujian }
+   * ujian: sembunyikan topik dan tingkat kesulitan, seperti tes sebenarnya
    * audio: 'bebas' (controls, latihan) | { once: true, played, onPlay } (tryout) | null
    */
   function renderSoal(entry, opts) {
@@ -225,8 +226,10 @@
     const b = BAGIAN[kode];
     const head = h('div', { class: 'q-meta' },
       numberLabel ? h('span', { class: 'q-no' }, numberLabel) : null,
-      h('span', null, `${b.pendek} · ${topik ? topik.judul : `Paket ${paket}`}`),
-      h('span', { class: `q-level q-level-${soal.level}` }, LEVEL[soal.level] || soal.level));
+      opts.ujian ? null : [
+        h('span', null, `${b.pendek} · ${topik ? topik.judul : `Paket ${paket}`}`),
+        h('span', { class: `q-level q-level-${soal.level}` }, LEVEL[soal.level] || soal.level),
+      ]);
 
     let stimEl = null;
     if (stim?.jenis === 'bacaan') stimEl = passage(stim);
@@ -1017,6 +1020,7 @@
       stage.replaceChildren(renderSoal(e, {
         chosen: it.p,
         reveal: false,
+        ujian: true,
         numberLabel: String(sec.idx + 1).padStart(2, '0'),
         onChoose: choose,
         audio: stimId ? { once: true, played: !!a.played[stimId], onPlay: () => { a.played[stimId] = true; save(); } } : null,
