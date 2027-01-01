@@ -16,7 +16,7 @@
   const STORE_KEY = 'skd-belajar-v1';
   const {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- index */
@@ -35,23 +35,7 @@
 
   /* ---------------------------------------------------------------- store */
 
-  const store = (() => {
-    const blank = { answers: {}, plan: {}, tryouts: [], active: null };
-    try {
-      const raw = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
-      return raw && typeof raw === 'object' ? { ...blank, ...raw } : blank;
-    } catch {
-      return blank;
-    }
-  })();
-
-  function save() {
-    try {
-      localStorage.setItem(STORE_KEY, JSON.stringify(store));
-    } catch {
-      announce('Progres tidak bisa disimpan: penyimpanan peramban penuh atau diblokir.');
-    }
-  }
+  const { data: store, save } = createStore(STORE_KEY, { answers: {}, plan: {}, tryouts: [], active: null }, () => currentView?.onSync?.());
 
   function scoreOf(entry, p) {
     if (p === null || p === undefined) return 0;
@@ -781,6 +765,8 @@
       else if (e.key === 'ArrowLeft') { go(a.idx - 1); e.preventDefault(); }
     };
     page.onLeave = () => clearInterval(clockTimer);
+    // Tab lain bisa menjawab, mengumpulkan, atau membatalkan tryout yang sama.
+    page.onSync = () => (store.active === a ? paint(false) : render());
 
     paint(false);
     return page;
@@ -1048,12 +1034,6 @@
     if (t instanceof HTMLElement && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
     if (confirmDialog.open) return;
     currentView.onKey(e);
-  });
-  window.addEventListener('storage', (e) => {
-    if (e.key !== STORE_KEY) return;
-    try {
-      Object.assign(store, JSON.parse(e.newValue || '{}'));
-    } catch { /* abaikan */ }
   });
 
   if (!TES.some((k) => SKD.tes[k])) {

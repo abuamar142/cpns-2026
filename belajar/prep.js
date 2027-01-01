@@ -119,7 +119,7 @@
 
   const { data: store, save } = createStore(T.storeKey, {
     answers: {}, tryouts: [], active: null, peta: {}, baca: {}, cek: {}, esai: {}, wawancara: {}, bidang: null,
-  });
+  }, () => currentView?.onSync?.());
 
   function recordAnswer(id, p, src) {
     const e = soalById.get(id);
@@ -956,6 +956,7 @@
             render();
           } }, `Mulai bagian ${a.sec + 1}`)));
       page.onLeave = () => clearInterval(clockTimer);
+      page.onSync = render;
       return page;
     }
 
@@ -1093,6 +1094,8 @@
       else if (e.key === 'ArrowLeft') { go(sec.idx - 1); e.preventDefault(); }
     };
     page.onLeave = () => { clearInterval(clockTimer); stopPlayer(); };
+    // Tab lain bisa menjawab, menutup bagian, atau membatalkan tryout yang sama.
+    page.onSync = () => (store.active === a && a.sections[a.sec] === sec ? paint(false) : render());
     paint(false);
     return page;
   }

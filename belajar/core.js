@@ -182,29 +182,56 @@
     return `${hh ? `${hh}:` : ''}${String(mm).padStart(2, '0')}:${String(ss).padStart(2, '0')}`;
   }
 
-  /** Simpanan localStorage per jalur. */
-  function createStore(key, blank) {
-    const data = (() => {
+  const isObj = (v) => v !== null && typeof v === 'object';
+
+  /**
+   * Samakan isi target dengan source tanpa mengganti objeknya: halaman yang terbuka
+   * memegang rujukan ke tryout, bagian, dan soal di dalamnya. Objek ber-id lain diganti.
+   */
+  function syncInto(target, source) {
+    for (const k of Object.keys(target)) if (!(k in source)) delete target[k];
+    if (Array.isArray(target)) target.length = source.length;
+    for (const [k, v] of Object.entries(source)) {
+      const t = target[k];
+      if (isObj(t) && isObj(v) && Array.isArray(t) === Array.isArray(v) && t.id === v.id) syncInto(t, v);
+      else target[k] = v;
+    }
+  }
+
+  /** Simpanan localStorage per jalur. onSync dipanggil setelah tab lain mengubah isinya. */
+  function createStore(key, blank, onSync) {
+    const read = () => {
       try {
-        const raw = JSON.parse(localStorage.getItem(key) || 'null');
-        return raw && typeof raw === 'object' ? { ...blank, ...raw } : { ...blank };
+        const raw = localStorage.getItem(key);
+        const value = JSON.parse(raw || 'null');
+        return isObj(value) ? { raw, value: { ...blank, ...value } } : null;
       } catch {
-        return { ...blank };
+        return null;
       }
-    })();
+    };
+    const first = read();
+    const data = first?.value || { ...blank };
+    let last = first?.raw ?? null;
     const save = () => {
+      const raw = JSON.stringify(data);
       try {
-        localStorage.setItem(key, JSON.stringify(data));
+        localStorage.setItem(key, raw);
+        last = raw;
       } catch {
         announce('Progres tidak bisa disimpan: penyimpanan peramban penuh atau diblokir.');
       }
     };
-    window.addEventListener('storage', (e) => {
-      if (e.key !== key) return;
-      try {
-        Object.assign(data, JSON.parse(e.newValue || '{}'));
-      } catch { /* abaikan */ }
-    });
+    const sync = () => {
+      const now = read();
+      if (!now || now.raw === last) return;
+      last = now.raw;
+      syncInto(data, now.value);
+      onSync();
+    };
+    window.addEventListener('storage', (e) => { if (e.key === key) sync(); });
+    // Tab yang dibekukan peramban tidak menerima event storage.
+    window.addEventListener('pageshow', (e) => { if (e.persisted) sync(); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
     return { data, save };
   }
 
