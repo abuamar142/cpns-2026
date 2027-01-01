@@ -245,6 +245,40 @@
     return (id) => -(at.get(id) || 0);
   }
 
+  /* ---------------------------------------------------------------- ulangan berjarak */
+
+  // Jeda hari sebelum soal yang pernah salah ditanyakan lagi; setelah itu sekali benar lagi = selesai.
+  const REVIEW_DAYS = [2, 6];
+  const REVIEW_NOTE = 'Soal yang kamu jawab benar muncul lagi 2 hari kemudian, lalu 6 hari sesudahnya. Setelah tiga kali benar, soal itu keluar dari Catatan.';
+
+  /**
+   * Jadwal ulangan {n: berapa kali sudah benar, due} setelah sebuah jawaban; undefined = tidak dijadwalkan.
+   * Jawaban salah tidak perlu jadwal: soalnya langsung perlu diulang. Benar sebelum waktunya
+   * tidak memajukan jadwal.
+   */
+  function nextReview(prev, prevWrong, wrong) {
+    if (wrong || !prev || (!prevWrong && !prev.u)) return undefined;
+    if (!prevWrong && Date.now() < prev.u.due) return prev.u;
+    const n = prevWrong ? 0 : prev.u.n;
+    if (n >= REVIEW_DAYS.length) return undefined;
+    const due = new Date();
+    due.setHours(0, 0, 0, 0);
+    due.setDate(due.getDate() + REVIEW_DAYS[n]);
+    return { n: n + 1, due: due.getTime() };
+  }
+  const reviewDue = (a) => a.u !== undefined && Date.now() >= a.u.due;
+
+  /** Ringkasan jumlah soal per tanggal ulangan; null bila belum ada yang terjadwal. */
+  function scheduleSection(answers) {
+    const perHari = new Map();
+    for (const a of answers) if (a.u && !reviewDue(a)) perHari.set(a.u.due, (perHari.get(a.u.due) || 0) + 1);
+    if (!perHari.size) return null;
+    return h('section', { class: 'block', 'aria-labelledby': 'h-terjadwal' },
+      h('div', { class: 'block-head' }, h('h2', { id: 'h-terjadwal' }, 'Ulangan terjadwal')),
+      h('p', { class: 'block-lead' }, REVIEW_NOTE),
+      h('dl', { class: 'ladder' }, [...perHari].sort((a, b) => a[0] - b[0]).map(([due, n]) => h('div', null, h('dt', null, dateFmt.format(due)), h('dd', { class: 'mono' }, `${nf.format(n)} soal`)))));
+  }
+
   /* ---------------------------------------------------------------- cadangan */
 
   function download(name, text, type) {
@@ -355,6 +389,6 @@
 
   window.BelajarCore = {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, download, backupSection,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, REVIEW_NOTE, nextReview, reviewDue, scheduleSection, download, backupSection,
   };
 })();

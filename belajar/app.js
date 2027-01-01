@@ -16,7 +16,7 @@
   const STORE_KEY = 'skd-belajar-v1';
   const {
     nf, pct, dateFmt, dateTimeFmt, longDate, LETTERS, LEVEL,
-    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, backupSection,
+    h, rich, svgNode, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, REVIEW_NOTE, nextReview, reviewDue, scheduleSection, backupSection,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- index */
@@ -52,7 +52,8 @@
     if (!entry || p === null || p === undefined) return;
     const prev = store.answers[id];
     const s = scoreOf(entry, p);
-    store.answers[id] = { p, s, s1: prev ? firstScore(prev) : s, n: (prev?.n || 0) + 1, at: Date.now(), src };
+    const u = nextReview(prev, !!prev && isWeak(entry, prev.s), isWeak(entry, s));
+    store.answers[id] = { p, s, s1: prev ? firstScore(prev) : s, n: (prev?.n || 0) + 1, at: Date.now(), src, u };
   }
 
   function statsFor(ids) {
@@ -306,12 +307,14 @@
 
     const sisa = today < start ? `${days} hari lagi` : today <= end ? 'Sedang berlangsung' : 'Sudah berakhir';
     const answeredCount = Object.keys(store.answers).length;
+    const ulang = dueIds().length;
     const countdown = h('aside', { class: 'status-panel', 'aria-label': 'Status persiapan' },
       h('dl', { class: 'ladder' },
         h('div', null, h('dt', null, 'Hari ini'), h('dd', null, longDate.format(today))),
         h('div', { class: 'ladder-key' }, h('dt', null, 'SKD dimulai'), h('dd', null, h('span', { class: 'mono' }, sisa), h('span', { class: 'ladder-sub' }, longDate.format(start)))),
         h('div', null, h('dt', null, 'Minggu rencana'), h('dd', null, week ? `M${week.no} · ${week.fokus}` : 'Di luar jadwal rencana')),
-        h('div', null, h('dt', null, 'Soal dikerjakan'), h('dd', { class: 'mono' }, `${nf.format(answeredCount)} / ${nf.format(soalById.size)}`))),
+        h('div', null, h('dt', null, 'Soal dikerjakan'), h('dd', { class: 'mono' }, `${nf.format(answeredCount)} / ${nf.format(soalById.size)}`)),
+        h('div', null, h('dt', null, 'Perlu diulang'), h('dd', { class: 'mono' }, ulang ? h('a', { href: '#/catatan' }, `${nf.format(ulang)} soal`) : '0 soal'))),
       h('p', { class: 'status-note' }, 'Tanggal dan sesi ujianmu diumumkan 27 Januari – 1 Februari 2027.'));
 
     page.append(h('section', { class: 'home-top' },
@@ -539,10 +542,10 @@
 
   let ulangIds = null;
   function viewLatihanUlang() {
-    if (!ulangIds) ulangIds = weakIds();
+    if (!ulangIds) ulangIds = dueIds();
     return practiceRunner({
-      title: 'Latih ulang soal yang salah',
-      lead: 'Jawaban lama disembunyikan supaya kamu menjawab dari awal. Soal yang sudah benar keluar dari Catatan.',
+      title: 'Latih ulang soal di Catatan',
+      lead: `Jawaban lama disembunyikan supaya kamu menjawab dari awal. ${REVIEW_NOTE}`,
       ids: ulangIds,
       fresh: true,
       backHref: '#/catatan',
@@ -550,11 +553,12 @@
     });
   }
 
-  function weakIds(kodeFilter) {
+  /** Soal yang perlu diulang hari ini: jawaban terakhirnya lemah atau jadwal ulangannya sudah tiba. */
+  function dueIds(kodeFilter) {
     return Object.entries(store.answers)
       .filter(([id, a]) => {
         const e = soalById.get(id);
-        return e && (!kodeFilter || e.kode === kodeFilter) && isWeak(e, a.s);
+        return e && (!kodeFilter || e.kode === kodeFilter) && (isWeak(e, a.s) || reviewDue(a));
       })
       .sort((a, b) => b[1].at - a[1].at)
       .map(([id]) => id);
@@ -938,20 +942,21 @@
 
   function viewCatatan() {
     const page = h('div', { class: 'page' });
-    page.append(pageHead('Catatan kesalahan', 'Terkumpul otomatis dari latihan dan tryout: soal TWK/TIU yang salah dan soal TKP berskor 3 ke bawah. Soal keluar dari daftar begitu kamu menjawabnya dengan benar.'));
-    const all = weakIds();
-    const counts = Object.fromEntries(TES.map((k) => [k, weakIds(k).length]));
+    page.append(pageHead('Catatan kesalahan', `Terkumpul otomatis dari latihan dan tryout: soal TWK/TIU yang salah dan soal TKP berskor 3 ke bawah. ${REVIEW_NOTE}`));
+    const all = dueIds();
+    const counts = Object.fromEntries(TES.map((k) => [k, dueIds(k).length]));
+    const jadwal = scheduleSection(Object.values(store.answers));
 
     page.append(h('div', { class: 'catatan-top' },
       h('dl', { class: 'mini-stats wide' },
-        h('div', null, h('dt', null, 'Total'), h('dd', { class: 'mono' }, String(all.length))),
+        h('div', null, h('dt', null, 'Perlu diulang'), h('dd', { class: 'mono' }, String(all.length))),
         TES.map((k) => h('div', null, h('dt', null, k), h('dd', { class: 'mono' }, String(counts[k]))))),
       all.length ? h('a', { class: 'btn btn-primary', href: '#/latihan/ulang', onclick: () => { ulangIds = null; } }, `Latih ulang ${all.length} soal`) : null));
 
     if (!all.length) {
       const answered = Object.keys(store.answers).length;
-      page.append(emptyState(answered ? 'Bersih. Tidak ada soal yang perlu diulang.' : 'Catatan masih kosong.',
-        answered ? 'Semua soal yang pernah kamu kerjakan sudah benar atau berskor tinggi.' : 'Kerjakan latihan atau tryout; soal yang salah akan muncul di sini beserta pembahasannya.',
+      page.append(emptyState(answered ? 'Tidak ada soal yang perlu diulang hari ini.' : 'Catatan masih kosong.',
+        jadwal ? 'Soal yang pernah salah muncul lagi sesuai jadwal di bawah.' : answered ? 'Semua soal yang pernah kamu kerjakan sudah benar atau berskor tinggi.' : 'Kerjakan latihan atau tryout; soal yang salah akan muncul di sini beserta pembahasannya.',
         h('a', { class: 'btn btn-outline', href: '#/materi' }, 'Mulai latihan')));
     } else {
       const groups = new Map();
@@ -968,15 +973,18 @@
         ids.map((id) => {
           const entry = soalById.get(id);
           const a = store.answers[id];
+          const lemah = isWeak(entry, a.s);
+          const status = !lemah ? `benar ${a.u.n}×` : entry.kode === 'TKP' ? `skor ${a.s}` : `jawab ${LETTERS[a.p]}`;
           return h('details', { class: 'review' },
             h('summary', null,
               h('span', { class: 'review-q' }, rich(entry.soal.tanya.split('\n')[0].slice(0, 140) + (entry.soal.tanya.length > 140 ? '…' : ''))),
-              h('span', { class: 'review-status review-salah mono' }, entry.kode === 'TKP' ? `skor ${a.s}` : `jawab ${LETTERS[a.p]}`),
+              h('span', { class: `review-status ${lemah ? 'review-salah' : 'review-benar'} mono` }, status),
               h('span', { class: 'block-note mono' }, dateFmt.format(a.at))),
             renderSoal(entry, { chosen: a.p, reveal: true, lockOnReveal: true, headingId: `ct-${id}` }));
         })))));
     }
 
+    if (jadwal) page.append(jadwal);
     page.append(backupSection(), h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-reset' }, 'Atur ulang progres')),
       h('p', { class: 'block-lead' }, `Menghapus ${Object.keys(store.answers).length} jawaban latihan, ${store.tryouts.length} riwayat tryout, dan centang rencana dari peramban ini.`),

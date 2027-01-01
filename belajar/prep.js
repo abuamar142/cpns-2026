@@ -4,7 +4,7 @@
 
   const {
     nf, pct, dateFmt, dateTimeFmt, LETTERS, LEVEL,
-    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, download, backupSection,
+    h, rich, icon, announce, confirmBox, confirmDialog, bar, pageHead, crumbs, actionLink, emptyState, renderBlok, shuffle, fmtClock, createStore, seenRank, REVIEW_NOTE, nextReview, reviewDue, scheduleSection, download, backupSection,
   } = window.BelajarCore;
 
   /* ---------------------------------------------------------------- config */
@@ -129,7 +129,8 @@
     if (!e || p === null || p === undefined) return;
     const prev = store.answers[id];
     const ok = p === e.soal.kunci;
-    store.answers[id] = { p, ok, ok1: prev ? firstOk(prev) : ok, n: (prev?.n || 0) + 1, at: Date.now(), src };
+    const u = nextReview(prev, !!prev && !prev.ok, !ok);
+    store.answers[id] = { p, ok, ok1: prev ? firstOk(prev) : ok, n: (prev?.n || 0) + 1, at: Date.now(), src, u };
   }
 
   function statsFor(ids) {
@@ -543,6 +544,7 @@
     const best = store.tryouts.filter((t) => t.mode.startsWith('paket')).map((t) => tryoutScores(t)).sort((a, b) => b.total - a.total)[0];
     const answered = Object.keys(store.answers).filter((id) => soalById.has(id)).length;
     const fmtTotal = (r) => (isToefl ? String(r.total) : pct.format(r.total));
+    const ulang = dueIds().length;
 
     const panel = h('aside', { class: 'status-panel', 'aria-label': 'Status persiapan' },
       h('dl', { class: 'ladder' },
@@ -550,6 +552,7 @@
           h('span', { class: 'ladder-sub' }, isToefl ? 'Syarat LPDP S2 dalam negeri' : 'Patokan latihan, bukan aturan resmi LPDP'))),
         h('div', null, h('dt', null, 'Tryout terbaik'), h('dd', { class: 'mono' }, best ? fmtTotal(best) : '—')),
         h('div', null, h('dt', null, 'Soal dikerjakan'), h('dd', { class: 'mono' }, `${nf.format(answered)} / ${nf.format(soalById.size)}`)),
+        h('div', null, h('dt', null, 'Perlu diulang'), h('dd', { class: 'mono' }, ulang ? h('a', { href: '#/catatan' }, `${nf.format(ulang)} soal`) : '0 soal')),
         h('div', null, h('dt', null, 'Peta belajar'), h('dd', { class: 'mono' }, `${mods.filter((m) => m.done).length}/${mods.length} modul`))),
       h('p', { class: 'status-note' }, isToefl
         ? 'Skor tryout memakai tabel konversi perkiraan, bukan tabel resmi ETS.'
@@ -746,17 +749,18 @@
     });
   }
 
-  const weakIds = (kode) => Object.entries(store.answers)
-    .filter(([id, a]) => soalById.has(id) && !a.ok && (!kode || soalById.get(id).kode === kode))
+  /** Soal yang perlu diulang hari ini: jawaban terakhirnya salah atau jadwal ulangannya sudah tiba. */
+  const dueIds = (kode) => Object.entries(store.answers)
+    .filter(([id, a]) => soalById.has(id) && (!a.ok || reviewDue(a)) && (!kode || soalById.get(id).kode === kode))
     .sort((a, b) => b[1].at - a[1].at)
     .map(([id]) => id);
 
   let ulangIds = null;
   function viewLatihanUlang() {
-    if (!ulangIds) ulangIds = weakIds();
+    if (!ulangIds) ulangIds = dueIds();
     return practiceRunner({
-      title: 'Latih ulang soal yang salah',
-      lead: 'Jawaban lama disembunyikan supaya kamu menjawab dari awal. Soal yang sudah benar keluar dari Catatan.',
+      title: 'Latih ulang soal di Catatan',
+      lead: `Jawaban lama disembunyikan supaya kamu menjawab dari awal. ${REVIEW_NOTE}`,
       ids: ulangIds,
       fresh: true,
       backHref: '#/catatan',
@@ -1231,18 +1235,19 @@
 
   function viewCatatan() {
     const page = h('div', { class: 'page' });
-    page.append(pageHead('Catatan kesalahan', 'Terkumpul otomatis dari latihan dan tryout: semua soal yang jawabannya salah. Soal keluar dari daftar begitu kamu menjawabnya dengan benar.'));
-    const all = weakIds();
+    page.append(pageHead('Catatan kesalahan', `Terkumpul otomatis dari latihan dan tryout: semua soal yang jawabannya salah. ${REVIEW_NOTE}`));
+    const all = dueIds();
+    const jadwal = scheduleSection(Object.values(store.answers));
     page.append(h('div', { class: 'catatan-top' },
       h('dl', { class: 'mini-stats wide' },
-        h('div', null, h('dt', null, 'Total'), h('dd', { class: 'mono' }, String(all.length))),
-        KODES.map((k) => h('div', null, h('dt', null, BAGIAN[k].pendek), h('dd', { class: 'mono' }, String(weakIds(k).length))))),
+        h('div', null, h('dt', null, 'Perlu diulang'), h('dd', { class: 'mono' }, String(all.length))),
+        KODES.map((k) => h('div', null, h('dt', null, BAGIAN[k].pendek), h('dd', { class: 'mono' }, String(dueIds(k).length))))),
       all.length ? h('a', { class: 'btn btn-primary', href: '#/latihan/ulang', onclick: () => { ulangIds = null; } }, `Latih ulang ${all.length} soal`) : null));
 
     if (!all.length) {
       const answered = Object.keys(store.answers).length;
-      page.append(emptyState(answered ? 'Bersih. Tidak ada soal yang perlu diulang.' : 'Catatan masih kosong.',
-        answered ? 'Semua soal yang pernah kamu kerjakan sudah benar.' : 'Kerjakan latihan atau tryout; soal yang salah akan muncul di sini beserta pembahasannya.',
+      page.append(emptyState(answered ? 'Tidak ada soal yang perlu diulang hari ini.' : 'Catatan masih kosong.',
+        jadwal ? 'Soal yang pernah salah muncul lagi sesuai jadwal di bawah.' : answered ? 'Semua soal yang pernah kamu kerjakan sudah benar.' : 'Kerjakan latihan atau tryout; soal yang salah akan muncul di sini beserta pembahasannya.',
         h('a', { class: 'btn btn-outline', href: '#/materi' }, 'Mulai latihan')));
     } else {
       const groups = new Map();
@@ -1263,7 +1268,7 @@
           const det = h('details', { class: 'review' },
             h('summary', null,
               h('span', { class: 'review-q' }, rich(plain.slice(0, 140) + (plain.length > 140 ? '…' : ''))),
-              h('span', { class: 'review-status review-salah mono' }, `jawab ${LETTERS[a.p]}`),
+              h('span', { class: `review-status ${a.ok ? 'review-benar' : 'review-salah'} mono` }, a.ok ? `benar ${a.u.n}×` : `jawab ${LETTERS[a.p]}`),
               h('span', { class: 'block-note mono' }, dateFmt.format(a.at))));
           det.addEventListener('toggle', () => {
             if (det.open && det.children.length === 1) det.append(renderSoal(entry, { chosen: a.p, reveal: true, lockOnReveal: true, headingId: `ct-${id}`, audio: 'bebas' }));
@@ -1272,6 +1277,7 @@
         })))));
     }
 
+    if (jadwal) page.append(jadwal);
     page.append(backupSection(), h('section', { class: 'block danger-zone', 'aria-labelledby': 'h-reset' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-reset' }, 'Atur ulang progres')),
       h('p', { class: 'block-lead' }, `Menghapus ${Object.keys(store.answers).length} jawaban, ${store.tryouts.length} riwayat tryout, dan tanda peta belajar dari peramban ini.${isToefl ? '' : ' Draf esai dan catatan wawancara tidak ikut terhapus.'}`),
