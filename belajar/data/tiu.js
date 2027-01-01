@@ -279,19 +279,19 @@ window.SKD.tes.TIU = {
         {
           id: 'tiu-analogi-verbal-17',
           level: 'sulit',
-          tanya: 'PADI : GABAH : BERAS = ...',
+          tanya: 'PADI : BERAS : NASI = ...',
           opsi: [
             'kapas : benang : kain',
             'tebu : gula : air',
-            'beras : nasi : piring',
+            'gandum : terigu : piring',
             'kopi : biji : cangkir',
             'jagung : daun : batang'
           ],
           kunci: 0,
           bahas: [
-            'Hubungannya adalah bahan mentah → hasil olahan antara → produk siap pakai: padi diolah menjadi gabah, gabah diolah menjadi beras.',
+            'Hubungannya adalah bahan mentah → hasil olahan antara → produk siap pakai: padi digiling menjadi beras, lalu beras dimasak menjadi nasi.',
             'Kapas dipintal menjadi benang, lalu benang ditenun menjadi kain, cocok dengan urutan dan tingkat pengolahan yang sama.',
-            'Tebu : gula : air salah karena air bukan hasil olahan lanjutan dari gula; beras : nasi : piring salah karena piring adalah wadah, bukan produk olahan; kopi : biji : cangkir salah karena biji bukan hasil olahan kopi dan cangkir adalah wadah; jagung : daun : batang adalah bagian-bagian tumbuhan, bukan urutan pengolahan.'
+            'Tebu : gula : air salah karena air bukan hasil olahan lanjutan dari gula; gandum : terigu : piring salah karena piring adalah wadah, bukan produk olahan; kopi : biji : cangkir salah karena biji bukan hasil olahan kopi dan cangkir adalah wadah; jagung : daun : batang adalah bagian-bagian tumbuhan, bukan urutan pengolahan.'
           ],
           trik: 'Pastikan urutannya benar: bahan mentah, setengah jadi, produk akhir.'
         },
@@ -3488,14 +3488,14 @@ window.SKD.tes.TIU = {
         {
           id: 'tiu-soal-cerita-13',
           level: 'sedang',
-          tanya: 'Rian bersepeda dengan kecepatan 50 km/jam dan melewati sebuah halte pukul 07.00. Pukul 09.00, Dito berangkat dari halte yang sama menyusuri jalan yang sama dengan kecepatan 70 km/jam. Dito menyusul Rian pukul ...',
+          tanya: 'Rian bersepeda motor dengan kecepatan 50 km/jam dan melewati sebuah halte pukul 07.00. Pukul 09.00, Dito berangkat dari halte yang sama menyusuri jalan yang sama dengan kecepatan 70 km/jam. Dito menyusul Rian pukul ...',
           opsi: ['13.30', '14.00', '14.15', '14.30', '15.00'],
           kunci: 1,
           bahas: [
             'Saat Dito berangkat pukul 09.00, Rian sudah menempuh 2 jam × 50 km/jam = 100 km.',
             'Karena bergerak searah, selisih kecepatan = 70 − 50 = 20 km/jam.',
             'Waktu menyusul = 100 ÷ 20 = 5 jam setelah pukul 09.00, yaitu pukul 14.00.',
-            'Cek: Rian bersepeda 7 jam × 50 = 350 km; Dito 5 jam × 70 = 350 km.',
+            'Cek: Rian menempuh 7 jam × 50 = 350 km; Dito 5 jam × 70 = 350 km.',
             'Pengecoh 13.30 muncul jika jarak awal keliru dihitung 90 km (selisih waktu 1,8 jam), dan 15.00 jika jarak awal keliru 120 km.'
           ],
           trik: 'Saat menyusul, jarak tempuh keduanya sama: 50t = 70(t − 2), dengan t diukur dari pukul 07.00.'

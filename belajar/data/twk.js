@@ -353,7 +353,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-pancasila-17',
           level: 'sulit',
-          tanya: 'Dalam rapat OSIS, ketua memaksa agar dilakukan pemungutan suara cepat tanpa memberi kesempatan kelompok minoritas menyampaikan pendapat. Seorang anggota mengusulkan agar keputusan ditinjau ulang melalui musyawarah dengan mendengarkan semua pihak, tetapi tetap menjalankan keputusan sementara yang sudah sah. Sikap anggota tersebut paling tepat dinilai sebagai ....',
+          tanya: 'Rapat OSIS mengambil keputusan lewat pemungutan suara yang sah menurut aturan organisasi, tetapi beberapa anggota belum sempat menyampaikan pendapat. Seorang anggota mengusulkan agar keputusan itu ditinjau ulang melalui musyawarah yang mendengarkan semua pihak. Sementara itu, ia tetap menjalankan keputusan tersebut. Sikap anggota tersebut paling tepat dinilai sebagai ....',
           opsi: [
             'pengamalan sila keempat karena mengutamakan musyawarah dan menjalankan keputusan yang sah',
             'pelanggaran sila keempat karena menolak hasil pemungutan suara yang telah sah dan mengikat',
@@ -364,8 +364,8 @@ window.SKD.tes.TWK = {
           kunci: 0,
           bahas: [
             'Sila keempat menuntut musyawarah untuk mufakat dengan semangat kekeluargaan, kesempatan setiap anggota menyampaikan pendapat, serta iktikad baik menerima dan melaksanakan keputusan yang sah.',
-            'Anggota itu tetap menjalankan keputusan sementara yang sah sambil mengusulkan peninjauan secara musyawarah agar semua pihak didengar. Sikapnya sejalan dengan sila keempat.',
-            'Ia tidak menolak hasil lebih dahulu karena keputusan sementara tetap dijalankan. Silanya bukan sekadar sila ketiga (persatuan) atau sila kedua (kemanusiaan), karena intinya prosedur musyawarah dan pelaksanaan keputusan. Mengusulkan peninjauan justru konsisten dengan perbaikan musyawarah.'
+            'Anggota itu tetap menjalankan keputusan yang sah sambil mengusulkan peninjauan secara musyawarah agar semua pihak didengar. Sikapnya sejalan dengan sila keempat.',
+            'Ia tidak menolak hasil pemungutan suara karena keputusannya tetap dijalankan. Silanya bukan sekadar sila ketiga (persatuan) atau sila kedua (kemanusiaan), karena intinya prosedur musyawarah dan pelaksanaan keputusan. Mengusulkan peninjauan justru konsisten dengan perbaikan musyawarah.'
           ],
           trik: 'Menjalankan keputusan sah sambil membuka ruang musyawarah = sila 4.'
         },
@@ -890,7 +890,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-uud-12',
           level: 'mudah',
-          tanya: 'Menurut Pasal 22E ayat (1) UUD NRI Tahun 1945, pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, adil, dan ....',
+          tanya: 'Menurut Pasal 22E ayat (1) UUD NRI Tahun 1945, pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil ....',
           opsi: [
             'setiap dua tahun sekali',
             'setiap tiga tahun sekali',
@@ -1002,7 +1002,7 @@ window.SKD.tes.TWK = {
           opsi: [
             'Presiden mengangkat Wakil Presiden baru tanpa perlu persetujuan lembaga negara lain',
             'DPR memilih Wakil Presiden baru dalam waktu 30 hari',
-            'MPR memilih Wakil Presiden dari dua calon usulan Presiden paling lambat 60 hari',
+            'MPR bersidang paling lambat 60 hari untuk memilih satu dari dua calon usulan Presiden',
             'Mahkamah Konstitusi menetapkan Wakil Presiden baru atas usul DPR',
             'pemilihan umum Presiden dan Wakil Presiden diulang'
           ],
@@ -1425,7 +1425,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-nkri-07',
           level: 'mudah',
-          tanya: 'Ketentuan UUD NRI Tahun 1945 yang menyatakan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan terdapat dalam ....',
+          tanya: 'Ketentuan UUD NRI Tahun 1945 yang menegaskan bahwa bentuk Negara Kesatuan Republik Indonesia tidak dapat diubah terdapat dalam ....',
           opsi: ['Pasal 1 ayat (1)', 'Pasal 18 ayat (1)', 'Pasal 25A', 'Pasal 37 ayat (5)', 'Pasal 36A'],
           kunci: 3,
           bahas: [
@@ -1537,7 +1537,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-nkri-14',
           level: 'sedang',
-          tanya: 'Di kantor pelayanan, seorang warga bernama Pak Imron mendapat informasi antrean yang lebih lambat karena logat dan asal daerahnya. Seorang ASN yang menyaksikan hal itu sebaiknya ....',
+          tanya: 'Di sebuah kantor pelayanan, Pak Imron sengaja dilayani lebih lambat daripada urutan antreannya karena logat dan asal daerahnya. Seorang ASN yang menyaksikan hal itu sebaiknya ....',
           opsi: [
             'membiarkan agar tidak mencampuri urusan pegawai lain',
             'meminta Pak Imron pulang dan kembali pada hari lain',
@@ -2083,7 +2083,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-belanegara-11',
           level: 'mudah',
-          tanya: 'Warga sebuah desa bergotong royong memperbaiki jembatan desa pada akhir pekan tanpa mengharapkan imbalan. Dalam konteks bela negara, tindakan tersebut mencerminkan nilai ....',
+          tanya: 'Warga sebuah desa bergotong royong memperbaiki jembatan desa pada akhir pekan tanpa mengharapkan imbalan. Di antara nilai dasar bela negara, yang paling tercermin dari tindakan tersebut adalah ....',
           opsi: [
             'Sadar berbangsa dan bernegara',
             'Setia pada Pancasila sebagai ideologi negara',
@@ -2525,7 +2525,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-integritas-01',
           level: 'mudah',
-          tanya: 'Menurut UU Pemberantasan Tindak Pidana Korupsi, gratifikasi yang diterima pegawai negeri wajib dilaporkan kepada KPK paling lambat ....',
+          tanya: 'Menurut Pasal 12C UU Nomor 20 Tahun 2001, gratifikasi yang diterima pegawai negeri atau penyelenggara negara wajib dilaporkan kepada KPK paling lambat ....',
           opsi: ['7 hari kerja sejak diterima', '14 hari kerja sejak diterima', '30 hari kerja sejak diterima', '30 hari kalender sejak diterima', '60 hari kerja sejak diterima'],
           kunci: 2,
           bahas: [
@@ -2698,12 +2698,12 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-integritas-12',
           level: 'mudah',
-          tanya: 'Rani, petugas layanan perizinan, biasa menyelesaikan pekerjaan rumit dengan mempelajari panduan sendiri tanpa menunggu bantuan orang lain serta tidak memanfaatkan jabatannya untuk keuntungan pribadi. Sikap Rani mencerminkan nilai antikorupsi ....',
+          tanya: 'Rani, petugas layanan perizinan, biasa menyelesaikan pekerjaan rumit dengan mempelajari panduan sendiri. Ia tidak menunggu bantuan orang lain dan tidak menyuruh bawahan mengerjakan bagiannya. Sikap Rani paling mencerminkan nilai antikorupsi ....',
           opsi: ['Mandiri', 'Peduli', 'Disiplin', 'Adil', 'Berani'],
           kunci: 0,
           bahas: [
-            'Nilai **mandiri** berarti tidak bergantung pada pihak lain serta tidak memanfaatkan jabatan untuk keuntungan pribadi.',
-            'Rani menyelesaikan pekerjaan dengan kemampuan sendiri dan tidak memanfaatkan jabatan, sehingga sesuai dengan nilai mandiri.',
+            'Nilai **mandiri** berarti tidak bergantung pada pihak lain, termasuk tidak memakai jabatan untuk menyuruh orang mengerjakan tugas sendiri.',
+            'Rani belajar dari panduan dan menuntaskan bagiannya dengan kemampuan sendiri, sehingga sesuai dengan nilai mandiri.',
             'Peduli berarti memperhatikan kebutuhan orang lain; disiplin berarti taat aturan dan waktu; adil berarti memperlakukan secara seimbang; berani berarti tegas dan tidak takut menghadapi pelanggaran.'
           ]
         },
@@ -2728,7 +2728,7 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-integritas-14',
           level: 'sedang',
-          tanya: 'Seorang pegawai pajak menerima paket tiket wisata keluarga dari wajib pajak yang sedang dalam proses pemeriksaan. Paket itu dikirim ke rumah pegawai dengan surat bertuliskan "untuk kelancaran pemeriksaan".\nPenilaian yang paling tepat atas pemberian tersebut adalah ....',
+          tanya: 'Seorang pegawai pajak menerima paket tiket wisata keluarga dari wajib pajak yang sedang dalam proses pemeriksaan. Paket itu dikirim ke rumah pegawai tanpa permintaan atau kesepakatan sebelumnya, hanya disertai kartu ucapan terima kasih.\nPenilaian yang paling tepat atas pemberian tersebut adalah ....',
           opsi: [
             'Boleh diterima karena tiket wisata bukan uang tunai dan nilainya tidak seberapa dibanding gaji',
             'Boleh diterima asalkan nilainya tidak melebihi gaji bulanan pegawai tersebut',
@@ -2739,7 +2739,7 @@ window.SKD.tes.TWK = {
           kunci: 2,
           bahas: [
             'Gratifikasi mencakup pemberian dalam arti luas, termasuk fasilitas wisata. Pemberian dari wajib pajak yang sedang diperiksa berhubungan dengan jabatan pegawai.',
-            'Maka pemberian itu harus **ditolak**; bila terlanjur diterima, wajib dilaporkan kepada KPK atau Unit Pengendalian Gratifikasi paling lambat 30 hari kerja sejak diterima.',
+            'Maka pemberian itu harus **ditolak**; bila telanjur diterima, wajib dilaporkan kepada KPK atau Unit Pengendalian Gratifikasi paling lambat 30 hari kerja sejak diterima.',
             'Bentuk selain uang dan lokasi pemberian tidak mengubah status gratifikasi; batas "tidak melebihi gaji" bukan pengecualian; pemeriksaan yang belum selesai justru menunjukkan hubungan dengan tugas.'
           ]
         },
@@ -3362,7 +3362,7 @@ window.SKD.tes.TWK = {
           tanya: 'Kalimat yang penggunaan tanda bacanya sesuai kaidah ejaan adalah ....',
           opsi: [
             'Oleh karena itu kita perlu menyusun laporan dengan teliti dan lengkap.',
-            'Kita perlu menyusun laporan dengan teliti oleh karena itu.',
+            'Oleh, karena itu kita perlu menyusun laporan dengan teliti.',
             'Oleh karena itu, kita perlu menyusun laporan dengan teliti.',
             'Laporan harus teliti, agar dapat diperiksa pimpinan.',
             'Kita menyusun laporan, dan memeriksa ulang hasilnya.'
@@ -3370,7 +3370,7 @@ window.SKD.tes.TWK = {
           kunci: 2,
           bahas: [
             'Ungkapan penghubung antarkalimat seperti "Oleh karena itu" diikuti koma. Opsi C benar.',
-            'A salah karena tidak ada koma setelah "Oleh karena itu". B menempatkan ungkapan penghubung tanpa koma di akhir kalimat sehingga tidak sesuai kaidah.',
+            'A salah karena tidak ada koma setelah "Oleh karena itu". B salah karena koma memutus ungkapan "oleh karena itu", padahal letaknya seharusnya sesudah ungkapan itu.',
             'D salah karena koma tidak dipakai sebelum anak kalimat "agar dapat diperiksa pimpinan" yang mengikuti induk kalimat. E salah karena koma tidak dipakai untuk memisahkan dua predikat yang dihubungkan "dan".'
           ]
         },
@@ -3414,19 +3414,19 @@ window.SKD.tes.TWK = {
         {
           id: 'twk-bahasa-16',
           level: 'sedang',
-          tanya: 'Bacalah paragraf berikut.\nPemerintah daerah berencana menambah ruang terbuka hijau di kawasan perkotaan. Ruang hijau membantu menurunkan suhu udara di sekitar permukiman. Ruang hijau juga menjadi tempat warga berolahraga dan berinteraksi. Namun, lahan kosong di pusat kota semakin terbatas.\nKalimat yang tidak mendukung gagasan utama paragraf tersebut adalah ....',
+          tanya: 'Bacalah paragraf berikut.\nPemerintah daerah berencana menambah ruang terbuka hijau di kawasan perkotaan. Ruang hijau membantu menurunkan suhu udara di sekitar permukiman. Ruang hijau juga menjadi tempat warga berolahraga dan berinteraksi. Tanaman di dalamnya turut menyerap polusi kendaraan. Sebagian warga lebih memilih berlibur ke luar kota pada akhir pekan.\nKalimat sumbang dalam paragraf tersebut adalah ....',
           opsi: [
             'Pemerintah daerah berencana menambah ruang terbuka hijau di kawasan perkotaan.',
             'Ruang hijau membantu menurunkan suhu udara di sekitar permukiman.',
             'Ruang hijau juga menjadi tempat warga berolahraga dan berinteraksi.',
-            'Namun, lahan kosong di pusat kota semakin terbatas.',
-            'Warga lebih memilih berlibur ke luar kota pada hari libur.'
+            'Tanaman di dalamnya turut menyerap polusi kendaraan.',
+            'Sebagian warga lebih memilih berlibur ke luar kota pada akhir pekan.'
           ],
           kunci: 4,
           bahas: [
             'Gagasan utama paragraf adalah rencana penambahan ruang terbuka hijau di perkotaan dan manfaatnya.',
-            'Kalimat tentang warga berlibur ke luar kota tidak berkaitan dengan ruang terbuka hijau maupun kendalanya, sehingga menjadi kalimat sumbang.',
-            'Kalimat pertama adalah gagasan utama; kalimat kedua dan ketiga menjelaskan manfaat ruang hijau; kalimat keempat menjelaskan kendala yang relevan.'
+            'Kalimat tentang warga berlibur ke luar kota tidak berkaitan dengan ruang terbuka hijau maupun manfaatnya, sehingga menjadi kalimat sumbang.',
+            'Kalimat pertama adalah gagasan utama; kalimat kedua, ketiga, dan keempat menjelaskan manfaat ruang hijau bagi suhu, warga, dan udara.'
           ]
         },
         {
