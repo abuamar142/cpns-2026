@@ -4,10 +4,11 @@
   const SKD = window.SKD || { tes: {} };
   const RENCANA = SKD.rencana;
   const TES = ['TWK', 'TIU', 'TKP'];
+  // detik: jatah per soal menurut strategi di rencana.js (TKP ±30, TWK ±25, TIU ±40 menit).
   const META = {
-    TWK: { nama: 'Tes Wawasan Kebangsaan', soal: 30, maks: 150, pg: 65 },
-    TIU: { nama: 'Tes Intelegensia Umum', soal: 35, maks: 175, pg: 80 },
-    TKP: { nama: 'Tes Karakteristik Pribadi', soal: 45, maks: 225, pg: 166 },
+    TWK: { nama: 'Tes Wawasan Kebangsaan', soal: 30, maks: 150, pg: 65, detik: 50 },
+    TIU: { nama: 'Tes Intelegensia Umum', soal: 35, maks: 175, pg: 80, detik: 68 },
+    TKP: { nama: 'Tes Karakteristik Pribadi', soal: 45, maks: 225, pg: 166, detik: 40 },
   };
   const MODE_TRYOUT = {
     penuh: { label: 'Simulasi penuh', n: { TWK: 30, TIU: 35, TKP: 45 }, menit: 100 },
@@ -650,6 +651,7 @@
   function finishTryout() {
     const a = store.active;
     if (!a) return;
+    currentView?.lap?.();
     const result = { id: a.id, mode: a.mode, mulai: a.mulai, selesai: Math.min(Date.now(), a.endAt), lama: a.lama, items: a.items };
     for (const it of a.items) it.p === null ? recordBlank(it.id) : recordAnswer(it.id, it.p, 'tryout');
     // Simulasi yang ditinggalkan di awal tidak memenuhi jadwal.
@@ -741,6 +743,26 @@
       answered.textContent = `${n}/${a.items.length} terjawab · ${a.items.filter((it) => it.ragu).length} ragu-ragu`;
     }
 
+    // Waktu per soal: hanya selama soalnya tampil di layar.
+    let since = Date.now();
+    page.lap = () => {
+      const now = Math.min(Date.now(), a.endAt);
+      const it = a.items[a.idx];
+      if (!document.hidden && now > since) it.ms = (it.ms || 0) + now - since;
+      since = now;
+    };
+    const onVisibility = () => {
+      if (!document.hidden) {
+        since = Date.now();
+        return;
+      }
+      // document.hidden sudah true di sini, jadi waktu terakhir dihitung langsung.
+      const it = a.items[a.idx];
+      it.ms = (it.ms || 0) + Math.max(0, Math.min(Date.now(), a.endAt) - since);
+      save();
+    };
+    document.addEventListener('visibilitychange', onVisibility);
+
     function paint(focus) {
       const it = a.items[a.idx];
       stage.replaceChildren(renderSoal(entries[a.idx], {
@@ -768,6 +790,7 @@
 
     function go(i) {
       if (i < 0 || i >= a.items.length) return;
+      page.lap();
       a.idx = i;
       save();
       paint(true);
@@ -819,7 +842,13 @@
       else if (e.key === 'ArrowRight') { go(a.idx + 1); e.preventDefault(); }
       else if (e.key === 'ArrowLeft') { go(a.idx - 1); e.preventDefault(); }
     };
-    page.onLeave = () => clearInterval(clockTimer);
+    page.onLeave = () => {
+      clearInterval(clockTimer);
+      document.removeEventListener('visibilitychange', onVisibility);
+      if (store.active !== a) return;
+      page.lap();
+      save();
+    };
     // Tab lain bisa menjawab, mengumpulkan, atau membatalkan tryout yang sama.
     page.onSync = () => (store.active === a ? paint(false) : render());
 
@@ -865,21 +894,26 @@
       const e = soalById.get(it.id);
       if (!e) return;
       const key = `${e.kode}/${e.topik.id}`;
-      const cur = perTopik.get(key) || { e, n: 0, pts: 0 };
+      const cur = perTopik.get(key) || { e, n: 0, pts: 0, ms: 0 };
       cur.n++;
       cur.pts += scoreOf(e, it.p);
+      cur.ms += it.ms || 0;
       perTopik.set(key, cur);
     });
     const topikRows = [...perTopik.values()].sort((x, y) => x.pts / x.n - y.pts / y.n);
+    const berwaktu = t.items.some((it) => it.ms);
+    const detik = (r) => Math.round(r.ms / r.n / 1000);
     page.append(h('section', { class: 'block', 'aria-labelledby': 'h-pertopik' },
-      h('div', { class: 'block-head' }, h('h2', { id: 'h-pertopik' }, 'Per topik'), h('p', { class: 'block-note' }, 'Diurutkan dari yang paling lemah.')),
+      h('div', { class: 'block-head' }, h('h2', { id: 'h-pertopik' }, 'Per topik'), h('p', { class: 'block-note' }, 'Diurutkan dari yang paling lemah.',
+        berwaktu ? ` Waktu merah = lebih lama dari jatah per soal (${TES.map((k) => `${k} ${META[k].detik}`).join(', ')} detik).` : '')),
       h('div', { class: 'table-wrap' }, h('table', { class: 'data-table' },
-        h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'Topik'), h('th', { scope: 'col', class: 'num' }, 'Soal'), h('th', { scope: 'col', class: 'num' }, 'Capaian'), h('th', { scope: 'col' }, h('span', { class: 'visually-hidden' }, 'Aksi')))),
-        h('tbody', null, topikRows.map(({ e, n, pts }) => h('tr', null,
-          h('th', { scope: 'row' }, `${e.kode} · ${e.topik.judul}`),
-          h('td', { class: 'num mono' }, String(n)),
-          h('td', { class: 'num mono' }, pct.format(pts / (n * 5))),
-          h('td', null, actionLink(`#/materi/${e.kode.toLowerCase()}/${e.topik.id}`, 'Pelajari')))))))));
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'Topik'), h('th', { scope: 'col', class: 'num' }, 'Soal'), h('th', { scope: 'col', class: 'num' }, 'Capaian'), berwaktu ? h('th', { scope: 'col', class: 'num' }, 'Detik/soal') : null, h('th', { scope: 'col' }, h('span', { class: 'visually-hidden' }, 'Aksi')))),
+        h('tbody', null, topikRows.map((r) => h('tr', null,
+          h('th', { scope: 'row' }, `${r.e.kode} · ${r.e.topik.judul}`),
+          h('td', { class: 'num mono' }, String(r.n)),
+          h('td', { class: 'num mono' }, pct.format(r.pts / (r.n * 5))),
+          berwaktu ? h('td', { class: `num mono ${detik(r) > META[r.e.kode].detik ? 'below' : ''}` }, String(detik(r))) : null,
+          h('td', null, actionLink(`#/materi/${r.e.kode.toLowerCase()}/${r.e.topik.id}`, 'Pelajari')))))))));
 
     // Tinjauan soal
     const filters = [['semua', 'Semua'], ['salah', 'Salah atau skor rendah'], ['ragu', 'Ragu-ragu'], ['kosong', 'Kosong']];
