@@ -720,10 +720,11 @@
 
     function choose(i) {
       const it = a.items[a.idx];
-      it.p = it.p === i ? null : i;
+      if (it.p === i) return;
+      it.p = i;
       save();
       paint(false);
-      announce(it.p === null ? 'Jawaban dikosongkan.' : `Jawaban ${LETTERS[i]} dipilih.`);
+      announce(`Jawaban ${LETTERS[i]} dipilih.`);
     }
 
     function go(i) {
