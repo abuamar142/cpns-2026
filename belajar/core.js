@@ -329,7 +329,7 @@
         return;
       }
       const isi = Object.entries(backup.data)
-        .map(([k, d]) => `${BACKUP_KEYS[k]}: ${nf.format(Object.keys(d.answers).length)} jawaban, ${d.tryouts.length} tryout`).join('; ');
+        .map(([k, d]) => `${BACKUP_KEYS[k]}: ${nf.format(Object.values(d.answers).filter((a) => a.p !== null).length)} jawaban, ${d.tryouts.length} tryout`).join('; ');
       const ok = await confirmBox('Pulihkan cadangan?', `Cadangan ${dateTimeFmt.format(new Date(backup.dibuat))} berisi ${isi}. Progres jalur tersebut di peramban ini akan diganti.`, 'Pulihkan');
       if (!ok) return;
       const before = Object.keys(backup.data).map((k) => [k, localStorage.getItem(k)]);

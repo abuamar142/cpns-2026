@@ -906,25 +906,29 @@
       const e = soalById.get(it.id);
       if (!e) return;
       const key = `${e.kode}/${e.topik.id}`;
-      const cur = perTopik.get(key) || { e, n: 0, pts: 0, ms: 0 };
+      const cur = perTopik.get(key) || { e, n: 0, pts: 0, ms: 0, dibuka: 0 };
       cur.n++;
       cur.pts += scoreOf(e, it.p);
-      cur.ms += it.ms || 0;
+      if (it.ms) {
+        cur.ms += it.ms;
+        cur.dibuka++;
+      }
       perTopik.set(key, cur);
     });
     const topikRows = [...perTopik.values()].sort((x, y) => x.pts / x.n - y.pts / y.n);
     const berwaktu = t.items.some((it) => it.ms);
-    const detik = (r) => Math.round(r.ms / r.n / 1000);
+    // Soal yang tidak pernah dibuka tidak ikut dirata-rata.
+    const detik = (r) => (r.dibuka ? Math.round(r.ms / r.dibuka / 1000) : null);
     page.append(h('section', { class: 'block', 'aria-labelledby': 'h-pertopik' },
       h('div', { class: 'block-head' }, h('h2', { id: 'h-pertopik' }, 'Per topik'), h('p', { class: 'block-note' }, 'Diurutkan dari yang paling lemah.',
-        berwaktu ? ` Waktu merah = lebih lama dari jatah per soal (${TES.map((k) => `${k} ${META[k].detik}`).join(', ')} detik).` : '')),
+        berwaktu ? ` Detik = rata-rata waktu per soal; merah bila melebihi jatah (${TES.map((k) => `${k} ${META[k].detik}`).join(', ')}).` : '')),
       h('div', { class: 'table-wrap' }, h('table', { class: 'data-table' },
-        h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'Topik'), h('th', { scope: 'col', class: 'num' }, 'Soal'), h('th', { scope: 'col', class: 'num' }, 'Capaian'), berwaktu ? h('th', { scope: 'col', class: 'num' }, 'Detik/soal') : null, h('th', { scope: 'col' }, h('span', { class: 'visually-hidden' }, 'Aksi')))),
+        h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'Topik'), h('th', { scope: 'col', class: 'num' }, 'Soal'), h('th', { scope: 'col', class: 'num' }, 'Capaian'), berwaktu ? h('th', { scope: 'col', class: 'num' }, 'Detik') : null, h('th', { scope: 'col' }, h('span', { class: 'visually-hidden' }, 'Aksi')))),
         h('tbody', null, topikRows.map((r) => h('tr', null,
           h('th', { scope: 'row' }, `${r.e.kode} · ${r.e.topik.judul}`),
           h('td', { class: 'num mono' }, String(r.n)),
           h('td', { class: 'num mono' }, pct.format(r.pts / (r.n * 5))),
-          berwaktu ? h('td', { class: `num mono ${detik(r) > META[r.e.kode].detik ? 'below' : ''}` }, String(detik(r))) : null,
+          berwaktu ? h('td', { class: `num mono ${detik(r) > META[r.e.kode].detik ? 'below' : ''}` }, String(detik(r) ?? '—')) : null,
           h('td', null, actionLink(`#/materi/${r.e.kode.toLowerCase()}/${r.e.topik.id}`, 'Pelajari')))))))));
 
     // Tinjauan soal

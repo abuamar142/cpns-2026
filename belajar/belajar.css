@@ -1965,6 +1965,16 @@ kbd {
 
   .tryout .runner-nav .btn {
     padding-inline: 0.5rem;
+    white-space: nowrap;
+  }
+
+  .tryout .runner-nav svg {
+    display: none;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding-inline: 0.55rem;
   }
 
   .runner-nav > :last-child {
