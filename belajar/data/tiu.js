@@ -294,6 +294,101 @@ window.SKD.tes.TIU = {
             'Tebu : gula : air salah karena air bukan hasil olahan lanjutan dari gula; beras : nasi : piring salah karena piring adalah wadah, bukan produk olahan; kopi : biji : cangkir salah karena biji bukan hasil olahan kopi dan cangkir adalah wadah; jagung : daun : batang adalah bagian-bagian tumbuhan, bukan urutan pengolahan.'
           ],
           trik: 'Pastikan urutannya benar: bahan mentah, setengah jadi, produk akhir.'
+        },
+        {
+          id: 'tiu-analogi-verbal-18',
+          level: 'mudah',
+          tanya: 'TERMOMETER : SUHU = ...',
+          opsi: [
+            'barometer : tekanan udara',
+            'timbangan : gram',
+            'teropong : bintang',
+            'meteran : penjahit',
+            'kompas : jarum'
+          ],
+          kunci: 0,
+          bahas: [
+            'Kalimat penghubung: termometer adalah alat untuk **mengukur besaran** suhu. Barometer adalah alat untuk mengukur besaran tekanan udara.',
+            'Timbangan memang alat ukur, tetapi gram adalah **satuan**, bukan besaran yang diukur. Pasangan yang sejajar seharusnya timbangan : berat.',
+            'Jarum adalah bagian dari kompas, penjahit adalah pemakai meteran, dan teropong dipakai untuk melihat bintang, bukan mengukurnya.'
+          ],
+          trik: 'Pada analogi alat ukur, bedakan besaran (suhu, tekanan) dari satuannya (derajat, gram).'
+        },
+        {
+          id: 'tiu-analogi-verbal-19',
+          level: 'sedang',
+          tanya: 'TEMPE : KEDELAI = ...',
+          opsi: [
+            'sirop : botol',
+            'tapai : singkong',
+            'cabai : pedas',
+            'nasi : lauk',
+            'susu : keju'
+          ],
+          kunci: 1,
+          bahas: [
+            'Kalimat penghubung: tempe adalah **hasil** fermentasi dari **bahan** kedelai. Tapai adalah hasil fermentasi dari bahan singkong.',
+            'Susu dan keju juga berhubungan sebagai bahan dan hasil fermentasi, tetapi urutannya terbalik: susu adalah bahan dan keju adalah hasil.',
+            'Cabai : pedas adalah benda dan rasanya, nasi : lauk adalah makanan yang saling melengkapi, sedangkan sirop : botol adalah isi dan wadahnya.'
+          ],
+          trik: 'Tentukan dulu arahnya (hasil ke bahan atau bahan ke hasil), lalu coret pasangan yang arahnya terbalik.'
+        },
+        {
+          id: 'tiu-analogi-verbal-20',
+          level: 'sedang',
+          tanya: 'PELUKIS : KUAS : LUKISAN = ...',
+          opsi: [
+            'penjahit : kain : baju',
+            'penulis : novel : pena',
+            'penyanyi : mikrofon : panggung',
+            'pembatik : malam : canting',
+            'pemahat : pahat : patung'
+          ],
+          kunci: 4,
+          bahas: [
+            'Kalimat penghubung: pelukis memakai **alat** kuas untuk menghasilkan **karya** lukisan. Pemahat memakai alat pahat untuk menghasilkan karya patung.',
+            'Penjahit : kain : baju paling menggoda karena baju memang hasil kerja penjahit, tetapi kain adalah **bahan**, bukan alat.',
+            'Penulis : novel : pena memuat unsur yang benar dengan urutan terbalik (pelaku : hasil : alat). Malam adalah bahan dan canting adalah alat, sedangkan panggung adalah tempat, bukan hasil.'
+          ],
+          trik: 'Pada analogi tiga kata, beri label peran tiap kata (pelaku, alat, bahan, hasil, tempat), lalu cocokkan label beserta urutannya.'
+        },
+        {
+          id: 'tiu-analogi-verbal-21',
+          level: 'sulit',
+          tanya: 'ANONIM : NAMA = ...',
+          opsi: [
+            'kedap : suara',
+            'populer : penggemar',
+            'steril : kuman',
+            'subur : pupuk',
+            'akronim : singkatan'
+          ],
+          kunci: 2,
+          bahas: [
+            'Kalimat penghubung: anonim adalah keadaan **tanpa** nama. Steril adalah keadaan tanpa kuman.',
+            'Kedap suara berarti **tidak dapat ditembus** suara, bukan tidak memiliki suara. Ruang kedap suara tetap dapat berisi suara di dalamnya.',
+            'Akronim adalah salah satu jenis singkatan. Populer justru berarti memiliki banyak penggemar, sedangkan pupuk adalah hal yang membuat tanah subur.'
+          ]
+        },
+        {
+          id: 'tiu-analogi-verbal-22',
+          level: 'sulit',
+          tanya: 'BUAH : BUNGA : KUNCUP = ...',
+          opsi: [
+            'dewasa : bayi : remaja',
+            'ulat : kepompong : kupu-kupu',
+            'lebah : madu : sarang',
+            'katak : kecebong : telur',
+            'daun : ranting : batang'
+          ],
+          kunci: 3,
+          bahas: [
+            'Kuncup mekar menjadi bunga, lalu bunga berkembang menjadi buah. Soal menuliskannya **mundur**: tahap akhir : tahap tengah : tahap awal.',
+            'Katak berasal dari kecebong, dan kecebong berasal dari telur. Urutannya juga mundur, jadi hubungannya sama.',
+            'Ulat : kepompong : kupu-kupu adalah tahap perkembangan yang ditulis **maju**, sedangkan dewasa : bayi : remaja urutannya acak.',
+            'Daun : ranting : batang sebidang dengan soal (bagian tumbuhan), tetapi hubungannya bagian dan tempat melekatnya, bukan tahap perkembangan.'
+          ],
+          trik: 'Jika beberapa pasangan sama-sama berupa tahapan, pembedanya adalah arah: maju atau mundur.'
         }
       ]
     },
@@ -647,6 +742,83 @@ window.SKD.tes.TIU = {
             '“Sebagian anggota klub catur adalah siswa kelas XII” dan “Semua siswa kelas XII adalah anggota klub catur” bertentangan dengan premis 2; “Semua siswa kelas XI menjadi anggota klub catur” membalik arah (semua anggota kelas XI tidak berarti semua siswa kelas XI anggota); “Tidak ada siswa kelas XI yang menjadi anggota klub catur” tidak didukung karena kelas XI justru masih bisa menjadi anggota.'
           ],
           trik: 'Bila dua kemungkinan dipersempit oleh premis negatif, yang tersisa menjadi kepastian.'
+        },
+        {
+          id: 'tiu-silogisme-19',
+          level: 'mudah',
+          tanya: 'Jika laboratorium kehabisan reagen atau alat ukurnya rusak, pengujian sampel ditunda.\nHari ini pengujian sampel tidak ditunda.\nKesimpulan yang tepat adalah ....',
+          opsi: [
+            'Hari ini reagen habis, tetapi alat ukur tidak rusak.',
+            'Hari ini reagen habis dan alat ukur rusak.',
+            'Hari ini hanya satu dari kedua masalah tersebut yang terjadi.',
+            'Hari ini reagen tidak habis dan alat ukur tidak rusak.',
+            'Hari ini reagen tidak habis, tetapi alat ukur rusak.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Polanya modus tollens: jika (p atau q) maka r, sedangkan r tidak terjadi. Jadi, “p atau q” juga tidak terjadi.',
+            'Ingkaran “p atau q” adalah “bukan p **dan** bukan q”. Artinya, reagen tidak habis dan alat ukur tidak rusak.',
+            'Simpulan yang menyebut salah satu masalah tetap terjadi pasti salah karena satu masalah saja sudah cukup untuk menunda pengujian.'
+          ],
+          trik: 'Jika akibat dari “p atau q” tidak terjadi, kedua sebabnya gugur sekaligus.'
+        },
+        {
+          id: 'tiu-silogisme-20',
+          level: 'sedang',
+          tanya: 'Setiap perangkat desa mengikuti pelatihan arsip atau pelatihan keuangan.\nSemua peserta pelatihan arsip menerima modul cetak.\nSemua peserta pelatihan keuangan memperoleh akun aplikasi.\nBu Ratna adalah perangkat desa yang tidak menerima modul cetak.\nKesimpulan yang pasti benar adalah ....',
+          opsi: [
+            'Tidak ada perangkat desa yang menerima modul cetak sekaligus akun aplikasi.',
+            'Bu Ratna memperoleh akun aplikasi.',
+            'Bu Ratna mengikuti kedua pelatihan.',
+            'Semua perangkat desa yang memperoleh akun aplikasi mengikuti pelatihan keuangan.',
+            'Semua perangkat desa yang menerima modul cetak mengikuti pelatihan arsip.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Bu Ratna tidak menerima modul cetak, jadi ia bukan peserta pelatihan arsip (modus tollens).',
+            'Sebagai perangkat desa, ia mengikuti pelatihan arsip atau keuangan. Karena bukan arsip, ia mengikuti pelatihan keuangan sehingga memperoleh akun aplikasi.',
+            '“Semua yang memperoleh akun mengikuti pelatihan keuangan” dan “semua yang menerima modul mengikuti pelatihan arsip” adalah pembalikan premis. Akun atau modul bisa saja diperoleh dengan cara lain.',
+            'Kata “atau” tidak melarang seseorang mengikuti kedua pelatihan, jadi bisa saja ada perangkat desa yang memiliki modul sekaligus akun.'
+          ]
+        },
+        {
+          id: 'tiu-silogisme-21',
+          level: 'sedang',
+          tanya: 'Hanya kapal yang lolos uji kelaikan yang diizinkan berlayar.\nTidak ada kapal yang lolos uji kelaikan yang lambungnya bocor.\nSebagian kapal di Dermaga Timur diizinkan berlayar.\nKesimpulan yang pasti benar adalah ....',
+          opsi: [
+            'Semua kapal yang lolos uji kelaikan diizinkan berlayar.',
+            'Semua kapal yang lambungnya tidak bocor lolos uji kelaikan.',
+            'Semua kapal yang tidak diizinkan berlayar lambungnya bocor.',
+            'Sebagian kapal di Dermaga Timur lambungnya bocor.',
+            'Sebagian kapal di Dermaga Timur lambungnya tidak bocor.'
+          ],
+          kunci: 4,
+          bahas: [
+            '“Hanya yang lolos uji yang diizinkan berlayar” berarti **jika diizinkan berlayar, pasti lolos uji**, bukan sebaliknya.',
+            'Sebagian kapal di Dermaga Timur diizinkan berlayar, jadi kapal-kapal itu lolos uji. Karena kapal yang lolos uji tidak bocor, sebagian kapal di Dermaga Timur lambungnya tidak bocor.',
+            '“Semua kapal yang lolos uji diizinkan berlayar” keliru membaca kata “hanya”. Kapal yang lolos uji bisa saja belum diizinkan karena alasan lain.',
+            'Adanya kapal yang tidak bocor tidak membuktikan bahwa sebagian kapal lainnya bocor.'
+          ],
+          trik: 'Ubah “hanya P yang Q” menjadi “jika Q, maka P” sebelum menarik kesimpulan.'
+        },
+        {
+          id: 'tiu-silogisme-22',
+          level: 'sulit',
+          tanya: 'Jika semua kelurahan menyerahkan laporan tepat waktu, rekapitulasi terbit hari Jumat.\nTernyata rekapitulasi tidak terbit hari Jumat.\nSemua kelurahan di wilayah pesisir menyerahkan laporan tepat waktu.\nKesimpulan yang pasti benar adalah ....',
+          opsi: [
+            'Ada kelurahan di luar wilayah pesisir yang tidak menyerahkan laporan tepat waktu.',
+            'Ada kelurahan di wilayah pesisir yang tidak menyerahkan laporan tepat waktu.',
+            'Sebagian kelurahan di luar wilayah pesisir menyerahkan laporan tepat waktu.',
+            'Tidak ada kelurahan di luar wilayah pesisir yang menyerahkan laporan tepat waktu.',
+            'Tidak ada kelurahan yang menyerahkan laporan tepat waktu.'
+          ],
+          kunci: 0,
+          bahas: [
+            'Rekapitulasi tidak terbit hari Jumat, jadi syaratnya tidak terpenuhi: **tidak semua** kelurahan menyerahkan laporan tepat waktu. Artinya, ada minimal satu kelurahan yang tidak tepat waktu.',
+            'Semua kelurahan pesisir tepat waktu. Jadi, kelurahan yang tidak tepat waktu itu pasti berada di luar wilayah pesisir.',
+            'Ingkaran “semua” adalah “ada yang tidak”, bukan “semua tidak”. Karena itu, simpulan bahwa tidak ada kelurahan di luar pesisir yang tepat waktu melampaui premis.',
+            'Simpulan bahwa sebagian kelurahan di luar pesisir tepat waktu juga belum pasti karena premis tidak memberi informasi tentang hal itu.'
+          ]
         }
       ]
     },
@@ -903,6 +1075,143 @@ window.SKD.tes.TIU = {
             'Jadi yang bertugas di loket Kasir adalah Rian, bukan “tidak dapat ditentukan”.'
           ],
           trik: 'Pada syarat “P atau Q”, uji negasi salah satu cabang; jika cabang itu membuat syarat gagal, cabang lain harus benar.'
+        },
+        {
+          id: 'tiu-analitis-16',
+          level: 'mudah',
+          tanya: 'Lima paket dibedakan menurut warna pitanya: merah, biru, hijau, kuning, dan putih. Tidak ada dua paket yang beratnya sama.\n• Paket merah lebih berat daripada paket biru.\n• Paket hijau lebih ringan daripada paket biru.\n• Paket kuning lebih berat daripada paket hijau.\n• Paket putih lebih berat daripada paket merah.\nPernyataan yang pasti benar adalah ....',
+          opsi: [
+            'Paket putih paling berat.',
+            'Paket hijau paling ringan.',
+            'Paket kuning lebih ringan daripada paket biru.',
+            'Paket merah lebih berat daripada paket kuning.',
+            'Paket biru adalah paket terberat ketiga.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Rantai yang terbentuk: putih > merah > biru > hijau. Paket kuning hanya diketahui lebih berat daripada hijau.',
+            'Merah, biru, kuning, dan putih semuanya lebih berat daripada hijau. Jadi, hijau pasti paling ringan.',
+            'Posisi kuning bebas di atas hijau. Kuning bisa saja paling berat, bisa juga berada di antara biru dan hijau.',
+            'Karena itu, putih sebagai yang terberat dan biru sebagai yang terberat ketiga hanya **mungkin** benar, bukan pasti.'
+          ],
+          trik: 'Cari unsur yang posisinya belum terikat, lalu geser ke ujung-ujungnya untuk menggugurkan pernyataan yang hanya mungkin benar.'
+        },
+        {
+          id: 'tiu-analitis-17',
+          level: 'mudah',
+          tanya: 'Enam peserta pelatihan, yaitu Wira, Salma, Nanda, Yuda, Tegar, dan Oki, dibagi menjadi dua kelompok yang masing-masing berisi tiga orang.\n• Wira dan Yuda tidak berada dalam satu kelompok.\n• Salma satu kelompok dengan Wira.\n• Tegar satu kelompok dengan Yuda.\n• Nanda tidak satu kelompok dengan Tegar.\nDua orang yang satu kelompok dengan Yuda adalah ....',
+          opsi: [
+            'Tegar dan Oki',
+            'Tegar dan Nanda',
+            'Salma dan Tegar',
+            'Salma dan Oki',
+            'Nanda dan Oki'
+          ],
+          kunci: 0,
+          bahas: [
+            'Wira dan Yuda terpisah. Salma ikut kelompok Wira, sedangkan Tegar ikut kelompok Yuda.',
+            'Nanda tidak bersama Tegar, jadi Nanda masuk kelompok Wira. Kelompok Wira sudah penuh: Wira, Salma, dan Nanda.',
+            'Oki mengisi tempat yang tersisa, sehingga kelompok Yuda terdiri atas Yuda, Tegar, dan Oki. Pasangan Tegar dan Nanda melanggar syarat terakhir.'
+          ]
+        },
+        {
+          id: 'tiu-analitis-18',
+          level: 'sedang',
+          tanya: 'Enam orang, yaitu Galih, Hesti, Ilham, Jihan, Kevin, dan Laras, duduk di dua baris kursi yang saling berhadapan, yaitu baris utara dan baris selatan. Setiap baris berisi tiga kursi, dan setiap kursi berhadapan dengan tepat satu kursi di baris lain. Bersebelahan berarti duduk berdampingan langsung di baris yang sama.\n• Ilham duduk di kursi tengah baris utara.\n• Galih duduk berhadapan dengan Hesti.\n• Jihan duduk bersebelahan dengan Hesti.\nPernyataan yang mungkin benar adalah ....',
+          opsi: [
+            'Hesti duduk di baris utara.',
+            'Galih duduk bersebelahan dengan Laras.',
+            'Laras duduk bersebelahan dengan Jihan.',
+            'Kevin dan Laras duduk di baris yang sama.',
+            'Kevin duduk berhadapan dengan Jihan.'
+          ],
+          kunci: 2,
+          bahas: [
+            'Galih dan Hesti berhadapan, jadi keduanya tidak menempati kursi tengah karena salah satu kursi tengah sudah diisi Ilham. Mereka duduk di ujung.',
+            'Jika Hesti di ujung baris utara, tetangga satu-satunya adalah Ilham, padahal Hesti harus bersebelahan dengan Jihan. Jadi, Hesti di ujung baris selatan, Jihan di tengah baris selatan, dan Galih di ujung baris utara.',
+            'Dua kursi tersisa saling berhadapan di ujung lain. Kevin dan Laras mengisinya, sehingga mereka pasti berbeda baris.',
+            'Jika Laras yang di baris selatan, ia bersebelahan dengan Jihan, jadi pernyataan itu mungkin benar. Jihan pasti berhadapan dengan Ilham, sedangkan Galih hanya bersebelahan dengan Ilham.'
+          ],
+          trik: 'Untuk pertanyaan “mungkin benar”, cukup temukan satu susunan sah yang cocok; empat pernyataan lain harus mustahil.'
+        },
+        {
+          id: 'tiu-analitis-19',
+          level: 'sedang',
+          tanya: 'Lima desa, yaitu Mekar, Tirta, Sumber, Rimba, dan Cempaka, dikunjungi tim posyandu keliling pada hari Senin sampai Jumat, satu desa setiap hari.\n• Rimba dikunjungi tepat dua hari setelah Mekar.\n• Tirta dikunjungi sebelum Sumber.\n• Sumber tidak dikunjungi pada hari Jumat.\nCempaka **tidak mungkin** dikunjungi pada hari ....',
+          opsi: [
+            'Senin',
+            'Selasa',
+            'Rabu',
+            'Kamis',
+            'Jumat'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pasangan Mekar dan Rimba hanya dapat menempati Senin–Rabu, Selasa–Kamis, atau Rabu–Jumat.',
+            'Mekar Senin dan Rimba Rabu: Sumber tidak Jumat, jadi Tirta Selasa, Sumber Kamis, dan Cempaka **Jumat**.',
+            'Mekar Selasa dan Rimba Kamis: Tirta Senin, Sumber Rabu, dan Cempaka **Jumat**.',
+            'Mekar Rabu dan Rimba Jumat: Tirta, Sumber, dan Cempaka mengisi Senin, Selasa, dan Kamis. Cempaka dapat dikunjungi pada hari **Senin**, **Selasa**, atau **Kamis**.',
+            'Hari Rabu tidak pernah muncul. Jika Cempaka hari Rabu, Mekar harus hari Selasa dan Rimba hari Kamis, lalu Sumber terpaksa hari Jumat karena harus setelah Tirta.'
+          ],
+          trik: 'Tempatkan dulu pasangan berjarak tetap karena pilihannya paling sedikit, lalu bagi kasus dari sana.'
+        },
+        {
+          id: 'tiu-analitis-20',
+          level: 'sedang',
+          tanya: 'Naufal, Ratih, Sekar, dan Yoga berangkat dinas ke empat kota berbeda (Ambon, Kupang, Manado, dan Padang) dengan empat tugas berbeda (audit, pelatihan, sosialisasi, dan survei).\n• Petugas survei berangkat ke Kupang.\n• Naufal bertugas melakukan audit dan tidak berangkat ke Padang.\n• Ratih berangkat ke Manado.\n• Sekar tidak bertugas melakukan survei.\nPernyataan yang pasti benar adalah ....',
+          opsi: [
+            'Naufal berangkat ke Kupang.',
+            'Sekar bertugas melakukan sosialisasi.',
+            'Ratih bertugas memberikan pelatihan.',
+            'Yoga berangkat ke Ambon.',
+            'Sekar berangkat ke Padang.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Petugas survei pergi ke Kupang. Naufal bertugas audit, Ratih ke Manado, dan Sekar tidak survei. Jadi, petugas survei di Kupang adalah Yoga.',
+            'Kota yang tersisa adalah Ambon dan Padang untuk Naufal dan Sekar. Naufal tidak ke Padang, jadi Naufal ke Ambon dan Sekar ke **Padang**.',
+            'Tugas pelatihan dan sosialisasi masih bisa ditukar antara Ratih dan Sekar. Karena itu, pernyataan tentang tugas mereka hanya mungkin benar.'
+          ]
+        },
+        {
+          id: 'tiu-analitis-21',
+          level: 'sulit',
+          tanya: 'Tujuh relawan, yaitu Pandu, Qonita, Rizal, Sari, Tiara, Umi, dan Vino, dibagi ke tiga posko: Posko Utara tiga orang, Posko Tengah dua orang, dan Posko Selatan dua orang.\n• Pandu dan Qonita berada di posko yang sama.\n• Rizal dan Tiara berada di posko yang sama.\n• Rizal dan Sari berada di posko yang berbeda.\n• Jika Umi di Posko Tengah, Rizal di Posko Utara.\nJika Vino ditempatkan di Posko Tengah, pernyataan yang pasti benar adalah ....',
+          opsi: [
+            'Sari berada di Posko Selatan.',
+            'Tiara berada di Posko Utara.',
+            'Pandu berada di Posko Utara.',
+            'Rizal berada di Posko Selatan.',
+            'Umi berada di Posko Utara.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Vino mengisi satu dari dua tempat di Posko Tengah. Pasangan Pandu–Qonita dan pasangan Rizal–Tiara tidak muat di sana, jadi satu pasangan di Posko Utara dan satu pasangan memenuhi Posko Selatan.',
+            'Sisa tempat: satu di Posko Utara dan satu di Posko Tengah untuk Sari dan Umi.',
+            'Andaikan Umi di Posko Tengah. Rizal harus di Posko Utara, tetapi Sari juga terpaksa di Posko Utara. Ini melanggar syarat Rizal dan Sari berbeda posko.',
+            'Jadi, Umi pasti di Posko Utara dan Sari di Posko Tengah. Pasangan mana yang di Utara dan mana yang di Selatan masih bisa ditukar, sehingga posisi Pandu, Rizal, dan Tiara tidak pasti.'
+          ],
+          trik: 'Perlakukan dua orang yang harus bersama sebagai satu blok, lalu uji kapasitas setiap tempat.'
+        },
+        {
+          id: 'tiu-analitis-22',
+          level: 'sulit',
+          tanya: 'Enam narasumber, yaitu Anwar, Dewi, Farid, Gina, Hendra, dan Intan, mengisi seminar selama tiga hari: Selasa, Rabu, dan Kamis. Setiap hari ada satu sesi pagi dan satu sesi siang, dan setiap sesi diisi satu narasumber.\n• Anwar dan Dewi tampil pada hari yang sama.\n• Farid tampil pada sesi pagi.\n• Gina dan Intan tampil pada jenis sesi yang sama (sama-sama pagi atau sama-sama siang).\n• Gina tampil pada hari yang lebih awal daripada Hendra.\nPernyataan yang mungkin benar adalah ....',
+          opsi: [
+            'Gina tampil pada Selasa pagi.',
+            'Farid tampil pada Kamis pagi.',
+            'Intan tampil pada hari yang sama dengan Farid.',
+            'Hendra tampil pada Rabu pagi.',
+            'Hendra tampil pada Kamis siang.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Anwar dan Dewi menghabiskan satu hari penuh. Farid, Gina, Hendra, dan Intan mengisi dua hari lainnya.',
+            'Gina tidak sehari dengan Intan (jenis sesinya sama) dan tidak sehari dengan Hendra (harinya lebih awal). Jadi, Gina sehari dengan **Farid**, dan Hendra sehari dengan **Intan**.',
+            'Farid pagi, maka Gina siang. Intan ikut siang, maka Hendra pagi. Ini menggugurkan Hendra pada Kamis siang dan Gina pada Selasa pagi.',
+            'Farid sehari dengan Gina, yang harus lebih awal daripada Hendra, jadi Farid tidak mungkin tampil hari Kamis.',
+            'Contoh susunan sah: Selasa Farid dan Gina, Rabu Hendra dan Intan, Kamis Anwar dan Dewi. Jadi, Hendra pada Rabu pagi mungkin terjadi.'
+          ]
         }
       ]
     },
@@ -1205,6 +1514,195 @@ window.SKD.tes.TIU = {
             'Klaim “selalu paling banyak di seluruh wilayah” melampaui tiga titik pantai. Catatan tidak menyebut kebersihan petugas, ramalan tahun depan tidak didukung, dan kenaikan sampah A (12→15→11) tidak sama dengan C (8→9→7), bahkan keduanya tidak selalu naik.'
           ],
           trik: 'Hitung total atau bandingkan antarbaris sebelum memilih simpulan; waspadai kata “selalu” dan ramalan.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-13',
+          level: 'mudah',
+          tanya: 'Koperasi tani menguji tiga cara menyimpan cabai rawit dari panen yang sama. Percobaan diulang empat kali dengan hasil yang hampir serupa:\n• di suhu ruang, cabai tetap segar rata-rata 4 hari;\n• di kotak gabus, cabai tetap segar rata-rata 6 hari;\n• di lemari pendingin, cabai tetap segar rata-rata 14 hari.\nSimpulan yang paling didukung data tersebut adalah ....',
+          opsi: [
+            'Di antara tiga cara yang diuji, lemari pendingin paling lama menjaga kesegaran cabai.',
+            'Petani cabai akan memperoleh keuntungan lebih besar jika membeli lemari pendingin.',
+            'Kotak gabus tidak berguna untuk memperpanjang kesegaran cabai.',
+            'Lemari pendingin adalah cara terbaik untuk menyimpan cabai dibandingkan dengan semua cara lain yang ada.',
+            'Semua jenis sayuran pasti lebih tahan lama jika disimpan di lemari pendingin.'
+          ],
+          kunci: 0,
+          bahas: [
+            'Data hanya membandingkan tiga cara simpan pada cabai rawit. Simpulan yang tepat berhenti pada batas itu: di antara ketiganya, lemari pendingin paling lama menjaga kesegaran.',
+            'Klaim tentang semua jenis sayuran dan tentang semua cara lain yang ada melampaui data karena keduanya tidak diuji.',
+            'Keuntungan petani tidak diukur, sedangkan kotak gabus justru menambah kesegaran dari 4 menjadi 6 hari.'
+          ],
+          trik: 'Cocokkan tiga hal dengan data: objek yang diuji, pembandingnya, dan hal yang diukur.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-14',
+          level: 'mudah',
+          tanya: 'Dinas kependudukan membuka layanan sampai pukul 19.00 setiap Rabu agar pekerja kantoran dapat mengurus dokumen tanpa mengambil cuti. Asumsi yang mendasari kebijakan tersebut adalah ....',
+          opsi: [
+            'Antrean di kantor dinas pada pagi hari selalu lebih panjang daripada antrean pada siang hari.',
+            'Semua pekerja kantoran di kota itu belum memiliki dokumen kependudukan yang lengkap.',
+            'Ada pekerja kantoran yang dapat datang ke kantor dinas setelah jam kerjanya selesai.',
+            'Jumlah pekerja kantoran di kota itu terus bertambah dari tahun ke tahun.',
+            'Dokumen kependudukan lebih penting bagi pekerja kantoran daripada bagi warga lain.'
+          ],
+          kunci: 2,
+          bahas: [
+            'Uji dengan ingkaran: jika **tidak ada** pekerja yang dapat datang setelah jam kerja, tambahan jam layanan itu tidak mencapai tujuannya. Jadi, anggapan itu harus benar agar kebijakan masuk akal.',
+            '“Semua pekerja belum memiliki dokumen lengkap” terlalu kuat. Kebijakan tetap berguna walaupun hanya sebagian pekerja yang perlu mengurus dokumen.',
+            'Pertumbuhan jumlah pekerja, panjang antrean pagi, dan tingkat kepentingan dokumen masih sebidang, tetapi kebijakan tetap masuk akal walaupun semua itu tidak benar.'
+          ],
+          trik: 'Ingkari tiap calon asumsi; yang membuat argumen runtuh ketika diingkari adalah asumsinya.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-15',
+          level: 'sedang',
+          tanya: 'Tahun lalu, sebuah kota memasang kamera tilang di sepuluh simpang. Tahun ini, kecelakaan di sepuluh simpang itu turun 30%. Kepala dinas menyimpulkan bahwa kamera tilang berhasil menurunkan kecelakaan. Pernyataan yang paling memperlemah simpulan tersebut adalah ....',
+          opsi: [
+            'Sebagian pengendara yang terekam kamera terlambat membayar denda tilangnya.',
+            'Kecelakaan di simpang lain yang tidak dipasangi kamera juga turun sekitar 30%.',
+            'Kota tetangga baru akan memasang kamera tilang di simpang-simpang utamanya tahun depan.',
+            'Beberapa kecelakaan masih terjadi di simpang yang sudah dipasangi kamera tilang.',
+            'Biaya perawatan kamera tilang ternyata lebih besar daripada yang direncanakan dinas.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Jika simpang tanpa kamera mengalami penurunan yang sama besar, penurunan itu kemungkinan berasal dari faktor lain yang berlaku di seluruh kota, bukan dari kamera.',
+            'Masih adanya beberapa kecelakaan tidak bertentangan dengan simpulan. Yang diklaim adalah kecelakaan **turun**, bukan hilang.',
+            'Biaya perawatan, pembayaran denda, dan rencana kota tetangga tidak menjelaskan mengapa angka kecelakaan turun.'
+          ],
+          trik: 'Untuk menilai efek suatu kebijakan, lihat apa yang terjadi pada kelompok yang tidak terkena kebijakan itu.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-16',
+          level: 'sedang',
+          tanya: 'Sejak sebuah pabrik tahu beroperasi, banyak warga di hilir sungai mengeluhkan gatal-gatal. Warga menduga limbah pabrik itu penyebabnya. Pernyataan yang paling memperkuat dugaan warga adalah ....',
+          opsi: [
+            'Pabrik tahu itu mempekerjakan lebih banyak orang daripada pabrik lain di kecamatan yang sama.',
+            'Pemilik pabrik tahu itu belum pernah menghadiri pertemuan dengan warga di hilir sungai.',
+            'Puskesmas setempat menyediakan obat gatal secara gratis bagi warga yang datang berobat.',
+            'Keluhan mereda ketika pabrik berhenti beroperasi dua bulan, lalu muncul lagi setelah pabrik kembali berjalan.',
+            'Warga di hulu sungai, sebelum titik pembuangan limbah pabrik, juga mengeluhkan gatal-gatal dalam jumlah yang sebanding.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Keluhan yang hilang saat dugaan penyebab berhenti dan muncul lagi saat penyebab itu kembali merupakan bukti kuat. Pola naik-turun yang seiring ini sulit dijelaskan sebagai kebetulan.',
+            'Keluhan yang sebanding di hulu justru **memperlemah** dugaan karena warga di sana tidak terkena aliran limbah pabrik.',
+            'Jumlah pekerja, sikap pemilik, dan ketersediaan obat tidak menunjukkan apakah limbah menimbulkan gatal.'
+          ]
+        },
+        {
+          id: 'tiu-penalaran-induktif-17',
+          level: 'sedang',
+          tanya: 'Setelah pemerintah kota meluncurkan aplikasi pengaduan, jumlah aduan warga per bulan naik dua kali lipat. Namun, survei dengan metode yang sama setiap tahun menunjukkan kepuasan warga terhadap layanan kota justru meningkat. Pernyataan yang paling menjelaskan kedua fakta tersebut adalah ....',
+          opsi: [
+            'Aplikasi pengaduan itu dikembangkan oleh tim internal dengan biaya yang lebih rendah daripada anggaran semula.',
+            'Beberapa kota lain juga meluncurkan aplikasi pengaduan serupa pada tahun yang sama.',
+            'Mutu layanan kota memburuk setelah aplikasi diluncurkan sehingga makin banyak warga yang terdorong untuk mengadu.',
+            'Warga yang mengadu lewat aplikasi umumnya lebih muda daripada warga yang mengadu langsung di kantor.',
+            'Aplikasi memudahkan warga melaporkan masalah yang dahulu mereka diamkan, dan aduan itu ditangani dengan cepat.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Penjelasan yang baik harus mencakup **kedua** fakta. Aduan naik karena melapor menjadi lebih mudah, bukan karena masalah bertambah. Kepuasan naik karena aduan ditangani dengan cepat.',
+            'Mutu layanan yang memburuk dapat menjelaskan kenaikan aduan, tetapi bertentangan dengan naiknya kepuasan.',
+            'Biaya pengembangan, usia pengadu, dan aplikasi di kota lain tidak menerangkan mengapa aduan dan kepuasan naik bersamaan.'
+          ],
+          trik: 'Jika dua fakta tampak bertentangan, coret penjelasan yang hanya cocok dengan salah satunya.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-18',
+          level: 'sedang',
+          tanya: 'Jumlah pengunjung sebuah museum selama tiga tahun adalah sebagai berikut.\n• Tahun pertama: 200 pelajar dan 500 pengunjung umum.\n• Tahun kedua: 260 pelajar dan 480 pengunjung umum.\n• Tahun ketiga: 330 pelajar dan 450 pengunjung umum.\nSimpulan yang paling didukung data tersebut adalah ....',
+          opsi: [
+            'Pada tahun keempat, jumlah pelajar akan melampaui jumlah pengunjung umum.',
+            'Pada tahun ketiga, sebagian besar pengunjung museum itu sudah berasal dari kalangan pelajar.',
+            'Kenaikan total pengunjung selama tiga tahun itu berasal dari bertambahnya pelajar.',
+            'Pelajar lebih berminat pada sejarah daripada masyarakat umum di kota tersebut.',
+            'Pengunjung umum berkurang karena terganggu oleh ramainya rombongan pelajar.'
+          ],
+          kunci: 2,
+          bahas: [
+            'Totalnya 700, 740, lalu 780 orang, jadi naik setiap tahun. Pengunjung umum turun dari 500 menjadi 450, sedangkan pelajar naik dari 200 menjadi 330. Kenaikan total hanya mungkin berasal dari pelajar.',
+            'Pada tahun ketiga, pelajar berjumlah 330 dari 780 orang, yaitu sekitar 42%, jadi belum menjadi sebagian besar.',
+            'Data hanya berisi jumlah. Alasan pengunjung umum berkurang dan tingkat minat pada sejarah tidak diukur.',
+            'Angka tahun keempat adalah ramalan. Kecenderungan tiga tahun belum tentu berlanjut dengan laju yang sama.'
+          ]
+        },
+        {
+          id: 'tiu-penalaran-induktif-19',
+          level: 'sedang',
+          tanya: 'Sebuah produsen menyatakan bahwa pupuk hayatinya meningkatkan hasil panen karena 50 petani yang memakainya musim ini memanen rata-rata 6,2 ton padi per hektare. Informasi yang paling diperlukan untuk menilai pernyataan produsen tersebut adalah ....',
+          opsi: [
+            'hasil panen petani dengan lahan dan musim yang setara tanpa pupuk hayati itu',
+            'jumlah petani yang berencana membeli lagi pupuk hayati itu pada musim berikutnya',
+            'harga pupuk hayati itu dibandingkan dengan harga pupuk kimia yang biasa dipakai petani',
+            'lama waktu yang dibutuhkan produsen untuk mengembangkan pupuk hayati tersebut',
+            'harga jual gabah yang diterima ke-50 petani pemakai pupuk hayati itu'
+          ],
+          kunci: 0,
+          bahas: [
+            'Kata “meningkatkan” menuntut **pembanding**. Angka 6,2 ton belum berarti apa-apa sebelum diketahui hasil panen dalam kondisi setara tanpa pupuk itu.',
+            'Jika petani tanpa pupuk hayati juga memanen sekitar 6,2 ton, pernyataan produsen tidak berdasar. Jika hasilnya jauh lebih rendah, pernyataan itu menguat.',
+            'Harga pupuk, harga gabah, dan rencana membeli lagi berkaitan dengan untung rugi atau kesukaan petani, bukan dengan pengaruh pupuk terhadap hasil panen.'
+          ],
+          trik: 'Setiap klaim “meningkatkan” atau “menurunkan” harus dijawab dengan pertanyaan “dibandingkan dengan apa?”.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-20',
+          level: 'sulit',
+          tanya: 'Seorang penulis mewawancarai 200 pemilik warung yang usahanya bertahan lebih dari sepuluh tahun. Hampir semuanya memulai usaha tanpa rencana tertulis. Ia menyimpulkan bahwa rencana tertulis tidak diperlukan agar usaha bertahan lama. Penalaran yang memiliki kelemahan paling serupa adalah ....',
+          opsi: [
+            'Warga menilai polisi penyebab kerusuhan karena jumlah polisi selalu lebih banyak di lokasi kerusuhan.',
+            'Apoteker menilai suatu obat aman bagi anak-anak karena obat itu sudah lama terbukti aman bagi orang dewasa.',
+            'Pembeli menilai seluruh isi peti busuk karena satu jeruk yang diambilnya dari bagian atas peti ternyata busuk.',
+            'Pelatih menilai pemanasan tidak perlu karena atlet yang masih aktif pada usia 40 tahun mengaku jarang melakukannya.',
+            'Guru menilai metode baru efektif karena nilai ulangan siswa naik sesudah metode itu diterapkan di seluruh kelasnya.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Kelemahannya adalah hanya mengamati **yang bertahan**. Pemilik warung tanpa rencana yang sudah gulung tikar tidak ikut diwawancarai, padahal jumlahnya bisa jauh lebih banyak.',
+            'Pelatih melakukan kekeliruan yang sama: ia hanya bertanya kepada atlet yang masih aktif. Atlet yang berhenti karena cedera akibat kurang pemanasan tidak terlihat dalam datanya.',
+            'Kekeliruan lain polanya berbeda: guru menganggap urutan waktu sebagai sebab, pembeli memakai sampel yang terlalu kecil, apoteker menyamakan dua kelompok yang berbeda, dan warga membalik sebab dengan akibat.'
+          ],
+          trik: 'Pada soal pola serupa, abaikan topiknya dan beri nama kekeliruannya terlebih dahulu.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-21',
+          level: 'sulit',
+          tanya: 'Dalam sebulan, dokter di Puskesmas Melati memeriksa setiap pasien rata-rata 8 menit, sedangkan dokter di Puskesmas Kenanga rata-rata 15 menit. Seorang pengamat menyimpulkan bahwa dokter di Puskesmas Melati bekerja lebih efisien. Asumsi yang paling diperlukan oleh simpulan tersebut adalah ....',
+          opsi: [
+            'Jumlah dokter yang bertugas di kedua puskesmas itu selama sebulan tersebut sama banyak.',
+            'Pasien di Puskesmas Melati lebih menyukai pemeriksaan singkat daripada pemeriksaan yang lama.',
+            'Setiap pasien di Puskesmas Melati diperiksa lebih cepat daripada setiap pasien di Puskesmas Kenanga.',
+            'Dokter di Puskesmas Kenanga memiliki masa kerja yang lebih pendek daripada dokter di Puskesmas Melati.',
+            'Kerumitan keluhan pasien dan mutu pemeriksaan di kedua puskesmas kurang lebih setara.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Lebih efisien berarti menyelesaikan pekerjaan yang **setara** dengan waktu lebih sedikit. Jika pasien di Kenanga umumnya sakit berat, atau pemeriksaan di Melati kurang teliti, selisih 8 dan 15 menit tidak menunjukkan efisiensi.',
+            'Simpulan didasarkan pada rata-rata, jadi tidak perlu setiap pasien di Melati diperiksa lebih cepat daripada setiap pasien di Kenanga.',
+            'Waktu dihitung per pasien, sehingga jumlah dokter tidak harus sama. Kesukaan pasien dan masa kerja dokter juga tidak dibutuhkan agar simpulan berlaku.'
+          ],
+          trik: 'Saat dua angka dibandingkan, tanyakan apakah hal yang diukur di kedua tempat itu memang setara.'
+        },
+        {
+          id: 'tiu-penalaran-induktif-22',
+          level: 'sulit',
+          tanya: 'Data satu kabupaten menunjukkan bahwa desa yang memiliki lebih banyak penyuluh pertanian justru mengalami serangan hama lebih luas. Seorang anggota dewan menyimpulkan bahwa penambahan penyuluh tidak membantu, bahkan memperburuk serangan hama. Pernyataan yang paling memperlemah simpulan tersebut adalah ....',
+          opsi: [
+            'Luas serangan hama di setiap desa dihitung oleh petugas dinas dengan cara pengukuran yang sama.',
+            'Penyuluh tambahan sengaja ditempatkan di desa yang serangan hamanya sejak awal paling luas.',
+            'Penyuluh di kabupaten itu juga bertugas mendampingi petani dalam mengurus pupuk bersubsidi.',
+            'Sebagian petani di desa yang banyak penyuluhnya jarang menghadiri pertemuan kelompok tani.',
+            'Jumlah penyuluh pertanian di kabupaten itu masih lebih sedikit daripada di kabupaten tetangga.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Simpulan anggota dewan mengandaikan arah sebab: banyak penyuluh menimbulkan serangan luas. Jika penyuluh dikirim **karena** serangan sudah luas, arah sebabnya terbalik dan data itu tidak lagi menunjukkan penyuluh gagal.',
+            'Petani yang jarang hadir hanya menerangkan mengapa penyuluhan mungkin kurang berhasil. Hal itu tidak membantah bahwa penyuluh tidak membantu.',
+            'Cara pengukuran yang sama justru membuat datanya lebih dapat dipercaya. Jumlah penyuluh di kabupaten tetangga dan tugas mengurus pupuk tidak menyentuh hubungan penyuluh dengan hama.'
+          ],
+          trik: 'Jika data menunjukkan “penolong banyak, masalah besar”, periksa apakah penolong datang karena masalahnya memang besar.'
         }
       ]
     },
@@ -1491,6 +1989,104 @@ window.SKD.tes.TIU = {
             'Opsi 3/4 muncul bila hanya tiga suku pertama yang dijumlahkan.'
           ],
           trik: 'Pola teleskopik: tulis setiap suku sebagai selisih dua pecahan berurutan.'
+        },
+        {
+          id: 'tiu-berhitung-18',
+          level: 'mudah',
+          tanya: 'Hasil dari 48 × 125 − 36 × 25 adalah ....',
+          opsi: [
+            '4.100',
+            '5.100',
+            '5.200',
+            '5.910',
+            '6.900'
+          ],
+          kunci: 1,
+          bahas: [
+            'Kerjakan perkalian lebih dulu. 48 × 125 = 48 × 1.000 ÷ 8 = 6.000.',
+            '36 × 25 = 36 × 100 ÷ 4 = 900, sehingga 6.000 − 900 = 5.100.',
+            'Hasil 6.900 muncul kalau 900 dijumlahkan, sedangkan 5.910 muncul kalau 36 × 25 salah ditulis 90.'
+          ],
+          trik: '× 125 sama dengan × 1.000 lalu ÷ 8; × 25 sama dengan × 100 lalu ÷ 4.'
+        },
+        {
+          id: 'tiu-berhitung-19',
+          level: 'sedang',
+          tanya: 'Nilai yang paling mendekati hasil 33,3% × 1.812 + 24,9% × 796 adalah ....',
+          opsi: [
+            '600',
+            '650',
+            '740',
+            '800',
+            '870'
+          ],
+          kunci: 3,
+          bahas: [
+            'Bulatkan ke pecahan yang mudah: 33,3% ≈ 1/3 dan 1.812 ≈ 1.800, jadi suku pertama ≈ 600.',
+            '24,9% ≈ 1/4 dan 796 ≈ 800, jadi suku kedua ≈ 200. Jumlahnya ≈ 800 (nilai persisnya sekitar 801,6).',
+            'Nilai 740 muncul kalau 33,3% dibulatkan terlalu kasar menjadi 30%. Nilai 870 muncul kalau kedua suku sama-sama dikalikan 1/3.'
+          ],
+          trik: 'Pada soal “paling mendekati”, ubah persen ke pecahan terdekat (1/3, 1/4, 1/8), jangan membulatkan persennya ke puluhan.'
+        },
+        {
+          id: 'tiu-berhitung-20',
+          level: 'sedang',
+          tanya: 'Bentuk sederhana dari √75 + √48 − √27 adalah ....',
+          opsi: [
+            '12√3',
+            '6√3',
+            '4√6',
+            '4√3',
+            '2√3'
+          ],
+          kunci: 1,
+          bahas: [
+            'Keluarkan faktor kuadrat: √75 = √(25 × 3) = 5√3, √48 = √(16 × 3) = 4√3, dan √27 = √(9 × 3) = 3√3.',
+            '5√3 + 4√3 − 3√3 = 6√3.',
+            'Hasil 4√6 berasal dari √(75 + 48 − 27) = √96. Ini keliru karena akar tidak boleh dijumlah atau dikurang di dalam satu tanda akar.',
+            'Hasil 12√3 muncul kalau 3√3 ikut dijumlahkan, bukan dikurangkan.'
+          ],
+          trik: 'Cari faktor kuadrat terbesar tiap bilangan; kalau sisa di dalam akar sama, jumlahkan koefisiennya saja.'
+        },
+        {
+          id: 'tiu-berhitung-21',
+          level: 'sulit',
+          tanya: 'Nilai dari (5^12 − 5^10) ÷ (5^10 + 5^9) adalah ....',
+          opsi: [
+            '4',
+            '5',
+            '20',
+            '24',
+            '25'
+          ],
+          kunci: 2,
+          bahas: [
+            'Faktorkan pangkat terkecil di pembilang: 5^12 − 5^10 = 5^10 × (5² − 1) = 5^10 × 24.',
+            'Faktorkan juga penyebut: 5^10 + 5^9 = 5^9 × (5 + 1) = 5^9 × 6.',
+            'Hasil bagi = 5^(10 − 9) × 24 ÷ 6 = 5 × 4 = 20.',
+            'Nilai 4 muncul kalau sisa faktor 5^(10 − 9) = 5 terlupa. Nilai 25 muncul kalau 5^12 − 5^10 dianggap 5², padahal pangkat hanya boleh dikurang saat pembagian.'
+          ],
+          trik: 'Penjumlahan atau pengurangan pangkat berbasis sama: keluarkan pangkat terkecil sebagai faktor, baru bagi.'
+        },
+        {
+          id: 'tiu-berhitung-22',
+          level: 'sulit',
+          tanya: 'Hasil dari 2 + 3/(1 + 2/(3 − 1/2)) adalah ....',
+          opsi: [
+            '11/3',
+            '37/5',
+            '23/4',
+            '5/2',
+            '5/3'
+          ],
+          kunci: 0,
+          bahas: [
+            'Mulai dari kurung terdalam: 3 − 1/2 = 5/2, lalu 2 ÷ 5/2 = 2 × 2/5 = 4/5.',
+            '1 + 4/5 = 9/5, lalu 3 ÷ 9/5 = 3 × 5/9 = 5/3.',
+            '2 + 5/3 = 11/3.',
+            'Hasil 5/3 berarti langkah terakhir (ditambah 2) terlupa. Hasil 37/5 muncul kalau 3 ÷ 9/5 dihitung sebagai 3 × 9/5 tanpa membalik pecahan.'
+          ],
+          trik: 'Pecahan bertingkat selalu dikerjakan dari kurung terdalam ke luar; membagi dengan pecahan berarti mengalikan dengan kebalikannya.'
         }
       ]
     },
@@ -1804,6 +2400,44 @@ window.SKD.tes.TIU = {
             'Baris 3: (13 − ?) × 4 = 28, maka 13 − ? = 7 sehingga ? = 6.',
             'Opsi 7 muncul bila 28 ÷ 4 = 7 langsung diambil sebagai jawaban tanpa mengurangkan dari 13.'
           ]
+        },
+        {
+          id: 'tiu-deret-21',
+          level: 'sedang',
+          tanya: '5, 8, 16, 19, 38, 41, 82, ...',
+          opsi: [
+            '79',
+            '85',
+            '88',
+            '123',
+            '164'
+          ],
+          kunci: 1,
+          bahas: [
+            'Polanya dua operasi yang bergantian: + 3, × 2, + 3, × 2, + 3, × 2.',
+            '5 + 3 = 8, 8 × 2 = 16, 16 + 3 = 19, 19 × 2 = 38, 38 + 3 = 41, 41 × 2 = 82. Operasi berikutnya + 3, jadi 82 + 3 = 85.',
+            'Nilai 164 muncul kalau × 2 dipakai dua kali berturut-turut. Nilai 123 berasal dari 41 + 82, padahal pola jumlah dua suku sebelumnya sudah gagal di awal karena 5 + 8 bukan 16.'
+          ],
+          trik: 'Kenaikan kecil dan besar yang bergantian menandakan dua operasi berselang-seling, misalnya tambah lalu kali.'
+        },
+        {
+          id: 'tiu-deret-22',
+          level: 'sulit',
+          tanya: '2, 3, 6, 18, 108, ...',
+          opsi: [
+            '126',
+            '324',
+            '648',
+            '1.844',
+            '1.944'
+          ],
+          kunci: 4,
+          bahas: [
+            'Setiap suku adalah hasil kali dua suku sebelumnya: 2 × 3 = 6, 3 × 6 = 18, 6 × 18 = 108.',
+            'Suku berikutnya = 18 × 108 = 18 × 100 + 18 × 8 = 1.800 + 144 = 1.944.',
+            'Nilai 126 berasal dari 18 + 108 (pola Fibonacci), tetapi 3 + 6 bukan 18. Nilai 648 berasal dari mengulang pengali × 6, padahal pengalinya selalu berubah: × 2, × 3, × 6, lalu × 18.'
+          ],
+          trik: 'Kalau pengali tiap langkah sama dengan suku yang muncul sebelumnya, polanya perkalian dua suku terakhir.'
         }
       ]
     },
@@ -2089,6 +2723,82 @@ window.SKD.tes.TIU = {
             'Opsi x < y dan x = y salah; opsi tidak dapat ditentukan salah karena a > 2 menjamin x > y.'
           ],
           trik: 'Untuk membandingkan pecahan positif, kalikan silang: bandingkan a² dengan 4.'
+        },
+        {
+          id: 'tiu-perbandingan-kuantitatif-19',
+          level: 'mudah',
+          tanya: 'Diketahui data: 7, 9, 4, 6, 9.\nx = median data tersebut\ny = rata-rata data tersebut\nHubungan x dan y yang tepat adalah ....',
+          opsi: [
+            'x > y',
+            'x < y',
+            'x = y',
+            'Hubungan x dan y tidak dapat ditentukan',
+            'x = 2y'
+          ],
+          kunci: 2,
+          bahas: [
+            'Urutkan data: 4, 6, 7, 9, 9. Nilai tengahnya 7, jadi x = 7.',
+            'Jumlah data 7 + 9 + 4 + 6 + 9 = 35, sehingga y = 35 ÷ 5 = 7. Jadi, x = y.',
+            'Dugaan x < y muncul karena mengambil bilangan di tengah (4) tanpa mengurutkan data lebih dulu. Dugaan x > y muncul karena median tertukar dengan modus, yaitu 9.'
+          ]
+        },
+        {
+          id: 'tiu-perbandingan-kuantitatif-20',
+          level: 'sedang',
+          tanya: 'x = 2^30\ny = 3^20\nHubungan x dan y yang tepat adalah ....',
+          opsi: [
+            'x > y',
+            'x < y',
+            'x = y',
+            'Hubungan x dan y tidak dapat ditentukan',
+            'x = 2y'
+          ],
+          kunci: 1,
+          bahas: [
+            'Samakan pangkatnya. FPB dari 30 dan 20 adalah 10, jadi x = (2³)^10 = 8^10 dan y = (3²)^10 = 9^10.',
+            'Pangkatnya sudah sama, maka cukup bandingkan basisnya: 8 < 9, sehingga x < y.',
+            'Dugaan x > y muncul karena hanya melihat pangkat 30 lebih besar daripada 20. Dugaan x = y muncul karena 2 × 30 = 3 × 20, padahal pangkat bukan perkalian.'
+          ],
+          trik: 'Untuk membandingkan dua bilangan berpangkat besar, samakan pangkatnya dengan FPB lalu bandingkan basisnya.'
+        },
+        {
+          id: 'tiu-perbandingan-kuantitatif-21',
+          level: 'sedang',
+          tanya: 'Rata-rata nilai ujian peserta di ruang P adalah 70, sedangkan rata-rata nilai ujian peserta di ruang Q adalah 80.\nx = rata-rata nilai gabungan peserta di kedua ruang\ny = 75\nHubungan x dan y yang tepat adalah ....',
+          opsi: [
+            'x > y',
+            'x < y',
+            'x = y',
+            'Hubungan x dan y tidak dapat ditentukan',
+            'x = 2y'
+          ],
+          kunci: 3,
+          bahas: [
+            'Rata-rata gabungan bergantung pada banyak peserta di tiap ruang, dan banyak peserta itu tidak diketahui.',
+            'Jika ruang P berisi 10 orang dan ruang Q 30 orang, x = (700 + 2.400) ÷ 40 = 77,5 > 75. Jika ruang P berisi 30 orang dan ruang Q 10 orang, x = (2.100 + 800) ÷ 40 = 72,5 < 75.',
+            'Kesimpulan x = y hanya berlaku kalau banyak peserta kedua ruang sama, dan soal tidak menyebutkan hal itu.'
+          ],
+          trik: 'Rata-rata gabungan tepat di tengah hanya kalau ukuran kedua kelompok sama.'
+        },
+        {
+          id: 'tiu-perbandingan-kuantitatif-22',
+          level: 'sulit',
+          tanya: 'Sebuah lingkaran dan sebuah persegi mempunyai keliling yang sama.\nx = luas lingkaran\ny = luas persegi\nHubungan x dan y yang tepat adalah ....',
+          opsi: [
+            'x > y',
+            'x < y',
+            'x = y',
+            'Hubungan x dan y tidak dapat ditentukan',
+            'x = 2y'
+          ],
+          kunci: 0,
+          bahas: [
+            'Misalkan kelilingnya K. Jari-jari lingkaran K/(2π), jadi x = π × K²/(4π²) = K²/(4π). Sisi persegi K/4, jadi y = K²/16.',
+            'Karena 4π ≈ 12,57 lebih kecil daripada 16, maka K²/(4π) > K²/16. Jadi, x > y untuk semua nilai K.',
+            'Cek dengan angka: keliling 44 cm memberi jari-jari 7 cm dan luas lingkaran sekitar 154 cm², sedangkan sisi persegi 11 cm dan luasnya 121 cm².',
+            'Keliling yang sama tidak berarti luasnya sama. Hubungannya tetap dapat ditentukan walaupun nilai keliling tidak diberikan, karena K² muncul di kedua luas.'
+          ],
+          trik: 'Dengan keliling yang sama, lingkaran selalu mempunyai luas terbesar di antara semua bangun datar.'
         }
       ]
     },
@@ -2375,6 +3085,199 @@ window.SKD.tes.TIU = {
             'Uji (2) saja: setengah lusin sama dengan 6 buku, sehingga 6b = 54.000 → b = 9.000. Tunggal, jadi (2) cukup.',
             'Karena hanya (2) yang cukup, pilihan yang benar adalah B.'
           ]
+        },
+        {
+          id: 'tiu-kecukupan-data-13',
+          level: 'mudah',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan.\n**Pertanyaan:** Berapakah umur Wati sekarang?\n(1) Umur Wati sekarang dua kali umur Yoga sekarang.\n(2) Lima tahun lagi, jumlah umur Wati dan Yoga menjadi 40 tahun.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pernyataan (1) hanya memberi W = 2Y. Wati bisa berumur 20 dan Yoga 10, atau 30 dan 15. Tidak cukup.',
+            'Pernyataan (2) memberi (W + 5) + (Y + 5) = 40, jadi W + Y = 30. Umur Wati masih bisa bermacam-macam. Tidak cukup.',
+            'Digabung: 2Y + Y = 30, sehingga Y = 10 dan W = 20. Jawabannya tunggal, jadi keduanya bersama cukup.'
+          ],
+          trik: 'Dua besaran yang tidak diketahui umumnya memerlukan dua persamaan yang berbeda.'
+        },
+        {
+          id: 'tiu-kecukupan-data-14',
+          level: 'mudah',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan.\n**Pertanyaan:** Berapa persen keuntungan penjualan sebuah lemari jika dihitung dari harga belinya?\n(1) Harga jual lemari itu 5/4 kali harga belinya.\n(2) Keuntungan dari penjualan lemari itu Rp150.000.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pernyataan (1): keuntungan = 5/4 − 1 = 1/4 harga beli, yaitu 25%. Harga sebenarnya tidak perlu diketahui. Cukup.',
+            'Pernyataan (2) hanya memberi besar keuntungan. Rp150.000 setara dengan 25% dari Rp600.000, tetapi 50% dari Rp300.000. Tidak cukup.',
+            'Anggapan bahwa keduanya harus digabung keliru, karena yang ditanyakan persentase, bukan harga dalam rupiah.'
+          ],
+          trik: 'Kalau yang ditanyakan persen atau perbandingan, satu informasi perbandingan sering sudah cukup tanpa nilai rupiahnya.'
+        },
+        {
+          id: 'tiu-kecukupan-data-15',
+          level: 'mudah',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan.\n**Pertanyaan:** Berapakah volume sebuah kubus?\n(1) Luas seluruh permukaan kubus itu 150 cm².\n(2) Jumlah panjang semua rusuk kubus itu 60 cm.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 3,
+          bahas: [
+            'Volume kubus dapat dicari asalkan panjang rusuknya tunggal.',
+            'Pernyataan (1): kubus mempunyai 6 sisi, jadi 6s² = 150 dan s² = 25. Karena panjang rusuk positif, s = 5 cm saja. Cukup.',
+            'Pernyataan (2): kubus mempunyai 12 rusuk, jadi 12s = 60 dan s = 5 cm. Cukup.',
+            'Bentuk s² pada pernyataan (1) tidak menimbulkan dua jawaban, karena nilai −5 tidak mungkin menjadi panjang rusuk.'
+          ],
+          trik: 'Kubus, persegi, dan lingkaran ditentukan oleh satu ukuran saja, jadi satu informasi ukuran sudah cukup.'
+        },
+        {
+          id: 'tiu-kecukupan-data-16',
+          level: 'sedang',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan. Sebuah kantor mempunyai 40 pegawai.\n**Pertanyaan:** Berapa orang pegawai kantor itu yang menguasai bahasa Inggris dan bahasa Mandarin sekaligus?\n(1) Sebanyak 25 pegawai menguasai bahasa Inggris dan 18 pegawai menguasai bahasa Mandarin.\n(2) Sebanyak 5 pegawai tidak menguasai satu pun dari kedua bahasa itu.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pernyataan (1): 25 + 18 = 43 melebihi 40, jadi sedikitnya 3 orang menguasai keduanya. Namun, jumlahnya bisa 3 sampai 18 orang, bergantung pada banyak pegawai yang tidak menguasai keduanya. Tidak cukup.',
+            'Pernyataan (2): ada 35 pegawai yang menguasai paling sedikit satu bahasa, tetapi pembagiannya tidak diketahui. Tidak cukup.',
+            'Digabung: 25 + 18 − 35 = 8 orang. Jawabannya tunggal, jadi keduanya bersama cukup.',
+            'Pernyataan (1) tampak cukup kalau 43 − 40 = 3 langsung dianggap jawaban. Itu hanya benar jika semua pegawai menguasai paling sedikit satu bahasa.'
+          ],
+          trik: 'Irisan dua himpunan = A + B − (total − bukan keduanya), jadi banyak anggota di luar kedua himpunan wajib diketahui.'
+        },
+        {
+          id: 'tiu-kecukupan-data-17',
+          level: 'sedang',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan.\n**Pertanyaan:** Berapakah rata-rata dari tiga bilangan a, b, dan c?\n(1) Rata-rata dari a dan b adalah 9.\n(2) Rata-rata dari (a + b), (b + c), dan (a + c) adalah 16.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pernyataan (1) memberi a + b = 18, tetapi nilai c bebas. Tidak cukup.',
+            'Pernyataan (2): jumlah ketiganya 3 × 16 = 48. Di dalamnya a, b, dan c masing-masing muncul dua kali, jadi 2(a + b + c) = 48 dan a + b + c = 24. Rata-ratanya 24 ÷ 3 = 8. Cukup.',
+            'Nilai a, b, dan c satu per satu memang tidak diketahui dari pernyataan (2), tetapi yang ditanyakan hanya rata-ratanya.'
+          ],
+          trik: 'Untuk mencari rata-rata, cukup cari jumlah seluruh bilangan, bukan nilai masing-masing bilangan.'
+        },
+        {
+          id: 'tiu-kecukupan-data-18',
+          level: 'sedang',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan. Sebuah kotak hanya berisi kelereng merah dan kelereng putih. Satu kelereng diambil secara acak dari kotak itu.\n**Pertanyaan:** Berapakah peluang terambilnya kelereng merah?\n(1) Perbandingan banyak kelereng merah dan kelereng putih adalah 3 : 5.\n(2) Peluang terambilnya kelereng putih adalah 5/8.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pernyataan (1): merah 3 bagian dari 3 + 5 = 8 bagian, jadi peluangnya 3/8 berapa pun banyak kelerengnya. Cukup.',
+            'Pernyataan (2): isi kotak hanya merah dan putih, jadi peluang merah = 1 − 5/8 = 3/8. Cukup.',
+            'Banyak kelereng yang sebenarnya tidak perlu diketahui, karena peluang hanya bergantung pada perbandingannya.'
+          ],
+          trik: 'Kalau hanya ada dua kemungkinan, peluang yang satu = 1 − peluang yang lain.'
+        },
+        {
+          id: 'tiu-kecukupan-data-19',
+          level: 'sedang',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan. n adalah bilangan bulat.\n**Pertanyaan:** Apakah n bilangan genap?\n(1) 3n + 5 adalah bilangan ganjil.\n(2) n² + n adalah bilangan genap.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pernyataan (1): 3n + 5 ganjil dan 5 ganjil, jadi 3n genap. Karena 3 ganjil, n pasti genap. Cukup.',
+            'Pernyataan (2): n² + n = n(n + 1) adalah hasil kali dua bilangan bulat berurutan, yang selalu genap. Untuk n = 2 hasilnya 6, untuk n = 3 hasilnya 12. Pernyataan ini berlaku bagi n genap maupun ganjil, jadi tidak cukup.',
+            'Pernyataan (2) tampak cukup kalau hanya diuji dengan n genap. Uji juga satu bilangan ganjil.'
+          ],
+          trik: 'Untuk soal genap-ganjil, uji setiap pernyataan dengan satu bilangan genap dan satu bilangan ganjil.'
+        },
+        {
+          id: 'tiu-kecukupan-data-20',
+          level: 'sulit',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan. Bima pergi dari rumah ke kantor, lalu pulang melalui jalan yang sama. Kecepatannya tetap selama pergi dan tetap pula selama pulang.\n**Pertanyaan:** Berapakah jarak rumah Bima ke kantor?\n(1) Waktu tempuh pulang 10 menit lebih lama daripada waktu tempuh pergi.\n(2) Perbandingan kecepatan pergi dan kecepatan pulang adalah 4 : 3.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pernyataan (1) hanya memberi selisih waktu dan pernyataan (2) hanya memberi perbandingan kecepatan. Masing-masing tidak cukup.',
+            'Digabung: jaraknya sama, jadi perbandingan waktu pergi dan pulang 3 : 4. Selisih 1 bagian = 10 menit, sehingga waktu pergi 30 menit dan waktu pulang 40 menit.',
+            'Jaraknya tetap tidak diketahui karena tidak ada satu pun nilai kecepatan. Dengan kecepatan 40 dan 30 km/jam jaraknya 20 km, dengan kecepatan 60 dan 45 km/jam jaraknya 30 km. Keduanya memenuhi (1) dan (2).',
+            'Jebakannya: gabungan kedua pernyataan memang menentukan waktu tempuh, tetapi yang ditanyakan jarak.'
+          ],
+          trik: 'Periksa satuannya: jarak dalam km tidak mungkin diperoleh kalau semua data hanya berupa waktu dan perbandingan.'
+        },
+        {
+          id: 'tiu-kecukupan-data-21',
+          level: 'sulit',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan.\n**Pertanyaan:** Pada hari apakah tanggal 1 Maret suatu tahun jatuh?\n(1) Tanggal 1 Januari tahun itu jatuh pada hari Senin.\n(2) Tanggal 1 April tahun itu jatuh pada hari Minggu.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pernyataan (1): dari 1 Januari ke 1 Maret ada 31 + 28 = 59 hari pada tahun biasa, tetapi 60 hari pada tahun kabisat. Sisa pembagian 7 adalah 3 atau 4, jadi 1 Maret bisa Kamis atau Jumat. Tidak cukup.',
+            'Pernyataan (2): Maret selalu 31 hari, dan 31 dibagi 7 bersisa 3. Mundur 3 hari dari Minggu memberi Kamis, baik tahun biasa maupun kabisat. Cukup.',
+            'Pernyataan (1) tampak cukup kalau Februari langsung dianggap 28 hari, padahal soal tidak menyebutkan jenis tahunnya.'
+          ],
+          trik: 'Kalau rentang tanggal melewati akhir Februari, periksa dulu apakah jenis tahunnya (biasa atau kabisat) diketahui.'
+        },
+        {
+          id: 'tiu-kecukupan-data-22',
+          level: 'sulit',
+          tanya: 'Perhatikan dua pernyataan berikut untuk menjawab pertanyaan. N adalah bilangan bulat dengan 20 < N < 45.\n**Pertanyaan:** Berapakah nilai N?\n(1) N bersisa 1 jika dibagi 4.\n(2) N bersisa 1 jika dibagi 6.\nPilihan yang tepat adalah ....',
+          opsi: [
+            '(1) saja cukup, (2) saja tidak cukup',
+            '(2) saja cukup, (1) saja tidak cukup',
+            'Keduanya bersama cukup, satu saja tidak cukup',
+            'Masing-masing saja sudah cukup',
+            'Keduanya bersama pun tidak cukup'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pernyataan (1) memberi N = 21, 25, 29, 33, 37, atau 41. Pernyataan (2) memberi N = 25, 31, 37, atau 43. Masing-masing tidak cukup.',
+            'Digabung: N − 1 habis dibagi 4 dan 6, berarti habis dibagi KPK-nya, yaitu 12. Jadi, N − 1 = 24 atau 36, sehingga N = 25 atau 37. Masih ada dua kemungkinan, jadi tetap tidak cukup.',
+            'Gabungan keduanya tampak cukup kalau N − 1 dianggap kelipatan 4 × 6 = 24, sehingga hanya ditemukan N = 25. Bilangan 4 dan 6 mempunyai faktor bersama 2, maka yang dipakai KPK, bukan hasil kali.'
+          ],
+          trik: 'Syarat sisa yang sama untuk dua pembagi digabung memakai KPK, lalu daftar semua nilai di dalam batasnya.'
         }
       ]
     },
@@ -2669,6 +3572,84 @@ window.SKD.tes.TIU = {
             'Pengecoh 12 menit adalah waktu pipa A saja; jika laju C keliru ditambahkan hasilnya 6 menit, jadi tanda laju pipa penguras harus dikurangkan.'
           ],
           trik: 'Pipa penguras selalu berbanding terbalik: tanda lajunya dikurangkan.'
+        },
+        {
+          id: 'tiu-soal-cerita-19',
+          level: 'mudah',
+          tanya: 'Seorang pegawai meminjam Rp6.000.000 dari koperasi kantor dengan bunga 1% per bulan yang selalu dihitung dari pinjaman awal. Pinjaman dan bunganya dilunasi dalam 12 angsuran bulanan yang sama besar. Besar setiap angsuran adalah ....',
+          opsi: [
+            'Rp500.000',
+            'Rp505.000',
+            'Rp550.000',
+            'Rp560.000',
+            'Rp620.000'
+          ],
+          kunci: 3,
+          bahas: [
+            'Cicilan pokok per bulan = Rp6.000.000 ÷ 12 = Rp500.000.',
+            'Bunga per bulan = 1% × Rp6.000.000 = Rp60.000, jadi angsuran = Rp500.000 + Rp60.000 = Rp560.000.',
+            'Nilai Rp505.000 muncul kalau bunga 1% dianggap hanya dikenakan sekali untuk seluruh masa pinjaman, lalu Rp60.000 dibagi 12. Nilai Rp500.000 baru cicilan pokok tanpa bunga.'
+          ],
+          trik: 'Bunga tetap dari pinjaman awal: angsuran = pokok ÷ banyak bulan + persen bunga per bulan × pokok.'
+        },
+        {
+          id: 'tiu-soal-cerita-20',
+          level: 'sedang',
+          tanya: 'Persediaan makanan di sebuah posko bencana cukup untuk 60 pengungsi selama 12 hari. Setelah 6 hari, datang 30 pengungsi lagi. Jika jatah makan setiap orang per hari tetap, sisa persediaan akan habis dalam ....',
+          opsi: [
+            '2 hari',
+            '4 hari',
+            '6 hari',
+            '8 hari',
+            '9 hari'
+          ],
+          kunci: 1,
+          bahas: [
+            'Saat pengungsi baru datang, sisa persediaan cukup untuk 60 orang selama 12 − 6 = 6 hari, yaitu 60 × 6 = 360 jatah harian.',
+            'Jumlah pengungsi menjadi 60 + 30 = 90 orang, jadi sisa persediaan habis dalam 360 ÷ 90 = 4 hari.',
+            'Nilai 8 hari berasal dari 60 × 12 ÷ 90, yang lupa bahwa persediaan sudah dipakai 6 hari. Nilai 9 hari berasal dari perbandingan senilai (6 × 90/60), padahal makin banyak orang, makin cepat persediaan habis.'
+          ],
+          trik: 'Perbandingan berbalik nilai: hitung sisa dalam satuan orang-hari, lalu bagi dengan jumlah orang yang baru.'
+        },
+        {
+          id: 'tiu-soal-cerita-21',
+          level: 'sedang',
+          tanya: 'Sebuah taman berbentuk persegi panjang berukuran 12 m × 8 m. Di sekeliling bagian luar taman dibuat jalan setapak selebar 1 m sehingga taman dan jalan bersama-sama membentuk persegi panjang yang lebih besar. Jika biaya pembuatan jalan Rp50.000 per m², biaya yang diperlukan adalah ....',
+          opsi: [
+            'Rp1.050.000',
+            'Rp1.800.000',
+            'Rp2.000.000',
+            'Rp2.200.000',
+            'Rp7.000.000'
+          ],
+          kunci: 3,
+          bahas: [
+            'Jalan menambah 1 m di setiap sisi, jadi ukuran luarnya (12 + 2) m × (8 + 2) m = 14 m × 10 m = 140 m².',
+            'Luas jalan = 140 − 12 × 8 = 140 − 96 = 44 m², sehingga biayanya 44 × Rp50.000 = Rp2.200.000.',
+            'Nilai Rp2.000.000 berasal dari keliling taman dikali 1 m (40 m²), yang melupakan empat sudut jalan seluas 1 m² masing-masing.',
+            'Nilai Rp1.050.000 muncul kalau panjang dan lebar hanya ditambah 1 m (13 × 9 − 96 = 21 m²).'
+          ],
+          trik: 'Jalan selebar w di sekeliling luar persegi panjang menambah 2w, bukan w, pada panjang dan pada lebar.'
+        },
+        {
+          id: 'tiu-soal-cerita-22',
+          level: 'sulit',
+          tanya: 'Dari 5 pegawai laki-laki dan 4 pegawai perempuan akan dipilih 3 orang sebagai tim pemeriksa. Semua anggota tim berkedudukan sama. Jika tim harus memuat sedikitnya 1 pegawai perempuan, banyak susunan tim yang mungkin adalah ....',
+          opsi: [
+            '40',
+            '74',
+            '80',
+            '84',
+            '112'
+          ],
+          kunci: 1,
+          bahas: [
+            'Semua tim 3 orang dari 9 pegawai: (9 × 8 × 7) ÷ (3 × 2 × 1) = 84.',
+            'Tim tanpa perempuan berarti ketiganya laki-laki: (5 × 4 × 3) ÷ (3 × 2 × 1) = 10. Jadi, tim yang memuat sedikitnya 1 perempuan = 84 − 10 = 74.',
+            'Nilai 40 hanya menghitung tim dengan tepat 1 perempuan (4 × 10), padahal tim dengan 2 atau 3 perempuan juga memenuhi syarat.',
+            'Nilai 112 berasal dari memilih 1 perempuan lalu 2 orang dari 8 sisanya (4 × 28). Cara ini menghitung tim yang sama lebih dari sekali.'
+          ],
+          trik: 'Untuk syarat “sedikitnya satu”, hitung semua kemungkinan lalu kurangi dengan kemungkinan yang tidak memuatnya sama sekali.'
         }
       ]
     },
