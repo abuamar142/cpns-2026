@@ -30,35 +30,39 @@ MAJORS = [
 ]
 USER_AGE = 23
 
-# Rekap BKN 19 Desember 2026, 12.30 WIB (Instagram BKN, dikutip Metro TV).
-PELAMAR_DIAMBIL = '19 Desember 2026, 12.30 WIB'
-PELAMAR_SUMBER = 'Rilis BKN 19 Des 2026 (dikutip Metro TV)'
+# Pendaftaran diperpanjang dari 21 Desember (Surat BKN 9002/B-KS.04.01/SD/K/2026).
+TUTUP = '2026-12-27'
+
+# Rincian per instansi terakhir dari BKN: 27 Desember 2026, 08.30 WIB. Setelah pendaftaran
+# ditutup BKN hanya merilis totalnya (28 Desember: 3.900.143 pelamar, 3.635.414 submit).
+PELAMAR_DIAMBIL = '27 Desember 2026, 08.30 WIB'
+PELAMAR_SUMBER = 'Rilis BKN 27 Des 2026 (dikutip ASN Institute dan Formasiku)'
 PELAMAR = {
-    'Kementerian Kehutanan': (394015, 264523),
-    'Kementerian Imigrasi dan Pemasyarakatan': (329504, 221529),
-    'Badan Pusat Statistik': (231666, 165962),
-    'Kementerian Hukum': (231293, 163699),
-    'Kementerian Hak Asasi Manusia': (166232, 115044),
-    'Kementerian Pertanian': (152017, 106164),
-    'Kementerian Pendidikan Dasar dan Menengah': (118945, 73090),
-    'Kementerian Pendidikan Tinggi, Sains, dan Teknologi': (112074, 76250),
-    'Badan Pengawasan Keuangan dan Pembangunan': (103308, 71349),
-    'Badan Gizi Nasional': (101889, 63719),
-    'Mahkamah Agung RI': (95058, 53948),
-    'Kementerian Koperasi': (76692, 52714),
-    'Kementerian Kelautan dan Perikanan': (75920, 53150),
-    'Kementerian Kesehatan': (63070, 42907),
-    'Badan Pemeriksa Keuangan': (60530, 37613),
-    'Kementerian Keuangan': (57457, 39033),
-    'Kementerian Agama': (43523, 32840),
-    'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': (32252, 22031),
-    'Badan Siber dan Sandi Negara': (23968, 7641),
-    'Kepolisian Negara': (20804, 11995),
-    'Kejaksaan Republik Indonesia': (13124, 8096),
-    'Kementerian Luar Negeri': (10119, 5699),
-    'Badan Intelijen Negara': (7787, 2801),
+    'Kementerian Kehutanan': (611568, 541925),
+    'Kementerian Imigrasi dan Pemasyarakatan': (494221, 439648),
+    'Badan Pusat Statistik': (347048, 327008),
+    'Kementerian Hukum': (345298, 314580),
+    'Kementerian Hak Asasi Manusia': (249817, 221104),
+    'Kementerian Pertanian': (230939, 210810),
+    'Kementerian Pendidikan Dasar dan Menengah': (176069, 150828),
+    'Kementerian Pendidikan Tinggi, Sains, dan Teknologi': (174976, 163890),
+    'Badan Pengawasan Keuangan dan Pembangunan': (157120, 143279),
+    'Badan Gizi Nasional': (156150, 138700),
+    'Mahkamah Agung RI': (119651, 102020),
+    'Kementerian Koperasi': (115081, 103909),
+    'Kementerian Kelautan dan Perikanan': (114794, 106172),
+    'Kementerian Keuangan': (89534, 80801),
+    'Kementerian Kesehatan': (88812, 79782),
+    'Badan Pemeriksa Keuangan': (86218, 74765),
+    'Kementerian Agama': (57526, 55290),
+    'Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional': (44883, 40699),
+    'Badan Siber dan Sandi Negara': (28522, 14829),
+    'Kepolisian Negara': (26192, 21062),
+    'Kejaksaan Republik Indonesia': (16230, 14631),
+    'Kementerian Luar Negeri': (14974, 13118),
+    'Badan Intelijen Negara': (10614, 6320),
 }
-PELAMAR_TOTAL = (2521247, 1691797)
+PELAMAR_TOTAL = (3756237, 3365170)
 
 
 def toks(f):
@@ -217,6 +221,7 @@ def main(src, diambil):
     meta = {
         **prev,
         'diambil': diambil,
+        'tutup': TUTUP,
         'jurusanList': MAJORS,
         'pelamarDiambil': PELAMAR_DIAMBIL,
         'pelamarSumber': PELAMAR_SUMBER,

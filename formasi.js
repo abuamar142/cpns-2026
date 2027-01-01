@@ -1070,7 +1070,7 @@
         else root.setAttribute('data-theme', 'portfolio-dark');
         try {
           localStorage.setItem('cpns-theme', isDark ? 'light' : 'dark');
-        } catch (e) {}
+        } catch { /* abaikan */ }
         updateThemeButton();
       });
     }
