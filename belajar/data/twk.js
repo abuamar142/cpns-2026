@@ -400,6 +400,213 @@ window.SKD.tes.TWK = {
             'Sumpah Pemuda diperingati 28 Oktober; Konferensi Meja Bundar menghasilkan RIS pada 1949; Agresi Militer Belanda II terjadi Desember 1948; BPUPKI dibentuk 29 April 1945.'
           ],
           trik: '1 Juni = Lahir Pancasila; 1 Oktober = Kesaktian Pancasila.'
+        },
+        {
+          id: 'twk-pancasila-20',
+          level: 'mudah',
+          tanya: 'Sebuah museum provinsi menyiapkan panel berjudul “Hari Ketika Indonesia Pertama Kali Dibagi Menjadi Delapan Provinsi”. Peristiwa yang harus ditampilkan pada panel itu adalah ....',
+          opsi: [
+            'Sidang kedua BPUPKI pada Juli 1945',
+            'Sidang PPKI pada 19 Agustus 1945',
+            'Sidang PPKI pada 22 Agustus 1945',
+            'Rapat Panitia Sembilan pada 22 Juni 1945',
+            'Sidang PPKI pada 18 Agustus 1945'
+          ],
+          kunci: 1,
+          bahas: [
+            'Sidang PPKI 19 Agustus 1945 menetapkan pembagian wilayah menjadi delapan provinsi: Sumatra, Jawa Barat, Jawa Tengah, Jawa Timur, Sunda Kecil, Maluku, Sulawesi, dan Borneo (Kalimantan).',
+            'Sidang 18 Agustus menghasilkan pengesahan UUD serta pemilihan Presiden dan Wakil Presiden, sedangkan sidang 22 Agustus membahas pembentukan Komite Nasional, Partai Nasional Indonesia, dan Badan Keamanan Rakyat.',
+            'BPUPKI dan Panitia Sembilan bekerja sebelum proklamasi, sehingga hasilnya berupa rancangan, bukan keputusan pembagian wilayah negara.'
+          ],
+          trik: 'Urutan sidang PPKI: 18 = UUD dan Presiden, 19 = provinsi dan kementerian, 22 = Komite Nasional, partai, dan BKR.'
+        },
+        {
+          id: 'twk-pancasila-21',
+          level: 'sedang',
+          tanya: 'Seorang arsiparis menemukan salinan mukadimah sebuah konstitusi. Di dalamnya tertulis bahwa negara “berbentuk republik-federasi” dan berdasar “pengakuan Ketuhanan Yang Maha Esa, perikemanusiaan, kebangsaan, kerakyatan, dan keadilan sosial”. Naskah tersebut adalah ....',
+          opsi: [
+            'Pembukaan UUD 1945 yang disahkan PPKI',
+            'Piagam Jakarta 22 Juni 1945',
+            'UUD Sementara 1950',
+            'Konstitusi RIS 1949',
+            'Rancangan pembukaan hasil sidang kedua BPUPKI'
+          ],
+          kunci: 3,
+          bahas: [
+            'Rumusan singkat “perikemanusiaan, kebangsaan, kerakyatan, dan keadilan sosial” dipakai dalam Mukadimah Konstitusi RIS dan UUD Sementara 1950. Pembedanya ialah bentuk negara.',
+            'Frasa “republik-federasi” hanya cocok dengan Konstitusi RIS karena saat itu Indonesia berbentuk serikat. UUD Sementara 1950 berlaku setelah Indonesia kembali menjadi negara kesatuan.',
+            'Piagam Jakarta memuat kewajiban menjalankan syariat Islam bagi pemeluknya, sedangkan Pembukaan UUD 1945 memakai rumusan lengkap seperti “Kemanusiaan yang adil dan beradab”.'
+          ],
+          trik: 'Rumusan sila yang serba singkat menunjuk ke RIS atau UUDS; bentuk negaranya menentukan yang mana.'
+        },
+        {
+          id: 'twk-pancasila-22',
+          level: 'sedang',
+          tanya: 'Hasil survei di sebuah kabupaten menunjukkan tiga hal. Warga mengakui nilai Pancasila memang hidup dalam kebiasaan mereka. Warga juga menilai aturan pelaksanaannya luwes mengikuti zaman. Namun, sebagian besar pemuda tidak lagi melihat Pancasila sebagai harapan akan masa depan yang lebih baik. Dimensi ideologi yang paling perlu diperkuat adalah dimensi ....',
+          opsi: [
+            'idealisme',
+            'praksis',
+            'instrumental',
+            'realitas',
+            'fleksibilitas'
+          ],
+          kunci: 0,
+          bahas: [
+            'Dimensi idealisme berarti ideologi memuat cita-cita dan memberi harapan tentang masa depan yang lebih baik. Unsur inilah yang lemah pada hasil survei.',
+            'Dimensi realitas (nilai berakar dalam kehidupan masyarakat) dan dimensi fleksibilitas (luwes menghadapi perkembangan) justru sudah diakui warga.',
+            'Instrumental dan praksis adalah tingkatan nilai Pancasila, bukan dimensi ideologi terbuka.'
+          ],
+          trik: 'Realitas = akarnya, idealisme = harapannya, fleksibilitas = keluwesannya.'
+        },
+        {
+          id: 'twk-pancasila-23',
+          level: 'sulit',
+          tanya: 'Sekelompok orang ingin “memperkuat persatuan” dengan cara mengusir keluarga yang berbeda adat dari desanya. Menurut pandangan bahwa sila-sila Pancasila tersusun hierarkis piramidal, tindakan itu keliru karena sila Persatuan Indonesia ....',
+          opsi: [
+            'dijiwai sila keempat dan kelima, serta menjiwai sila pertama dan kedua',
+            'berdiri sendiri sehingga maknanya tidak bergantung pada sila yang lain',
+            'dijiwai sila pertama dan kedua, serta menjiwai sila keempat dan kelima',
+            'menjadi dasar paling umum yang meliputi dan menjiwai keempat sila lainnya',
+            'menjadi sila paling khusus yang dijiwai oleh seluruh sila lainnya'
+          ],
+          kunci: 2,
+          bahas: [
+            'Dalam susunan hierarkis piramidal, setiap sila dijiwai oleh sila-sila sebelumnya dan menjiwai sila-sila sesudahnya.',
+            'Karena dijiwai sila Ketuhanan dan Kemanusiaan, persatuan tidak boleh dicapai dengan merendahkan martabat manusia. Pengusiran warga melanggar jiwa sila kedua.',
+            'Dasar paling umum yang meliputi semua sila adalah sila pertama, sedangkan sila paling khusus yang dijiwai semua sila adalah sila kelima.',
+            'Anggapan bahwa sila ketiga berdiri sendiri bertentangan dengan sifat Pancasila sebagai satu kesatuan yang utuh.'
+          ],
+          trik: 'Sila nomor kecil menjiwai sila nomor besar, tidak pernah sebaliknya.'
+        },
+        {
+          id: 'twk-pancasila-24',
+          level: 'mudah',
+          tanya: 'Pancasila berfungsi sebagai pandangan hidup bangsa dan sebagai dasar negara. Peristiwa yang paling tepat menunjukkan fungsinya sebagai dasar negara adalah ....',
+          opsi: [
+            'Seorang ayah membiasakan anak-anaknya berdoa dan berbagi makanan dengan tetangga yang kekurangan',
+            'Warga satu gang bergantian menjenguk tetangga yang sedang dirawat di rumah sakit',
+            'Pelajar mendamaikan dua temannya yang berselisih karena salah paham di media sosial',
+            'Para pedagang pasar sepakat saling membantu ketika ada lapak anggota yang terbakar',
+            'Tim perancang peraturan mencoret pasal diskriminatif karena bertentangan dengan Pancasila'
+          ],
+          kunci: 4,
+          bahas: [
+            'Sebagai dasar negara, Pancasila menjadi landasan penyelenggaraan negara, termasuk tolok ukur isi peraturan perundang-undangan.',
+            'Mendidik anak, menjenguk tetangga, membantu sesama pedagang, dan mendamaikan teman merupakan pedoman tingkah laku sehari-hari, yaitu fungsi Pancasila sebagai pandangan hidup bangsa.'
+          ],
+          trik: 'Menyangkut hukum dan penyelenggaraan negara = dasar negara; menyangkut perilaku sehari-hari = pandangan hidup.'
+        },
+        {
+          id: 'twk-pancasila-25',
+          level: 'sedang',
+          tanya: 'Dalam sebuah diskusi, seorang peserta mengusulkan agar pemerintah menetapkan satu tafsir Pancasila yang wajib diterima semua orang dan melarang masyarakat mengkajinya secara kritis. Kelemahan paling mendasar dari usulan tersebut adalah ....',
+          opsi: [
+            'menempatkan Pancasila sebagai dasar negara, padahal Pancasila hanya pedoman pribadi',
+            'membuat nilai instrumental berlaku tetap, padahal yang boleh tetap hanya nilai praksis',
+            'mengambil alih kewenangan partai politik sebagai penafsir tunggal dasar negara',
+            'menghalangi masyarakat mengganti nilai dasar Pancasila yang sudah tidak sesuai zaman',
+            'menjadikan Pancasila ideologi tertutup yang maknanya dimonopoli penguasa'
+          ],
+          kunci: 4,
+          bahas: [
+            'Ciri ideologi terbuka ialah nilainya digali dari masyarakat dan penjabarannya dapat didiskusikan. Tafsir tunggal yang dipaksakan dan kebal kritik merupakan ciri ideologi tertutup.',
+            'Keterbukaan tidak berarti nilai dasar boleh diganti. Yang berkembang adalah penjabarannya, sehingga alasan tentang mengganti nilai dasar salah arah.',
+            'Partai politik tidak pernah menjadi penafsir tunggal, Pancasila bukan sekadar pedoman pribadi, dan yang bersifat tetap adalah nilai dasar, bukan nilai praksis.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-26',
+          level: 'sedang',
+          tanya: 'Pak Wirya mewarisi naskah kuno kerajaan. Kolektor luar negeri menawar sangat tinggi, tetapi ia memilih menyerahkan naskah itu kepada museum nasional dengan ganti rugi yang jauh lebih kecil. “Ini milik sejarah bangsa kita,” ujarnya. Keputusan Pak Wirya paling langsung mencerminkan sila ....',
+          opsi: [
+            'pertama, karena mensyukuri warisan leluhur sebagai karunia Tuhan yang harus dijaga',
+            'kedua, karena menghargai martabat kolektor asing sebagai sesama manusia',
+            'keempat, karena menerima keputusan museum tentang besarnya ganti rugi',
+            'ketiga, karena mendahulukan kepentingan bangsa di atas keuntungan pribadi',
+            'kelima, karena membagi keuntungan penjualan secara merata kepada masyarakat'
+          ],
+          kunci: 3,
+          bahas: [
+            'Tindakan inti Pak Wirya adalah melepas keuntungan pribadi demi kepentingan bangsa, yang ditegaskan oleh ucapannya. Itulah pengamalan sila Persatuan Indonesia.',
+            'Sila kelima terasa dekat karena ada pengorbanan materi, tetapi tidak ada pembagian keuntungan atau upaya pemerataan dalam kasus ini.',
+            'Tidak ada musyawarah, ibadah, atau pembelaan martabat seseorang yang menjadi pokok kejadian.'
+          ],
+          trik: 'Cari alasan tokoh, bukan hanya perbuatannya: alasan “demi bangsa” mengarah ke sila ketiga.'
+        },
+        {
+          id: 'twk-pancasila-27',
+          level: 'sulit',
+          tanya: 'Perhatikan empat peristiwa berikut.\n(1) DPRD menyusun perda bantuan hukum bagi warga miskin dengan sila kelima sebagai acuan.\n(2) Seorang pembeli mengembalikan uang kembalian yang berlebih kepada penjual.\n(3) Kementerian mengubah standar layanannya agar penyandang disabilitas dilayani setara.\n(4) Seorang mahasiswa berhenti menyebarkan kabar yang belum pasti benar.\nPengamalan Pancasila secara objektif ditunjukkan oleh peristiwa ....',
+          opsi: [
+            '(2) dan (4)',
+            '(1) dan (2)',
+            '(1) dan (3)',
+            '(3) dan (4)',
+            '(2) dan (3)'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pengamalan objektif adalah perwujudan Pancasila dalam penyelenggaraan negara, baik pembentukan hukum maupun kebijakan lembaga negara. Ini tampak pada penyusunan perda (1) dan perubahan standar layanan kementerian (3).',
+            'Pengamalan subjektif adalah perwujudan Pancasila dalam diri dan perilaku perseorangan. Ini tampak pada peristiwa (2) dan (4).',
+            'Kata “objektif” di sini tidak berarti jujur atau tidak memihak. Karena itu, kejujuran pembeli tidak membuat peristiwa (2) menjadi pengamalan objektif.'
+          ],
+          trik: 'Pelakunya negara melalui aturan atau kebijakan = objektif; pelakunya pribadi = subjektif.'
+        },
+        {
+          id: 'twk-pancasila-28',
+          level: 'sedang',
+          tanya: 'Seorang pembicara berkata, “Karena Hari Lahir Pancasila adalah 1 Juni, rumusan sila yang resmi berlaku adalah urutan dalam pidato 1 Juni 1945.” Berdasarkan Keputusan Presiden Nomor 24 Tahun 2016, tanggapan yang tepat adalah ....',
+          opsi: [
+            'keliru, sebab pidato 1 Juni tidak ada hubungannya dengan lahirnya Pancasila sebagai dasar negara',
+            'keliru, sebab 1 Juni adalah awal proses dan rumusan finalnya disepakati 18 Agustus 1945',
+            'benar, sebab keputusan itu mengganti urutan sila dalam Pembukaan UUD 1945',
+            'benar, sebab PPKI mengesahkan isi pidato 1 Juni tanpa perubahan apa pun',
+            'keliru, sebab Hari Lahir Pancasila seharusnya 22 Juni, yaitu ketika Panitia Sembilan menetapkan rumusan final'
+          ],
+          kunci: 1,
+          bahas: [
+            'Keputusan Presiden Nomor 24 Tahun 2016 menyebut rumusan 1 Juni, Piagam Jakarta 22 Juni, dan rumusan final 18 Agustus 1945 sebagai satu kesatuan proses lahirnya Pancasila sebagai dasar negara.',
+            'Penetapan hari lahir tidak mengubah rumusan resmi. Rumusan yang berlaku tetap yang tercantum dalam Pembukaan UUD 1945.',
+            'Tanggal 22 Juni menghasilkan Piagam Jakarta yang sila pertamanya kemudian diubah, sehingga belum final. Pidato 1 Juni pun jelas berhubungan karena di situlah nama Pancasila diperkenalkan.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-29',
+          level: 'mudah',
+          tanya: 'Sebuah kapal dagang asing karam di dekat pulau terpencil. Nelayan setempat segera menolong seluruh awaknya, memberi pakaian dan makanan, serta merawat yang terluka tanpa menanyakan kebangsaan atau keyakinan mereka. Tindakan para nelayan paling langsung mencerminkan nilai sila ....',
+          opsi: [
+            'Kemanusiaan yang adil dan beradab',
+            'Keadilan sosial bagi seluruh rakyat Indonesia',
+            'Persatuan Indonesia',
+            'Ketuhanan Yang Maha Esa',
+            'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan'
+          ],
+          kunci: 0,
+          bahas: [
+            'Menolong manusia yang terancam jiwanya tanpa membedakan asal-usul adalah inti sila kedua, yaitu mengakui martabat manusia yang sama.',
+            'Persatuan Indonesia kurang tepat karena yang ditolong adalah warga asing, sehingga dasarnya bukan ikatan kebangsaan.',
+            'Keadilan sosial menekankan pemerataan dan keseimbangan hak dalam masyarakat Indonesia, sedangkan peristiwa ini berupa pertolongan kemanusiaan.'
+          ]
+        },
+        {
+          id: 'twk-pancasila-30',
+          level: 'sulit',
+          tanya: 'Musyawarah sebuah desa dihadiri hampir semua kepala keluarga. Mereka sepakat bulat bahwa warga pendatang tidak boleh mengambil air bersih dari sumber milik desa. Tidak satu pun pendatang diundang. Penilaian yang paling tepat menurut nilai-nilai Pancasila adalah ....',
+          opsi: [
+            'dapat dibenarkan, karena keputusan yang dicapai secara mufakat selalu sesuai dengan sila keempat',
+            'dapat dibenarkan, karena persatuan warga asli lebih utama daripada kepentingan pendatang',
+            'tidak dapat dibenarkan, karena sila keempat mewajibkan setiap keputusan diambil melalui pemungutan suara',
+            'tidak dapat dibenarkan, karena urusan air bersih hanya boleh diputuskan oleh Pemerintah Pusat',
+            'tidak dapat dibenarkan, karena mufakat tetap harus sejalan dengan kemanusiaan dan keadilan'
+          ],
+          kunci: 4,
+          bahas: [
+            'Sila-sila Pancasila merupakan satu kesatuan. Cara yang tampak demokratis tidak membenarkan isi keputusan yang merampas kebutuhan dasar orang lain.',
+            'Musyawarah itu sendiri juga cacat karena pihak yang paling terdampak tidak dilibatkan.',
+            'Alasan bahwa mufakat selalu benar hanya melihat cara pengambilan keputusan dan melupakan “hikmat kebijaksanaan” serta nilai kemanusiaan dan keadilan.',
+            'Sila keempat justru mengutamakan musyawarah, bukan pemungutan suara. Urusan air minum pun tidak hanya menjadi kewenangan Pemerintah Pusat.'
+          ],
+          trik: 'Uji keputusan dari dua sisi: cara mengambilnya dan isinya.'
         }
       ]
     },
@@ -825,6 +1032,209 @@ window.SKD.tes.TWK = {
             'Opsi lain memasukkan unsur yang tidak ada dalam pasal, yaitu persaingan bebas, monopoli negara, liberalisme, atau sentralisasi ekonomi, dan ada pula yang mengubah frasa keseimbangan kemajuan dan kesatuan ekonomi nasional. Pasal 33 ayat (1) memang menyebut asas kekeluargaan, tetapi itu aturan tersendiri, bukan rumusan prinsip Pasal 33 ayat (4).'
           ],
           trik: 'Pasal 33 ayat 4 = demokrasi ekonomi: kebersamaan, efisiensi berkeadilan, berkelanjutan, wawasan lingkungan, kemandirian, keseimbangan.'
+        },
+        {
+          id: 'twk-uud-20',
+          level: 'sedang',
+          tanya: 'Presiden mempertimbangkan dua langkah. Pertama, mengurangi hukuman seorang terpidana yang putusannya sudah berkekuatan hukum tetap. Kedua, menghentikan proses penuntutan terhadap seorang terdakwa yang perkaranya masih berjalan. Menurut Pasal 14 UUD NRI Tahun 1945, kedua langkah itu berturut-turut adalah ....',
+          opsi: [
+            'grasi dengan pertimbangan DPR dan abolisi dengan pertimbangan MA',
+            'amnesti dengan pertimbangan DPR dan rehabilitasi dengan pertimbangan MA',
+            'grasi dengan pertimbangan MA dan abolisi dengan pertimbangan DPR',
+            'rehabilitasi dengan pertimbangan MA dan amnesti dengan pertimbangan DPR',
+            'abolisi dengan pertimbangan DPR dan grasi dengan pertimbangan MA'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pengurangan, perubahan, atau penghapusan pelaksanaan pidana bagi terpidana adalah grasi. Penghentian proses atau penuntutan perkara pidana adalah abolisi.',
+            'Pasal 14 ayat (1): grasi dan rehabilitasi dengan memperhatikan pertimbangan MA. Pasal 14 ayat (2): amnesti dan abolisi dengan memperhatikan pertimbangan DPR.',
+            'Pasangan “abolisi lalu grasi” memuat lembaga yang benar, tetapi urutannya terbalik terhadap dua langkah dalam soal.'
+          ],
+          trik: 'Yang berawalan “a” (amnesti, abolisi) ke DPR; grasi dan rehabilitasi ke MA.'
+        },
+        {
+          id: 'twk-uud-21',
+          level: 'mudah',
+          tanya: 'Badan Pemeriksa Keuangan telah selesai memeriksa pengelolaan keuangan negara. Menurut Pasal 23E UUD NRI Tahun 1945, hasil pemeriksaan itu diserahkan kepada ....',
+          opsi: [
+            'DPR, DPD, dan DPRD sesuai dengan kewenangannya',
+            'Komisi Pemberantasan Korupsi dan Kejaksaan Agung saja',
+            'MPR sebagai pemegang kedaulatan rakyat tertinggi',
+            'Mahkamah Agung untuk diputus kebenarannya',
+            'Presiden sebagai atasan Badan Pemeriksa Keuangan'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pasal 23E ayat (2): hasil pemeriksaan keuangan negara diserahkan kepada DPR, DPD, dan DPRD sesuai dengan kewenangannya.',
+            'BPK bersifat bebas dan mandiri, sehingga Presiden bukan atasannya.',
+            'Penegak hukum dapat menindaklanjuti temuan yang berunsur pidana, tetapi bukan penerima hasil pemeriksaan yang disebut Pasal 23E ayat (2).'
+          ]
+        },
+        {
+          id: 'twk-uud-22',
+          level: 'mudah',
+          tanya: 'Presiden menetapkan peraturan pemerintah pengganti undang-undang (perppu) karena kegentingan yang memaksa. Pada persidangan berikutnya, DPR tidak memberikan persetujuan. Akibatnya menurut Pasal 22 UUD NRI Tahun 1945, perppu tersebut ....',
+          opsi: [
+            'diajukan kepada MPR untuk diputus',
+            'tetap berlaku sampai masa jabatan Presiden berakhir',
+            'berubah menjadi peraturan pemerintah biasa',
+            'harus dicabut',
+            'sah menjadi undang-undang setelah tiga puluh hari'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 22 ayat (2) mewajibkan perppu mendapat persetujuan DPR dalam persidangan yang berikut. Ayat (3) menyatakan bahwa jika tidak disetujui, perppu itu harus dicabut.',
+            'Batas tiga puluh hari berasal dari Pasal 20 ayat (5). Ketentuan itu berlaku bagi RUU yang sudah disetujui bersama, bukan bagi perppu yang ditolak.',
+            'MPR tidak memiliki kewenangan memutus nasib perppu.'
+          ]
+        },
+        {
+          id: 'twk-uud-23',
+          level: 'sedang',
+          tanya: 'DPR dan Presiden menyetujui bersama sebuah rancangan undang-undang (RUU) pada 3 Maret. Hingga 10 April, Presiden belum menandatanganinya karena berubah pikiran tentang salah satu pasal. Status rancangan itu menurut UUD NRI Tahun 1945 adalah ....',
+          opsi: [
+            'gugur karena Presiden memiliki hak veto atas RUU yang sudah disetujui bersama',
+            'tertunda sampai Mahkamah Konstitusi memutus keberatan Presiden atas pasal tersebut',
+            'tidak boleh diajukan lagi dalam persidangan DPR masa itu',
+            'harus dibahas ulang oleh DPR bersama Presiden dari tahap awal',
+            'sah menjadi undang-undang dan wajib diundangkan'
+          ],
+          kunci: 4,
+          bahas: [
+            'Dari 3 Maret sampai 10 April sudah lewat 38 hari. Pasal 20 ayat (5): RUU yang telah disetujui bersama dan tidak disahkan Presiden dalam 30 hari sah menjadi undang-undang dan wajib diundangkan.',
+            'Presiden tidak memiliki hak veto setelah persetujuan bersama. Keberatan seharusnya disampaikan pada saat pembahasan.',
+            'Larangan mengajukan lagi dalam persidangan masa itu berlaku untuk RUU yang tidak mendapat persetujuan bersama (Pasal 20 ayat (3)).'
+          ],
+          trik: 'Cek dulu sudah ada persetujuan bersama atau belum: sudah = batas 30 hari, belum = tidak boleh diajukan lagi pada masa sidang itu.'
+        },
+        {
+          id: 'twk-uud-24',
+          level: 'sulit',
+          tanya: 'Lima permohonan berikut didaftarkan ke Mahkamah Konstitusi. Permohonan yang termasuk kewenangan Mahkamah Konstitusi menurut Pasal 24C UUD NRI Tahun 1945 adalah ....',
+          opsi: [
+            'Warga melaporkan hakim pengadilan negeri yang diduga bertemu diam-diam dengan pihak berperkara',
+            'DPD menggugat DPR karena kewenangan konstitusionalnya ikut membahas RUU diabaikan',
+            'Seorang pegawai meminta pembatalan keputusan kepala dinas tentang pemberhentian dirinya',
+            'Terdakwa memohon kasasi karena menilai pengadilan tinggi salah menerapkan hukum',
+            'Asosiasi pedagang meminta pembatalan peraturan presiden karena bertentangan dengan undang-undang'
+          ],
+          kunci: 1,
+          bahas: [
+            'DPD dan DPR adalah lembaga negara yang kewenangannya diberikan oleh UUD. Sengketa kewenangan di antara keduanya diputus MK berdasarkan Pasal 24C ayat (1).',
+            'Pengujian peraturan presiden terhadap undang-undang dan permohonan kasasi adalah kewenangan MA (Pasal 24A ayat (1)).',
+            'Dugaan pelanggaran perilaku hakim menjadi ranah pengawasan Komisi Yudisial (Pasal 24B), sedangkan keputusan pejabat tata usaha negara digugat melalui jalur peradilan tata usaha negara.',
+            'Peraturan presiden mudah mengecoh: objeknya memang peraturan, tetapi kedudukannya di bawah undang-undang.'
+          ]
+        },
+        {
+          id: 'twk-uud-25',
+          level: 'sedang',
+          tanya: 'Mahkamah Agung kekurangan hakim agung. Seorang pejabat menyarankan agar Presiden langsung mengangkat hakim tinggi yang dinilai terbaik supaya cepat. Saran itu tidak sesuai dengan UUD NRI Tahun 1945 karena calon hakim agung harus ....',
+          opsi: [
+            'diusulkan Mahkamah Konstitusi, disetujui MPR, lalu ditetapkan Presiden',
+            'diusulkan DPR, disetujui Presiden, lalu ditetapkan Komisi Yudisial',
+            'diusulkan Mahkamah Agung, disetujui Komisi Yudisial, lalu ditetapkan oleh Ketua DPR',
+            'diusulkan Presiden, disetujui DPD, lalu ditetapkan Mahkamah Agung',
+            'diusulkan Komisi Yudisial, disetujui DPR, lalu ditetapkan Presiden'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pasal 24A ayat (3): calon hakim agung diusulkan Komisi Yudisial kepada DPR untuk mendapatkan persetujuan, lalu ditetapkan sebagai hakim agung oleh Presiden.',
+            'Ketiga lembaga itu terlibat agar tidak ada satu cabang kekuasaan yang menentukan sendiri susunan Mahkamah Agung.',
+            'Pola “masing-masing mengajukan tiga orang” berlaku untuk hakim konstitusi, bukan hakim agung.'
+          ]
+        },
+        {
+          id: 'twk-uud-26',
+          level: 'sulit',
+          tanya: 'Seorang peneliti membuka naskah UUD 1945 yang berlaku pada satu waktu tertentu. Naskah itu sudah memuat Pasal 28A sampai 28J tentang hak asasi manusia, tetapi belum mengenal Mahkamah Konstitusi dan masih mencantumkan Dewan Pertimbangan Agung. Naskah tersebut berlaku ....',
+          opsi: [
+            'sebelum Perubahan Pertama',
+            'setelah Perubahan Kedua dan sebelum Perubahan Ketiga',
+            'setelah Perubahan Keempat',
+            'setelah Perubahan Ketiga dan sebelum Perubahan Keempat',
+            'setelah Perubahan Pertama dan sebelum Perubahan Kedua'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pasal 28A–28J masuk melalui Perubahan Kedua (18 Agustus 2000), jadi naskah itu berlaku setelah perubahan tersebut.',
+            'Mahkamah Konstitusi diatur melalui Perubahan Ketiga (9 November 2001). Karena belum ada, naskah itu berlaku sebelum Perubahan Ketiga.',
+            'Dewan Pertimbangan Agung baru dihapus melalui Perubahan Keempat (2002). Petunjuk ini cocok, tetapi tidak cukup untuk menentukan jawaban karena dewan itu juga masih ada setelah Perubahan Ketiga.'
+          ],
+          trik: 'Petunjuk “sudah ada” memberi batas bawah, petunjuk “belum ada” memberi batas atas.'
+        },
+        {
+          id: 'twk-uud-27',
+          level: 'mudah',
+          tanya: 'Seorang menteri berencana memungut pajak baru dari pemilik sepeda hanya berdasarkan surat edaran kementerian. Ditinjau dari UUD NRI Tahun 1945, rencana tersebut ....',
+          opsi: [
+            'sesuai, asalkan hasilnya disetorkan seluruhnya ke kas negara',
+            'tidak sesuai, karena pajak hanya boleh dipungut oleh pemerintah daerah',
+            'tidak sesuai, karena pajak harus diatur dengan undang-undang',
+            'sesuai, karena setiap warga negara wajib ikut membiayai kebutuhan negara',
+            'tidak sesuai, karena pajak harus ditetapkan langsung oleh MPR'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pasal 23A: pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang. Surat edaran bukan undang-undang.',
+            'Maknanya, beban yang dipaksakan kepada rakyat harus disetujui wakil rakyat melalui pembentukan undang-undang.',
+            'Kewajiban warga membayar pajak dan penyetoran ke kas negara tidak menghapus keharusan adanya dasar undang-undang.'
+          ]
+        },
+        {
+          id: 'twk-uud-28',
+          level: 'sedang',
+          tanya: 'Menjelang akhir tahun, DPR tidak menyetujui rancangan anggaran pendapatan dan belanja negara (RAPBN) yang diajukan Presiden untuk tahun berikutnya. Agar pemerintahan tetap berjalan, langkah yang sesuai dengan UUD NRI Tahun 1945 adalah ....',
+          opsi: [
+            'Pemerintah menjalankan APBN tahun yang lalu',
+            'Presiden memberlakukan RAPBN tersebut dengan keputusan presiden',
+            'Badan Pemeriksa Keuangan menetapkan batas belanja sementara',
+            'Presiden membubarkan DPR lalu menyelenggarakan pemilihan umum baru',
+            'DPD mengambil alih pembahasan dan menetapkan APBN pengganti'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pasal 23 ayat (3): apabila DPR tidak menyetujui RAPBN yang diusulkan Presiden, Pemerintah menjalankan APBN tahun yang lalu.',
+            'DPD hanya memberi pertimbangan atas RUU APBN (Pasal 22D ayat (2) dan Pasal 23 ayat (2)), tidak menetapkannya.',
+            'Presiden tidak dapat membubarkan DPR (Pasal 7C), dan BPK bertugas memeriksa, bukan menetapkan anggaran.'
+          ]
+        },
+        {
+          id: 'twk-uud-29',
+          level: 'sulit',
+          tanya: 'Pemerintah merundingkan perjanjian internasional tentang pengelolaan limbah lintas negara. Perjanjian itu akan membebani keuangan negara dalam jangka panjang, berdampak luas bagi masyarakat, dan mengharuskan perubahan undang-undang. Menteri berpendapat perjanjian cukup disahkan Presiden karena urusan luar negeri adalah kekuasaan eksekutif. Penilaian yang tepat adalah ....',
+          opsi: [
+            'pendapat itu keliru karena perjanjian internasional hanya dapat dibuat atas usul DPD',
+            'pendapat itu keliru karena perjanjian semacam ini harus disahkan dalam sidang MPR',
+            'pendapat itu benar asalkan Presiden terlebih dahulu memperhatikan pertimbangan Mahkamah Agung',
+            'pendapat itu keliru karena perjanjian semacam ini harus mendapat persetujuan DPR',
+            'pendapat itu benar karena Presiden adalah kepala negara yang mewakili Indonesia di luar negeri'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 11 ayat (2): perjanjian internasional yang berakibat luas dan mendasar bagi kehidupan rakyat terkait beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang, harus dengan persetujuan DPR.',
+            'Presiden memang mewakili negara, tetapi kekuasaan itu dibatasi oleh Pasal 11.',
+            'Pertimbangan MA berlaku untuk grasi dan rehabilitasi, sedangkan MPR dan DPD tidak berperan dalam pengesahan perjanjian internasional menurut Pasal 11.'
+          ],
+          trik: 'Bedakan “persetujuan” DPR (perang, damai, perjanjian) dari “pertimbangan” DPR (duta, amnesti, abolisi).'
+        },
+        {
+          id: 'twk-uud-30',
+          level: 'sedang',
+          tanya: 'Sepasang orang tua tidak menyekolahkan anaknya di sekolah dasar. Alasannya, “Pendidikan itu hak. Kalau hak, boleh tidak dipakai.” Tanggapan yang paling tepat berdasarkan Pasal 31 UUD NRI Tahun 1945 adalah ....',
+          opsi: [
+            'semua jenjang sampai perguruan tinggi wajib diikuti karena pendidikan adalah hak setiap warga',
+            'kewajiban itu hanya berlaku bagi pemerintah, yaitu menyediakan gedung sekolah dan guru',
+            'alasan itu benar karena UUD hanya mengatur hak atas pendidikan, bukan kewajiban mengikutinya',
+            'pendidikan dasar wajib diikuti, tetapi biayanya sepenuhnya menjadi tanggungan orang tua',
+            'pendidikan dasar juga wajib diikuti warga negara, dan pemerintah wajib membiayainya'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pasal 31 ayat (1) memang menyatakan pendidikan sebagai hak, tetapi ayat (2) menambahkan: setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya.',
+            'Jadi, ada dua kewajiban yang berpasangan, yaitu kewajiban warga mengikuti dan kewajiban pemerintah membiayai.',
+            'Kewajiban dalam Pasal 31 ayat (2) menyebut pendidikan dasar, bukan semua jenjang sampai perguruan tinggi.'
+          ]
         }
       ]
     },
@@ -1226,6 +1636,209 @@ window.SKD.tes.TWK = {
             'Ajakan memboikot produk berbasis suku berpotensi memecah belah persatuan dan melanggar prinsip Bhinneka Tunggal Ika.',
             'Sikap terbaik adalah tidak memperluas penyebaran, melaporkan konten melalui saluran resmi, dan mengedukasi warga agar menolak provokasi kebencian.',
             'Membagikan atau membalas dengan ejekan justru memperkeruh konflik; diam tidak meredam penyebaran hoaks; saran membeli produk daerah sendiri mengarah pada chauvinisme kedaerahan.'
+          ]
+        },
+        {
+          id: 'twk-nkri-20',
+          level: 'mudah',
+          tanya: 'Dalam sebuah pidato, seorang bupati menyatakan bahwa otonomi seluas-luasnya membuat kabupatennya memiliki kedaulatan sendiri seperti negara bagian. Pernyataan itu keliru karena dalam negara kesatuan ....',
+          opsi: [
+            'hanya provinsi yang memiliki kedaulatan, sedangkan kabupaten/kota tidak',
+            'kewenangan daerah berasal dari penyerahan urusan oleh Pemerintah Pusat',
+            'daerah tidak memiliki kewenangan apa pun untuk mengatur rumah tangganya sendiri',
+            'kedaulatan dibagi rata antara Pemerintah Pusat, provinsi, dan kabupaten/kota',
+            'setiap daerah baru berdaulat setelah memiliki undang-undang dasar sendiri'
+          ],
+          kunci: 1,
+          bahas: [
+            'Dalam negara kesatuan, kedaulatan hanya satu. Daerah menjalankan otonomi atas urusan yang diserahkan Pemerintah Pusat (desentralisasi).',
+            'Negara bagian dalam negara serikat memiliki kewenangan asli dan lazimnya konstitusi sendiri. Kabupaten di Indonesia tidak demikian.',
+            'Menyatakan daerah tidak memiliki kewenangan apa pun juga salah, sebab Pasal 18 UUD NRI Tahun 1945 memberi daerah otonomi seluas-luasnya.'
+          ]
+        },
+        {
+          id: 'twk-nkri-21',
+          level: 'sedang',
+          tanya: 'Perhatikan dua peristiwa berikut.\n(1) Gubernur membina dan mengawasi pemerintahan kabupaten/kota atas nama Pemerintah Pusat.\n(2) Sebuah kabupaten mengerjakan sebagian program kementerian dengan dana pusat, lalu mempertanggungjawabkan hasilnya kepada kementerian karena urusan itu tetap milik pusat.\nMenurut UU Nomor 23 Tahun 2014, kedua peristiwa itu berturut-turut merupakan ....',
+          opsi: [
+            'dekonsentrasi dan desentralisasi',
+            'tugas pembantuan dan dekonsentrasi',
+            'dekonsentrasi dan tugas pembantuan',
+            'desentralisasi dan dekonsentrasi',
+            'desentralisasi dan tugas pembantuan'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pada peristiwa (1), gubernur bertindak sebagai wakil Pemerintah Pusat atas sebagian urusan pusat yang dilimpahkan kepadanya, yaitu dekonsentrasi.',
+            'Peristiwa (2) adalah penugasan kepada daerah otonom untuk melaksanakan sebagian urusan yang tetap milik pusat, yaitu tugas pembantuan.',
+            'Desentralisasi tidak cocok untuk keduanya karena desentralisasi berarti urusan diserahkan kepada daerah otonom sehingga menjadi urusan daerah itu sendiri.'
+          ],
+          trik: 'Diserahkan = desentralisasi, dilimpahkan = dekonsentrasi, ditugaskan = tugas pembantuan.'
+        },
+        {
+          id: 'twk-nkri-22',
+          level: 'sedang',
+          tanya: 'Sebuah tempat pengolahan sampah melayani dua kabupaten dalam satu provinsi, dan dampaknya dirasakan warga kedua kabupaten. Kedua bupati sama-sama merasa berwenang mengelolanya. Berdasarkan kriteria pembagian urusan konkuren dalam UU Nomor 23 Tahun 2014, kewenangan itu seharusnya berada pada ....',
+          opsi: [
+            'pemerintah kabupaten tempat fasilitas itu dibangun',
+            'pemerintah kabupaten yang jumlah penduduknya lebih besar',
+            'pemerintah desa di sekitar lokasi',
+            'pemerintah daerah provinsi',
+            'Pemerintah Pusat'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 13 ayat (3) UU Nomor 23 Tahun 2014: urusan yang lokasi, pengguna, atau manfaat dan dampak negatifnya lintas kabupaten/kota menjadi kewenangan daerah provinsi.',
+            'Pemerintah Pusat berwenang bila jangkauannya lintas provinsi atau lintas negara, atau bila urusannya strategis bagi kepentingan nasional. Kasus ini masih dalam satu provinsi.',
+            'Lokasi bangunan saja tidak menentukan, sebab pengguna dan dampaknya melampaui satu kabupaten.'
+          ],
+          trik: 'Ukur jangkauan dampaknya: dalam satu kabupaten, lintas kabupaten (provinsi), atau lintas provinsi (pusat).'
+        },
+        {
+          id: 'twk-nkri-23',
+          level: 'mudah',
+          tanya: 'Pada awal 1948, pasukan Divisi Siliwangi harus meninggalkan kantong-kantong gerilyanya di Jawa Barat dan berpindah ke wilayah Republik di Jawa Tengah dan Yogyakarta. Perpindahan yang dikenal sebagai “hijrah” ini merupakan akibat dari ....',
+          opsi: [
+            'Persetujuan Roem-Royen',
+            'Konferensi Meja Bundar',
+            'Perjanjian Linggarjati',
+            'Perjanjian New York',
+            'Perjanjian Renville'
+          ],
+          kunci: 4,
+          bahas: [
+            'Perjanjian Renville ditandatangani pada 17 Januari 1948. Republik harus menarik pasukannya dari daerah yang dikuasai Belanda, sehingga pasukan Siliwangi berhijrah.',
+            'Linggarjati ditandatangani lebih awal (25 Maret 1947), sedangkan Roem-Royen (7 Mei 1949) justru membuka jalan kembalinya pemerintah Republik ke Yogyakarta.',
+            'Konferensi Meja Bundar (1949) menghasilkan pengakuan kedaulatan, dan Perjanjian New York (1962) menyangkut Irian Barat.'
+          ]
+        },
+        {
+          id: 'twk-nkri-24',
+          level: 'sedang',
+          tanya: 'Setelah menduduki Yogyakarta dan menawan para pemimpin Republik pada Desember 1948, Belanda menyatakan bahwa Republik Indonesia sudah tidak ada. Fakta sejarah yang membantah pernyataan itu adalah ....',
+          opsi: [
+            'pemerintahan Republik tetap dijalankan oleh pemerintah darurat di Sumatra',
+            'Belanda sudah mengakui kedaulatan Republik Indonesia Serikat sebelum serangan itu',
+            'seluruh wilayah Jawa Barat sudah dikembalikan kepada Republik melalui perundingan',
+            'ibu kota Republik sudah dipindahkan ke Makassar sebelum Yogyakarta diduduki',
+            'Republik Indonesia sudah menjadi anggota Perserikatan Bangsa-Bangsa sejak awal 1948'
+          ],
+          kunci: 0,
+          bahas: [
+            'Pemerintahan Darurat Republik Indonesia dipimpin Sjafruddin Prawiranegara di Sumatra Barat. Karena pemerintahan tetap berjalan, Republik tidak pernah terputus keberadaannya.',
+            'Pengakuan kedaulatan baru terjadi pada 27 Desember 1949, dan Indonesia baru menjadi anggota PBB pada 1950, jadi keduanya sesudah serangan itu.',
+            'Makassar adalah pusat Negara Indonesia Timur, bukan ibu kota Republik. Jawa Barat saat itu berada di luar wilayah Republik akibat Perjanjian Renville.'
+          ]
+        },
+        {
+          id: 'twk-nkri-25',
+          level: 'sulit',
+          tanya: 'Pada awal 1950, beberapa negara bagian RIS membubarkan diri dan bergabung ke Negara Bagian Republik Indonesia di Yogyakarta. Mosi Integral yang diajukan Mohammad Natsir di parlemen RIS pada 3 April 1950 menawarkan jalan yang berbeda, yaitu ....',
+          opsi: [
+            'RIS dipertahankan, tetapi jumlah negara bagiannya dikurangi menjadi empat saja',
+            'rakyat setiap negara bagian memilih merdeka atau bergabung melalui referendum',
+            'seluruh negara bagian, termasuk Republik Indonesia, bersama-sama membentuk negara kesatuan',
+            'Presiden mengeluarkan dekret untuk memberlakukan kembali UUD 1945',
+            'seluruh negara bagian menyerahkan wilayahnya kepada Republik Indonesia Yogyakarta sebagai pemenang'
+          ],
+          kunci: 2,
+          bahas: [
+            'Gagasan Natsir bersifat integral: semua negara bagian berkedudukan sama dan melebur bersama ke dalam negara kesatuan. Negara Bagian Republik Indonesia di Yogyakarta pun ikut melebur.',
+            'Karena tidak ada pihak yang diperlakukan sebagai pemenang atau yang kalah, mosi itu dapat diterima parlemen dan menjadi pedoman pemerintah Hatta menuju negara kesatuan pada 17 Agustus 1950.',
+            'Menyerahkan wilayah kepada Republik Indonesia Yogyakarta adalah pola penggabungan satu per satu yang sudah berlangsung, bukan isi khas mosi ini.',
+            'Dekret untuk kembali ke UUD 1945 baru terjadi pada 5 Juli 1959.'
+          ]
+        },
+        {
+          id: 'twk-nkri-26',
+          level: 'sulit',
+          tanya: 'Dua gerakan mengguncang RIS pada 1950: Angkatan Perang Ratu Adil (APRA) di Bandung pada Januari dan gerakan Andi Azis di Makassar pada April. Persamaan pokok tuntutan kedua gerakan itu adalah ....',
+          opsi: [
+            'mengganti Pancasila dengan paham komunis melalui perebutan kekuasaan',
+            'mempertahankan negara bagian dalam susunan federal',
+            'mendirikan negara yang berdasarkan hukum agama',
+            'menuntut pembagian keuangan pusat dan daerah yang lebih adil kepada Kabinet Djuanda',
+            'memproklamasikan republik merdeka yang terpisah dari RIS'
+          ],
+          kunci: 1,
+          bahas: [
+            'APRA pimpinan Westerling menuntut agar Negara Pasundan dihormati dan APRA diakui sebagai tentaranya. Andi Azis menolak masuknya pasukan APRIS dari TNI dan ingin mempertahankan Negara Indonesia Timur.',
+            'Memproklamasikan republik yang terpisah adalah ciri Republik Maluku Selatan, sehingga sering tertukar dengan gerakan Andi Azis karena sama-sama di Indonesia timur pada April 1950.',
+            'Negara berdasarkan hukum agama adalah tujuan DI/TII, sedangkan ketidakpuasan terhadap pembagian keuangan dan Kabinet Djuanda terkait dengan PRRI/Permesta pada akhir 1950-an.'
+          ]
+        },
+        {
+          id: 'twk-nkri-27',
+          level: 'sulit',
+          tanya: 'Petugas patroli Indonesia menemukan dua kapal berbendera asing pada jarak 150 mil laut dari garis pangkal, di dalam Zona Ekonomi Eksklusif (ZEE) Indonesia. Kapal pertama hanya berlayar melintas. Kapal kedua menangkap ikan tanpa izin. Sikap yang sesuai dengan hukum laut adalah ....',
+          opsi: [
+            'menyerahkan keduanya kepada negara bendera karena ZEE termasuk laut lepas',
+            'mengusir kapal pertama dan meminta kapal kedua membagi hasil tangkapannya',
+            'tidak menindak keduanya karena jaraknya sudah melewati 12 mil laut',
+            'menindak keduanya karena ZEE adalah wilayah kedaulatan penuh Indonesia',
+            'menghormati pelayaran kapal pertama dan menindak kapal kedua'
+          ],
+          kunci: 4,
+          bahas: [
+            'Di ZEE, Indonesia memiliki hak berdaulat atas sumber daya alam, termasuk ikan. Penangkapan ikan tanpa izin melanggar hak itu dan dapat ditindak (UU Nomor 5 Tahun 1983 Pasal 4 dan UNCLOS 1982 Pasal 56).',
+            'Kebebasan pelayaran dan penerbangan internasional tetap diakui di ZEE, sehingga kapal yang hanya melintas tidak boleh diusir.',
+            'Menganggap ZEE sebagai wilayah kedaulatan penuh adalah kekeliruan umum. Kedaulatan penuh berlaku sampai laut teritorial 12 mil laut, sedangkan di ZEE yang berlaku adalah hak berdaulat yang terbatas.'
+          ],
+          trik: '“Kedaulatan” di laut teritorial, “hak berdaulat” atas sumber daya di ZEE.'
+        },
+        {
+          id: 'twk-nkri-28',
+          level: 'sedang',
+          tanya: 'Di Papua, bakal calon gubernur harus memperoleh pertimbangan dan persetujuan Majelis Rakyat Papua. Seorang warga provinsi lain menganggap aturan ini melanggar prinsip negara kesatuan karena tidak berlaku di semua daerah. Anggapan itu kurang tepat karena ....',
+          opsi: [
+            'aturan tersebut merupakan hukum adat yang tidak memerlukan dasar undang-undang',
+            'Papua berstatus negara bagian yang berhak menyusun aturan pemilihannya sendiri',
+            'setiap provinsi bebas menambah syarat calon gubernur melalui peraturan gubernur',
+            'UUD mengakui satuan pemerintahan daerah yang bersifat khusus dengan undang-undang',
+            'gubernur di Papua diangkat langsung oleh majelis itu tanpa melalui pemilihan kepala daerah'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 18B ayat (1) UUD NRI Tahun 1945: negara mengakui dan menghormati satuan pemerintahan daerah yang bersifat khusus atau istimewa yang diatur dengan undang-undang.',
+            'Kewenangan Majelis Rakyat Papua diatur dalam Pasal 20 UU Nomor 21 Tahun 2001 yang telah diubah dengan UU Nomor 2 Tahun 2021. Jadi, dasarnya undang-undang nasional, bukan hukum adat atau peraturan gubernur.',
+            'Papua tetap provinsi dalam NKRI. Gubernurnya tetap dipilih melalui pemilihan kepala daerah, sedangkan majelis itu memberi pertimbangan dan persetujuan atas bakal calon.'
+          ]
+        },
+        {
+          id: 'twk-nkri-29',
+          level: 'mudah',
+          tanya: 'Panitia pawai kemerdekaan di sebuah kota yang warganya berasal dari banyak suku ingin menampilkan semangat Bhinneka Tunggal Ika. Rancangan yang paling sesuai adalah ....',
+          opsi: [
+            'satu barisan bersama dengan ragam busana daerah pilihan peserta',
+            'satu barisan tanpa unsur budaya daerah agar tidak ada yang merasa berbeda',
+            'barisan khusus penduduk asli, sedangkan pendatang diminta menjadi penonton',
+            'satu barisan dengan busana suku terbanyak agar tampak seragam dan kompak',
+            'barisan terpisah yang dinilai untuk menentukan suku dengan budaya paling unggul'
+          ],
+          kunci: 0,
+          bahas: [
+            'Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Ragam busana menunjukkan perbedaan, dan barisan bersama menunjukkan persatuan.',
+            'Mewajibkan busana suku terbanyak atau menghapus unsur daerah memang tampak rukun, tetapi itu penyeragaman, bukan persatuan dalam keberagaman.',
+            'Melombakan keunggulan budaya antarsuku atau menyisihkan pendatang justru menanamkan perpecahan.'
+          ],
+          trik: 'Jawaban harus memuat dua unsur sekaligus: perbedaan dihargai dan persatuan dijaga.'
+        },
+        {
+          id: 'twk-nkri-30',
+          level: 'sedang',
+          tanya: 'Sengketa Irian Barat diselesaikan antara lain melalui Perjanjian New York, 15 Agustus 1962. Urutan peristiwa yang sesuai dengan pelaksanaan perjanjian tersebut adalah ....',
+          opsi: [
+            'Belanda menyerahkan kepada UNTEA → Pepera → UNTEA menyerahkan kepada Indonesia',
+            'Pepera → Belanda menyerahkan kepada UNTEA → UNTEA menyerahkan kepada Indonesia',
+            'Belanda menyerahkan kepada Indonesia → Indonesia menyerahkan kepada UNTEA → Pepera',
+            'UNTEA menyerahkan kepada Belanda → Pepera → Belanda menyerahkan kepada Indonesia',
+            'Belanda menyerahkan kepada UNTEA → UNTEA menyerahkan kepada Indonesia → Pepera'
+          ],
+          kunci: 4,
+          bahas: [
+            'Belanda menyerahkan pemerintahan Irian Barat kepada UNTEA, badan pemerintahan sementara PBB, pada 1 Oktober 1962.',
+            'UNTEA menyerahkannya kepada Indonesia pada 1 Mei 1963. Sesudah itu, Indonesia melaksanakan Penentuan Pendapat Rakyat (Pepera) pada 1969.',
+            'Urutan yang menempatkan Pepera sebelum penyerahan kepada Indonesia keliru, sebab Pepera berlangsung sekitar enam tahun setelah Indonesia mengelola wilayah itu.'
           ]
         }
       ]
@@ -1630,6 +2243,210 @@ window.SKD.tes.TWK = {
             'Pustaka A lulus uji yang sama dan lebih murah; memilihnya berdasarkan data, lalu berkontribusi ke komunitasnya, memperkuat ekosistem teknologi dalam negeri secara sehat.',
             'A memilih karena merek asing; C mengabaikan uji; D memilih isolasi yang tidak efisien; E menyembunyikan data dan merugikan perusahaan.'
           ]
+        },
+        {
+          id: 'twk-belanegara-20',
+          level: 'sedang',
+          tanya: 'Yoga, ASN berusia 27 tahun, mendaftar secara sukarela dan lulus seleksi calon Komponen Cadangan. Ia akan menjalani pelatihan dasar kemiliteran selama tiga bulan. Kepala bagiannya berkata, “Kalau ikut, kamu harus mundur dulu dari kantor ini.”\nPenilaian yang tepat atas pernyataan kepala bagian tersebut menurut UU No. 23 Tahun 2019 adalah ....',
+          opsi: [
+            'Benar, sebab anggota Komponen Cadangan berubah status menjadi prajurit aktif TNI sejak lulus seleksi',
+            'Keliru, sebab pelatihan dasar kemiliteran hanya dilakukan di luar jam kerja sehingga tugas kantor tidak terganggu',
+            'Keliru, sebab Yoga tetap menjadi ASN, tetapi seluruh hak ketenagakerjaannya dihentikan selama pelatihan',
+            'Benar, sebab ASN hanya boleh menjadi Komponen Pendukung dan tidak boleh mendaftar sebagai Komponen Cadangan',
+            'Keliru, sebab selama pelatihan hubungan kerja Yoga tidak putus dan hak ketenagakerjaannya tetap diberikan'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pasal 37 ayat (1) UU No. 23 Tahun 2019: calon Komponen Cadangan dari unsur ASN dan pekerja/buruh tetap memperoleh hak ketenagakerjaannya selama pelatihan, dan pelatihan itu tidak menyebabkan putusnya hubungan kerja.',
+            'Komponen Cadangan bukan prajurit aktif TNI. Pada masa tidak aktif, anggotanya kembali ke pekerjaan atau profesi semula.',
+            'Anggapan bahwa haknya dihentikan selama pelatihan juga salah karena undang-undang justru menjamin hak itu tetap diperoleh. Setiap warga negara yang memenuhi syarat, termasuk ASN, berhak mendaftar.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-21',
+          level: 'mudah',
+          tanya: 'Dalam waktu bersamaan, jaringan listrik sebuah provinsi perbatasan lumpuh akibat serangan siber, berita bohong tentang pemerintah disebarkan secara masif, dan pasukan bersenjata asing menyusup melewati garis batas. Ketiganya dikendalikan oleh pihak yang sama.\nMenurut penggolongan dalam UU No. 23 Tahun 2019, rangkaian peristiwa tersebut merupakan ancaman ....',
+          opsi: [
+            'hibrida',
+            'nonmiliter',
+            'separatis',
+            'ideologis',
+            'militer'
+          ],
+          kunci: 0,
+          bahas: [
+            'UU No. 23 Tahun 2019 menggolongkan ancaman menjadi ancaman militer, nonmiliter, dan hibrida. Penjelasan Pasal 4 menyebut ancaman hibrida sebagai keterpaduan antara ancaman militer dan nonmiliter.',
+            'Penyusupan pasukan bersenjata adalah unsur militer, sedangkan berita bohong dan pelumpuhan layanan umum adalah unsur nonmiliter. Keduanya dijalankan secara terpadu oleh satu pihak.',
+            'Jawaban “militer” atau “nonmiliter” saja hanya menangkap sebagian dari peristiwa itu. “Ideologis” dan “separatis” bukan golongan ancaman dalam Pasal 4 ayat (2).'
+          ],
+          trik: 'Kalau unsur bersenjata dan unsur tak bersenjata dipakai bersamaan oleh satu pengendali, jawabannya ancaman hibrida.'
+        },
+        {
+          id: 'twk-belanegara-22',
+          level: 'sulit',
+          tanya: 'Sebuah kapal milik perusahaan pelayaran swasta telah ditetapkan sebagai Komponen Pendukung. Ketika sebagian wilayah Indonesia berada dalam keadaan perang, Presiden menyatakan mobilisasi dengan persetujuan DPR. Pemerintah memutuskan kapal itu termasuk yang dikenai mobilisasi.\nPernyataan yang sesuai dengan UU No. 23 Tahun 2019 adalah ....',
+          opsi: [
+            'Kapal otomatis menjadi bagian Komponen Utama karena digunakan bersama TNI di bawah kendali Panglima TNI',
+            'Kapal dapat langsung dimobilisasi sebagai Komponen Pendukung karena mobilisasi berlaku sama bagi semua komponen',
+            'Status kapal harus ditingkatkan dahulu menjadi Komponen Cadangan, sedangkan kepemilikannya tetap pada perusahaan',
+            'Kepemilikan kapal beralih kepada negara sejak mobilisasi dinyatakan dan tidak dikembalikan setelah demobilisasi',
+            'Kapal milik swasta tidak dapat dikenai mobilisasi karena mobilisasi hanya berlaku bagi warga negara yang mendaftar'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pasal 64: mobilisasi dikenakan terhadap Komponen Cadangan; Komponen Pendukung yang dikenai mobilisasi **harus ditingkatkan statusnya** menjadi Komponen Cadangan.',
+            'Pasal 67 ayat (4): penggunaan sarana milik swasta saat mobilisasi tidak memutus hubungan kepemilikan dengan pemiliknya. Setelah demobilisasi, sarana itu wajib dikembalikan.',
+            'Komponen Cadangan bukan hanya warga negara, melainkan juga sumber daya alam, sumber daya buatan, serta sarana dan prasarana nasional. Karena itu, kapal swasta dapat termasuk di dalamnya.',
+            'Komponen Utama hanya TNI. Dipakai bersama TNI tidak mengubah kapal itu menjadi Komponen Utama.'
+          ],
+          trik: 'Ingat tangganya: Pendukung harus naik menjadi Cadangan sebelum dimobilisasi, sedangkan Komponen Utama selalu TNI.'
+        },
+        {
+          id: 'twk-belanegara-23',
+          level: 'sedang',
+          tanya: 'Selebaran tanpa nama di sebuah kecamatan berbunyi, “Semua pemuda berusia 18–35 tahun wajib menjadi anggota Komponen Cadangan. Yang menolak akan dipidana.” Banyak orang tua menjadi cemas. Sebagai petugas kecamatan, Anda diminta meluruskan isi selebaran itu.\nPenjelasan yang paling tepat adalah ....',
+          opsi: [
+            'Rentang usia itu salah karena Komponen Cadangan hanya diisi oleh purnawirawan TNI dan anggota Polri',
+            'Komponen Cadangan bersifat sukarela sehingga anggota yang sudah ditetapkan pun bebas menolak panggilan mobilisasi kapan saja',
+            'Kewajiban itu hanya berlaku bagi pemuda yang belum bekerja karena pekerja dan mahasiswa tidak boleh mendaftar',
+            'Rentang usia itu adalah syarat pendaftar; keikutsertaannya sukarela, dan panggilan mobilisasi hanya mengikat yang sudah menjadi anggota',
+            'Selebaran itu benar karena UUD NRI Tahun 1945 mewajibkan setiap warga negara ikut dalam usaha pertahanan negara sehingga pemuda tidak dapat menolak'
+          ],
+          kunci: 3,
+          bahas: [
+            'Pasal 28 ayat (2) UU No. 23 Tahun 2019 menyatakan keikutsertaan warga negara dalam Komponen Cadangan bersifat **sukarela**. Usia 18–35 tahun adalah syarat bagi pendaftar, bukan batas wajib ikut.',
+            'Setelah ditetapkan sebagai anggota, barulah timbul kewajiban, antara lain memenuhi panggilan mobilisasi. Jadi, anggapan bahwa anggota bebas menolak panggilan itu keliru.',
+            'Hak dan kewajiban bela negara dalam UUD tidak sama dengan wajib menjadi Komponen Cadangan. Bela negara juga diwujudkan lewat pendidikan kewarganegaraan dan pengabdian sesuai dengan profesi.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-24',
+          level: 'sedang',
+          tanya: 'Pada Desember 1948, Yogyakarta diduduki Belanda dan para pemimpin Republik ditawan. Pemerintahan dilanjutkan oleh PDRI di Sumatra, Jenderal Soedirman memimpin gerilya di Jawa, dan L.N. Palar memperjuangkan Indonesia di Perserikatan Bangsa-Bangsa.\nPelajaran bela negara yang paling tepat ditarik dari rangkaian peristiwa itu adalah ....',
+          opsi: [
+            'Dukungan luar negeri lebih menentukan daripada kemampuan bangsa sendiri untuk bertahan',
+            'Perjuangan pemerintahan, bersenjata, dan diplomasi saling menguatkan dalam mempertahankan negara',
+            'Perjuangan bersenjata menjadi satu-satunya penentu, sedangkan diplomasi hanya pelengkap tanpa pengaruh',
+            'Kedaulatan negara berakhir ketika ibu kota diduduki dan para pemimpinnya ditawan musuh',
+            'Pemerintahan darurat sebaiknya dipegang militer agar perlawanan berada dalam satu kendali'
+          ],
+          kunci: 1,
+          bahas: [
+            'Tiga bentuk perjuangan berjalan bersamaan: PDRI menjaga keberlangsungan pemerintahan, gerilya menunjukkan perlawanan tetap hidup, dan diplomasi menggalang tekanan internasional terhadap Belanda.',
+            'PDRI justru membuktikan negara tidak bubar walaupun ibu kotanya diduduki. PDRI dipimpin tokoh sipil, Mr. Syafruddin Prawiranegara.',
+            'Menganggap hanya senjata atau hanya dukungan asing yang menentukan berarti mengabaikan peran unsur lain yang disebut dalam soal.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-25',
+          level: 'mudah',
+          tanya: 'Pada 1948, rakyat Aceh mengumpulkan uang dan emas secara sukarela agar Republik yang masih muda dapat membeli pesawat angkut. Pesawat itu kemudian dikenal sebagai RI-001 Seulawah.\nTindakan masa kini yang semangatnya paling sejalan dengan peristiwa tersebut adalah ....',
+          opsi: [
+            'Investor membeli obligasi negara karena bunganya lebih tinggi daripada bunga deposito',
+            'Keluarga menabung emas sedikit demi sedikit untuk menjamin biaya sekolah anaknya',
+            'Perusahaan menyumbang alat kesehatan dengan syarat diberi proyek pembangunan daerah',
+            'Pedagang membayar retribusi pasar setiap bulan agar lapaknya tidak ditertibkan petugas',
+            'Warga beriuran secara sukarela untuk membeli perahu ambulans bagi pulau terpencil'
+          ],
+          kunci: 4,
+          bahas: [
+            'Inti peristiwa Seulawah adalah kerelaan menyerahkan milik pribadi untuk kepentingan bersama tanpa menuntut balasan.',
+            'Iuran sukarela untuk perahu ambulans memuat ketiga unsurnya: sukarela, memakai milik sendiri, dan manfaatnya untuk orang banyak.',
+            'Sumbangan bersyarat proyek dan pembelian obligasi demi bunga mencari keuntungan, retribusi adalah kewajiban, sedangkan tabungan emas ditujukan untuk keluarga sendiri.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-26',
+          level: 'sedang',
+          tanya: 'Dinas perdagangan menyiapkan pameran “Karya Anak Bangsa”. Saat memeriksa barang, Anda menemukan satu peserta menjual sepatu impor yang label asalnya dilepas lalu diganti dengan label “Buatan Indonesia”. Sepatu itu bermutu baik dan stan peserta tersebut diperkirakan paling ramai.\nTindakan yang paling tepat adalah ....',
+          opsi: [
+            'Meminta peserta melepas label tersebut, lalu mengizinkannya tetap berjualan tanpa menjelaskan asal barang',
+            'Mengizinkan produk itu dijual selama pameran, lalu memberi teguran lisan setelah target pengunjung tercapai',
+            'Menutup pameran dan melarang semua barang impor dijual di daerah itu agar perajin lokal terlindungi sepenuhnya',
+            'Menahan produk itu dari pameran, meminta bukti asal barang, dan menindaklanjuti pelabelannya sesuai dengan aturan',
+            'Mengizinkan produk itu dijual karena penjualnya orang Indonesia dan keuntungannya tetap berputar di dalam negeri'
+          ],
+          kunci: 3,
+          bahas: [
+            'Mencintai produk dalam negeri berarti mendukung barang yang benar-benar dihasilkan di dalam negeri secara jujur. Label asal yang dipalsukan menipu pembeli dan merugikan perajin.',
+            'Meminta bukti asal barang memberi kesempatan klarifikasi, sedangkan tindak lanjut sesuai dengan aturan menjaga kepercayaan terhadap pameran.',
+            'Penjual berkewarganegaraan Indonesia tidak mengubah asal barang. Melepas label tanpa menjelaskan asalnya tetap membuat pembeli menyangka barang itu karya lokal.',
+            'Menutup pameran dan melarang semua barang impor berlebihan serta menghukum peserta yang jujur.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-27',
+          level: 'sulit',
+          tanya: 'Cermati dua peristiwa berikut.\n(1) Pada 1817, perlawanan rakyat Saparua melemah setelah Pattimura dan beberapa pemimpin lain ditangkap, lalu dihukum gantung.\n(2) Pada akhir 1929, Soekarno dan pemimpin PNI lainnya ditangkap. Pada 1931 PNI dibubarkan, tetapi para kadernya melanjutkan pergerakan melalui Partindo dan Pendidikan Nasional Indonesia.\nSimpulan yang paling tepat tentang perkembangan strategi perjuangan dari kedua peristiwa itu adalah ....',
+          opsi: [
+            'Organisasi dan pembinaan kader membuat perjuangan tidak lagi bergantung sepenuhnya pada segelintir pemimpin',
+            'Pergerakan abad ke-20 berhasil karena pemerintah kolonial tidak lagi menindak para tokoh yang menentangnya',
+            'Kedua peristiwa menunjukkan bahwa penangkapan pemimpin selalu mengakhiri perjuangan rakyat secara menyeluruh',
+            'Perlawanan bersenjata abad ke-19 tidak bernilai bagi kebangsaan karena tidak berhasil mengusir penjajah dari daerahnya',
+            'Perpecahan PNI menjadi dua kelompok membuktikan bahwa organisasi modern lebih lemah daripada perlawanan daerah'
+          ],
+          kunci: 0,
+          bahas: [
+            'Peristiwa pertama menunjukkan perlawanan yang melemah ketika pemimpinnya hilang. Peristiwa kedua menunjukkan pergerakan yang berlanjut karena memiliki organisasi, gagasan, dan kader.',
+            'Pemerintah kolonial tetap menindak pergerakan pada abad ke-20; penangkapan pemimpin PNI adalah buktinya.',
+            'Kegagalan mengusir penjajah tidak menghapus nilai perlawanan Pattimura, yang justru mengilhami generasi berikutnya. Kata “selalu” dan “membuktikan lebih lemah” pada pengecoh bertentangan dengan peristiwa kedua.'
+          ],
+          trik: 'Untuk soal dua peristiwa, cari perbedaan yang benar-benar tertulis pada keduanya, lalu coret simpulan yang dibantah salah satunya.'
+        },
+        {
+          id: 'twk-belanegara-28',
+          level: 'sedang',
+          tanya: 'Saat melaut di perairan Indonesia dekat perbatasan, Pak Hasan melihat kapal asing menebar jaring. Kapal itu jauh lebih besar daripada perahunya dan awaknya berteriak menyuruhnya menjauh.\nTindakan Pak Hasan yang paling mencerminkan bela negara secara tepat adalah ....',
+          opsi: [
+            'Memotong jaring kapal itu pada malam hari supaya awaknya merugi dan tidak berani kembali',
+            'Menjaga jarak, mencatat posisi dan ciri kapal, lalu segera melapor kepada aparat pengawas laut',
+            'Meninggalkan lokasi dan berpindah tempat melaut karena urusan perbatasan adalah tugas TNI',
+            'Mengajak perahu lain mengepung dan menabrak kapal itu agar pergi dari perairan Indonesia',
+            'Mengunggah rekaman kapal itu ke media sosial dan menunggu aparat bertindak setelah viral'
+          ],
+          kunci: 1,
+          bahas: [
+            'Warga berperan sebagai mata dan telinga negara. Informasi posisi, waktu, dan ciri kapal memungkinkan aparat berwenang menindak secara sah.',
+            'Mengepung, menabrak, atau memotong jaring membahayakan nyawa, termasuk main hakim sendiri, dan dapat memicu persoalan antarnegara.',
+            'Mengunggah rekaman lalu menunggu viral memperlambat penanganan, sedangkan pergi tanpa melapor berarti menganggap pertahanan negara hanya urusan TNI.'
+          ]
+        },
+        {
+          id: 'twk-belanegara-29',
+          level: 'sulit',
+          tanya: 'Seorang peneliti menerbitkan hasil uji yang sahih tentang tercemarnya air di sebuah kawasan wisata dan menawarkan cara memperbaikinya. Seorang pejabat berkomentar, “Orang yang cinta tanah air tidak akan membuka kekurangan negaranya.”\nTanggapan yang paling tepat terhadap cara berpikir pejabat itu adalah ....',
+          opsi: [
+            'Tepat, sebab nama baik bangsa harus didahulukan daripada keselamatan warga dan wisatawan di kawasan itu',
+            'Keliru, sebab nasionalisme sudah tidak diperlukan lagi dalam dunia ilmu pengetahuan yang bersifat universal',
+            'Keliru, sebab mengungkap masalah dengan data sahih demi perbaikan justru wujud tanggung jawab terhadap bangsa',
+            'Tepat, sebab kritik hanya boleh disampaikan oleh pejabat yang berwenang mengelola kawasan wisata tersebut',
+            'Keliru, sebab semua kritik terhadap pemerintah pasti benar dan didorong oleh rasa cinta kepada tanah air'
+          ],
+          kunci: 2,
+          bahas: [
+            'Pejabat itu menyamakan cinta tanah air dengan menutupi kekurangan. Padahal, masalah yang disembunyikan tidak dapat diperbaiki dan warga menjadi korbannya.',
+            'Yang membuat tindakan peneliti itu bertanggung jawab adalah data yang sahih dan tawaran perbaikan, bukan sekadar karena ia mengkritik. Karena itu, pernyataan “semua kritik pasti benar” juga keliru.',
+            'Menyebut nasionalisme tidak diperlukan dalam ilmu pengetahuan menjawab kekeliruan dengan kekeliruan lain. Nasionalisme dan sikap ilmiah dapat berjalan bersama.'
+          ],
+          trik: 'Pada soal penilaian argumen, periksa juga alasannya: awalan “Keliru” yang benar bisa diikuti alasan yang salah.'
+        },
+        {
+          id: 'twk-belanegara-30',
+          level: 'mudah',
+          tanya: 'Pada 1976 Indonesia mulai mengoperasikan satelit komunikasi domestik untuk menghubungkan wilayahnya yang terpisah-pisah oleh laut. Satelit itu diberi nama Palapa, yang merujuk pada sumpah Gajah Mada.\nPesan kebangsaan yang paling tepat dari pemilihan nama tersebut adalah ....',
+          opsi: [
+            'Kemajuan teknologi hanya pantas dinikmati oleh pusat kerajaan',
+            'Teknologi dimanfaatkan untuk memperkuat persatuan Nusantara',
+            'Teknologi modern harus menggantikan warisan sejarah bangsa',
+            'Bangsa Indonesia menolak segala bentuk teknologi dari luar negeri',
+            'Indonesia bertekad memperluas wilayahnya ke negara tetangga'
+          ],
+          kunci: 1,
+          bahas: [
+            'Sumpah Palapa dikenal sebagai tekad Gajah Mada mempersatukan Nusantara. Nama itu dipakai untuk satelit yang tugasnya menghubungkan seluruh kepulauan.',
+            'Penamaan itu memadukan warisan sejarah dengan teknologi, bukan mengganti yang satu dengan yang lain.',
+            'Satelit Palapa pertama dibuat dan diluncurkan di Amerika Serikat. Jadi, nama itu tidak berarti menolak teknologi luar; teknologi itu dipakai untuk kepentingan nasional.'
+          ]
         }
       ]
     },
@@ -2009,6 +2826,217 @@ window.SKD.tes.TWK = {
             'Data pribadi pegawai lain yang tidak relevan harus disensor untuk melindungi hak orang lain. Opsi D memenuhi kedua prinsip tersebut.',
             'A dan B membuka data pribadi ke publik dan tidak melalui jalur resmi; C pasif membiarkan dugaan korupsi; E berarti pemerasan dan melanggar hukum.'
           ]
+        },
+        {
+          id: 'twk-integritas-20',
+          level: 'mudah',
+          tanya: 'Pemborong jembatan gantung desa diam-diam mengganti kabel baja sesuai kontrak dengan kabel yang lebih tipis. Jembatan itu menjadi berbahaya bagi anak sekolah yang melintas.\nDalam pengelompokan tindak pidana korupsi, perbuatan pemborong tersebut paling tepat digolongkan sebagai ....',
+          opsi: [
+            'Gratifikasi',
+            'Pemerasan',
+            'Perbuatan curang',
+            'Penggelapan dalam jabatan',
+            'Suap-menyuap'
+          ],
+          kunci: 2,
+          bahas: [
+            'Ciri perbuatan curang dalam pemborongan: pelaksana pekerjaan berlaku curang sehingga membahayakan keamanan orang atau barang. Mengganti bahan dengan mutu lebih rendah adalah contoh khasnya.',
+            'Tidak ada pemberian kepada pejabat (suap atau gratifikasi) dan tidak ada paksaan oleh pejabat (pemerasan).',
+            'Penggelapan dalam jabatan menyangkut uang, surat, atau barang yang dikuasai seseorang karena jabatannya, bukan pemborong yang menurunkan mutu bahan.'
+          ],
+          trik: 'Kata kunci “mutu bahan dikurangi dan membahayakan” mengarah ke perbuatan curang.'
+        },
+        {
+          id: 'twk-integritas-21',
+          level: 'sulit',
+          tanya: 'Cermati dua peristiwa berikut.\n(1) Seorang pengusaha menawarkan uang kepada pemeriksa agar temuan pelanggaran dihapus dari laporan. Pemeriksa setuju, menerima uang itu, lalu menghapus temuannya.\n(2) Sebulan setelah proyek selesai, seorang rekanan mengirim jam tangan mahal kepada pejabat yang dulu mengawasi proyeknya. Sebelumnya tidak pernah ada permintaan, janji, atau kesepakatan apa pun.\nPenggolongan yang paling tepat adalah ....',
+          opsi: [
+            'Peristiwa pertama pemerasan; peristiwa kedua gratifikasi yang berhubungan dengan jabatan',
+            'Kedua peristiwa sama-sama suap-menyuap karena pejabat menerima sesuatu dari pihak swasta',
+            'Peristiwa pertama gratifikasi yang berhubungan dengan jabatan; peristiwa kedua suap-menyuap',
+            'Peristiwa pertama suap-menyuap; peristiwa kedua hadiah biasa yang sah karena proyek sudah selesai',
+            'Peristiwa pertama suap-menyuap; peristiwa kedua gratifikasi yang berhubungan dengan jabatan'
+          ],
+          kunci: 4,
+          bahas: [
+            'Peristiwa pertama memuat kesepakatan: uang diberikan agar pejabat berbuat sesuatu yang melanggar kewajibannya. Itulah ciri suap-menyuap.',
+            'Peristiwa kedua tidak didahului kesepakatan, tetapi pemberiannya terkait dengan jabatan penerima. Itulah gratifikasi yang harus ditolak atau dilaporkan.',
+            'Peristiwa pertama bukan pemerasan karena uang ditawarkan oleh pengusaha, bukan dipaksakan oleh pemeriksa.',
+            'Selesainya proyek tidak membuat hadiah itu sah. Pemberian tersebut tetap berkaitan dengan jabatan dan dapat memengaruhi sikap pejabat pada proyek berikutnya.'
+          ],
+          trik: 'Ada kesepakatan di muka berarti suap, pejabat memaksa berarti pemerasan, dan pemberian terkait jabatan tanpa kesepakatan berarti gratifikasi.'
+        },
+        {
+          id: 'twk-integritas-22',
+          level: 'sedang',
+          tanya: 'Kepala bagian umum bertugas mengurus penyewaan kendaraan operasional kantor. Ia memasukkan empat mobil miliknya dalam penyewaan itu dengan memakai nama sepupunya. Mobilnya benar-benar tersedia dan tarifnya sama dengan harga pasar.\nPenilaian yang paling tepat atas perbuatan tersebut adalah ....',
+          opsi: [
+            'Tidak bermasalah karena kantor menerima kendaraan sesuai dengan jumlah dan tarif yang wajar',
+            'Termasuk benturan kepentingan dalam pengadaan meskipun tarifnya sesuai dengan harga pasar',
+            'Termasuk gratifikasi karena uang sewa merupakan pemberian kantor kepada kepala bagian itu',
+            'Baru bermasalah apabila auditor menemukan selisih antara tarif sewa dan harga pasar',
+            'Tidak bermasalah karena pemilik yang tercatat dalam perjanjian sewa adalah sepupunya'
+          ],
+          kunci: 1,
+          bahas: [
+            'Intinya bukan harga, melainkan posisi ganda: orang yang ditugasi mengurus atau mengawasi penyewaan ikut menjadi pihak yang menyewakan, baik langsung maupun tidak langsung.',
+            'Memakai nama sepupu adalah keikutsertaan secara tidak langsung. Nama di atas kertas tidak menghapus kepentingannya.',
+            'Uang sewa bukan hadiah dari pihak lain, melainkan pembayaran dalam pengadaan. Karena itu, gratifikasi bukan penggolongan yang tepat.'
+          ],
+          trik: 'Kalau pengurus pengadaan sekaligus menjadi penyedianya, harga yang wajar tidak menghapus benturan kepentingan.'
+        },
+        {
+          id: 'twk-integritas-23',
+          level: 'sedang',
+          tanya: 'Menjelang pemeriksaan, seorang petugas kas membakar buku penerimaan yang ia kelola karena jabatannya. Buku itu dapat membuktikan kecurangan atasannya. Petugas tersebut tidak menerima uang sedikit pun.\nDalam pengelompokan tindak pidana korupsi, perbuatan petugas itu termasuk kelompok ....',
+          opsi: [
+            'pemerasan',
+            'gratifikasi',
+            'benturan kepentingan dalam pengadaan',
+            'penggelapan dalam jabatan',
+            'suap-menyuap'
+          ],
+          kunci: 3,
+          bahas: [
+            'Kelompok penggelapan dalam jabatan tidak hanya berisi pengambilan uang. Merusak atau menghancurkan bukti, daftar, atau surat yang dikuasai karena jabatan juga termasuk di dalamnya.',
+            'KPK mencontohkan petugas yang merobek atau menghancurkan barang bukti untuk melindungi pihak lain sebagai penggelapan dalam jabatan.',
+            'Suap dan gratifikasi memerlukan pemberian, sedangkan pemerasan memerlukan paksaan. Ketiganya tidak ada dalam kasus ini. Peristiwanya juga tidak menyangkut pengadaan.'
+          ],
+          trik: '“Penggelapan dalam jabatan” juga mencakup pemalsuan pembukuan dan penghancuran bukti, bukan hanya mengambil uang.'
+        },
+        {
+          id: 'twk-integritas-24',
+          level: 'sedang',
+          tanya: 'Pak Surya, pejabat yang wajib menyampaikan LHKPN, mendata hartanya: rumah atas nama istrinya, tabungan atas nama anak yang masih ia biayai, sawah yang ia miliki sebelum menjabat, dan sisa utang bank.\nCara pelaporan yang benar adalah ....',
+          opsi: [
+            'Melaporkan keempatnya, termasuk sawah lama dan sisa utang bank',
+            'Melaporkan rumah, tabungan, dan sawah saja karena utang bukan bagian dari harta kekayaan',
+            'Melaporkan rumah, sawah, dan utang saja karena tabungan anak merupakan harta pihak lain',
+            'Melaporkan sawah dan utang bank saja karena hanya keduanya yang atas namanya sendiri',
+            'Melaporkan rumah, tabungan, dan utang saja karena sawah diperoleh sebelum ia menjabat'
+          ],
+          kunci: 0,
+          bahas: [
+            'Harta yang dilaporkan dalam LHKPN mencakup milik penyelenggara negara, istri atau suami, dan anak tanggungan, baik atas nama sendiri maupun atas nama mereka.',
+            'Harta yang diperoleh sebelum menjabat juga dilaporkan agar perubahan kekayaan selama menjabat dapat dibandingkan.',
+            'Kewajiban seperti utang ikut dilaporkan karena memengaruhi nilai kekayaan bersih. Menghilangkan utang membuat laporan tidak lengkap.'
+          ],
+          trik: 'LHKPN mencakup diri sendiri, pasangan, dan anak tanggungan; sebelum dan selama menjabat; hak dan kewajiban.'
+        },
+        {
+          id: 'twk-integritas-25',
+          level: 'mudah',
+          tanya: 'Bu Ratna menjadi wajib lapor LHKPN dan masih menduduki jabatan yang sama sepanjang tahun 2026. Untuk pelaporan periodik, ia mencatat posisi hartanya per 31 Desember 2026.\nBatas akhir penyampaian laporan itu yang tepat waktu adalah ....',
+          opsi: [
+            '31 Maret 2027',
+            '31 Desember 2027',
+            '28 Februari 2027',
+            '30 April 2027',
+            '31 Januari 2027'
+          ],
+          kunci: 0,
+          bahas: [
+            'LHKPN periodik melaporkan harta per 31 Desember tahun laporan dan disampaikan paling lambat 31 Maret tahun berikutnya.',
+            'Laporan yang masuk setelah 31 Maret tercatat terlambat. Jadi, 31 Desember 2027 bukan batas tepat waktu.',
+            'Tanggal 30 April mudah tertukar karena dikenal sebagai batas lapor SPT tahunan pajak badan, bukan LHKPN.'
+          ]
+        },
+        {
+          id: 'twk-integritas-26',
+          level: 'mudah',
+          tanya: 'Nadia, auditor muda, menemukan pembayaran ganda pada kegiatan yang dipimpin pejabat berpengaruh. Ia diperingatkan bahwa kariernya bisa terhambat, tetapi tetap memaparkan temuannya dengan bukti lengkap dalam rapat resmi.\nNilai antikorupsi yang paling menonjol dari sikap Nadia adalah ....',
+          opsi: [
+            'Sederhana',
+            'Peduli',
+            'Mandiri',
+            'Berani',
+            'Disiplin'
+          ],
+          kunci: 3,
+          bahas: [
+            'Kunci situasinya adalah ancaman terhadap karier. Menyampaikan kebenaran walaupun menanggung risiko pribadi menunjukkan keberanian.',
+            'Mandiri berarti tidak bergantung pada orang lain, sedangkan disiplin berarti taat pada aturan dan waktu. Keduanya bukan hal yang ditonjolkan dalam cerita.',
+            'Peduli menonjolkan perhatian kepada orang lain, sedangkan sederhana berkaitan dengan gaya hidup.'
+          ],
+          trik: 'Cari hambatan dalam cerita: ancaman atau risiko menunjuk ke “berani”, sedangkan godaan gaya hidup menunjuk ke “sederhana”.'
+        },
+        {
+          id: 'twk-integritas-27',
+          level: 'sedang',
+          tanya: 'Di gudang obat sebuah puskesmas, satu orang memesan obat, menerima kiriman, mencatat stok, dan menghitung sisa barang setiap akhir bulan. Dua kali jumlah obat tidak cocok dengan catatan, tetapi penyebabnya tidak pernah diketahui.\nPerbaikan sistem yang paling langsung mengurangi peluang penyimpangan adalah ....',
+          opsi: [
+            'Menambah anggaran obat agar selisih jumlah tidak sampai mengganggu pelayanan kepada pasien',
+            'Mewajibkan petugas gudang menandatangani pakta integritas baru setiap kali terjadi selisih jumlah obat',
+            'Memisahkan tugas pemesanan, penerimaan, dan pencatatan serta menugaskan orang lain menghitung stok',
+            'Memasang poster antikorupsi di gudang dan membacakan sembilan nilai antikorupsi setiap apel pagi',
+            'Mengganti petugas gudang dengan pegawai lain yang menjalankan keempat tugas tersebut seorang diri'
+          ],
+          kunci: 2,
+          bahas: [
+            'Akar masalahnya adalah seluruh tahap dikuasai satu orang sehingga kesalahan atau kecurangan tidak terlihat. Pemisahan tugas dan penghitungan oleh orang lain menciptakan pemeriksaan silang.',
+            'Mengganti orang tanpa mengubah pembagian tugas hanya memindahkan peluang yang sama kepada petugas baru.',
+            'Pakta integritas dan poster berguna sebagai pengingat, tetapi tidak menutup celah kendali. Menambah anggaran malah menyamarkan selisih.'
+          ],
+          trik: 'Kalau soal meminta perbaikan sistem, pilih yang menutup peluang, bukan yang hanya mengimbau atau mengganti orang.'
+        },
+        {
+          id: 'twk-integritas-28',
+          level: 'sulit',
+          tanya: 'Dimas bertugas mengawasi kepatuhan lingkungan beberapa pabrik. Salah satu pabrik yang sedang ia periksa mengundangnya secara pribadi sebagai pembicara pelatihan selama satu jam dengan honor lima kali tarif yang lazim. Materinya memang keahlian Dimas.\nLangkah yang paling tepat adalah ....',
+          opsi: [
+            'Menunda jawaban sampai pemeriksaan selesai, lalu menerima undangan itu jika hasilnya sudah dilaporkan',
+            'Menerima undangan itu dan meminta honor diturunkan sesuai dengan tarif yang lazim agar tidak terkesan berlebihan',
+            'Menerima undangan itu karena honor diperoleh dari keahlian dan pekerjaan nyata, bukan dari jabatannya',
+            'Menerima undangan dan honor itu, lalu meminta rekannya menandatangani laporan hasil pemeriksaan pabrik tersebut',
+            'Menolak undangan dan honor itu, lalu memberitahukannya kepada atasan karena pabrik tersebut sedang ia periksa'
+          ],
+          kunci: 4,
+          bahas: [
+            'Pabrik itu sedang diperiksa Dimas, undangannya bersifat pribadi, dan honornya jauh di atas kelaziman. Ketiganya menunjukkan benturan kepentingan yang berkaitan dengan jabatan.',
+            'Menurunkan honor ke tarif lazim hanya mengurangi jumlahnya. Dimas tetap menerima uang dari pihak yang sedang ia periksa.',
+            'Meminta rekan menandatangani laporan hanya menyamarkan benturan kepentingan. Menunda sampai pemeriksaan selesai membuat imbalan itu tetap membayangi hasil pemeriksaan.',
+            'Memberitahukan kepada atasan membuat keadaan transparan sehingga instansi dapat menentukan langkah lanjutan.'
+          ],
+          trik: 'Tanyakan: apakah ia akan ditawari kalau tidak memegang jabatan itu? Kalau tidak, pemberian itu terkait dengan jabatan.'
+        },
+        {
+          id: 'twk-integritas-29',
+          level: 'sedang',
+          tanya: 'Sepulang dinas luar, Lestari mendapati kotak berisi kue basah di mejanya. Kartu di dalamnya menyebut nama kontraktor yang pekerjaannya ia awasi. Kotak itu dititipkan kurir sejak pagi, tidak dapat dikembalikan, dan kuenya akan basi malam itu.\nTindakan Lestari yang paling tepat adalah ....',
+          opsi: [
+            'Membuangnya agar tidak ada yang menikmati dan menganggap persoalan itu sudah selesai',
+            'Mendokumentasikannya, menyalurkannya ke panti sosial, dan melaporkannya sebagai gratifikasi',
+            'Membagikannya kepada rekan seruangan tanpa melapor karena nilainya kecil dan mudah basi',
+            'Menyimpannya di gudang sebagai barang bukti sampai ada petunjuk tertulis dari pimpinan',
+            'Membawanya pulang, lalu mengirim uang seharga kue itu kepada kontraktor sebagai gantinya'
+          ],
+          kunci: 1,
+          bahas: [
+            'Pemberian dari pihak yang diawasi berkaitan dengan jabatan sehingga tetap perlu dilaporkan walaupun berupa makanan.',
+            'Ketentuan KPK membolehkan makanan yang mudah rusak langsung disalurkan untuk kemanfaatan sosial. Laporannya tidak wajib menyertakan makanan itu dan dapat disampaikan melalui Unit Pengendalian Gratifikasi dengan penjelasan serta dokumentasi penyerahannya.',
+            'Membagikannya kepada rekan tanpa melapor tetap berarti menikmati gratifikasi bersama-sama. Membuangnya tanpa laporan juga menghilangkan jejak pemberian tersebut.'
+          ],
+          trik: 'Untuk pemberian yang telanjur diterima dan mudah rusak: dokumentasikan, salurkan, laporkan.'
+        },
+        {
+          id: 'twk-integritas-30',
+          level: 'sulit',
+          tanya: 'Kepala dinas sengaja menetapkan pembelian 200 tablet dengan harga dua kali harga pasar agar perusahaan temannya untung besar. Ia melanggar prosedur survei harga, tetapi tidak menerima uang atau hadiah apa pun. Akibatnya, anggaran daerah dirugikan.\nPenilaian yang paling tepat atas perbuatan tersebut adalah ....',
+          opsi: [
+            'Termasuk gratifikasi sebab perusahaan temannya memperoleh keuntungan besar dari keputusan kepala dinas itu',
+            'Hanya kesalahan administrasi sebab barang yang dibeli benar-benar ada dan dapat dimanfaatkan oleh masyarakat',
+            'Dapat dipidana korupsi sebab ia menyalahgunakan wewenang untuk menguntungkan pihak lain dan merugikan negara',
+            'Bukan korupsi sebab unsur utama semua tindak pidana korupsi adalah keuntungan yang diterima sendiri oleh pejabat',
+            'Bukan korupsi selama perusahaan temannya bersedia mengembalikan kelebihan harga yang sudah dibayarkan dinas'
+          ],
+          kunci: 2,
+          bahas: [
+            'Kelompok kerugian keuangan negara mencakup perbuatan yang menguntungkan **orang lain atau korporasi**, bukan hanya diri sendiri. Kesengajaan, penyalahgunaan wewenang, dan kerugian anggaran daerah (bagian dari keuangan negara) disebut jelas dalam soal.',
+            'Adanya barang tidak menghapus kerugian akibat harga yang sengaja digandakan.',
+            'Gratifikasi adalah pemberian kepada pegawai negeri atau penyelenggara negara. Dalam kasus ini, kepala dinas tidak menerima pemberian.',
+            'Pengembalian kerugian negara tidak menghapuskan pidananya.'
+          ],
+          trik: '“Pejabat tidak menerima apa-apa” bukan alasan bebas jika ia sengaja menguntungkan pihak lain dan merugikan negara.'
         }
       ]
     },
@@ -2454,6 +3482,217 @@ window.SKD.tes.TWK = {
             'Kalimat tentang fitur musik tidak berkaitan dengan alur pengaduan maupun kecepatan penanggapan, sehingga merusak kepaduan.',
             'Kalimat 1 adalah gagasan utama; kalimat 2 dan 3 menjelaskan fitur pelaporan dan pemantauan; kalimat 5 melanjutkan manfaat fitur pengaduan.'
           ]
+        },
+        {
+          id: 'twk-bahasa-20',
+          level: 'mudah',
+          tanya: 'Kalimat yang seluruh katanya baku menurut KBBI adalah ....',
+          opsi: [
+            'Jadual pelayanan ditempel di dekat pintu masuk kantor.',
+            'Kepala dinas menghimbau warga agar menghemat air bersih.',
+            'Pegawai baru mempelajari hirarki jabatan di instansinya.',
+            'Bendahara menyimpan kuitansi pembelian secara terperinci.',
+            'Silahkan mengambil nomor antrean di mesin yang tersedia.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Kata **kuitansi** dan **terperinci** baku. Bentuk tidak bakunya antara lain “kwitansi”.',
+            'Perbaikan kalimat lain: jadual → **jadwal**, silahkan → **silakan**, hirarki → **hierarki**, menghimbau → **mengimbau**.',
+            '“Silakan” berasal dari kata “sila” dan “mengimbau” dari kata “imbau”. Keduanya tidak memakai tambahan huruf h.'
+          ],
+          trik: 'Kembalikan kata berimbuhan ke kata dasarnya: sila → silakan, imbau → mengimbau.'
+        },
+        {
+          id: 'twk-bahasa-21',
+          level: 'sedang',
+          tanya: 'Seorang staf menyusun pengumuman berisi daftar berkas bagi peserta ujian. Agar tanda titik dua dan titik koma tidak keliru dipakai, rumusan yang harus dipilihnya adalah ....',
+          opsi: [
+            'Peserta wajib membawa tiga berkas; kartu ujian, KTP, dan surat pernyataan.',
+            'Berkas yang wajib dibawa peserta meliputi: kartu ujian, KTP, dan surat pernyataan.',
+            'Berkas yang wajib dibawa peserta adalah: kartu ujian, KTP, dan surat pernyataan.',
+            'Peserta wajib membawa: kartu ujian, KTP, dan surat pernyataan.',
+            'Peserta wajib membawa tiga berkas: kartu ujian, KTP, dan surat pernyataan.'
+          ],
+          kunci: 4,
+          bahas: [
+            'Tanda titik dua dipakai pada akhir **pernyataan lengkap** yang diikuti perincian. “Peserta wajib membawa tiga berkas” sudah lengkap sehingga boleh diikuti titik dua.',
+            '“Peserta wajib membawa”, “adalah”, dan “meliputi” belum lengkap tanpa perinciannya. Perincian itu menjadi bagian kalimat sehingga titik dua tidak dipakai.',
+            'Tanda titik koma tidak dipakai untuk mengantar perincian setelah pernyataan lengkap.'
+          ],
+          trik: 'Tutup bagian setelah titik dua: kalau bagian depannya sudah menjadi kalimat utuh, titik duanya benar.'
+        },
+        {
+          id: 'twk-bahasa-22',
+          level: 'mudah',
+          tanya: 'Anda menyunting naskah pengumuman panitia, terutama pemisahan dan penggabungan partikel “pun”, kata depan, serta awalan “di-”. Dari lima kalimat berikut, yang tidak perlu disunting adalah ....',
+          opsi: [
+            'Siapa pun yang terlambat tidak boleh masuk ke ruang ujian.',
+            'Walau pun hujan deras, petugas tetap mendata rumah warga.',
+            'Hasil seleksi administrasi akan di umumkan pada hari Jumat.',
+            'Apapun hasilnya, keputusan panitia harus dihormati bersama.',
+            'Berkas pendaftaran disimpan petugas didalam lemari besi.'
+          ],
+          kunci: 0,
+          bahas: [
+            'Partikel **pun** ditulis terpisah dari kata yang mendahuluinya: siapa pun, apa pun. Karena itu, “Apapun” salah.',
+            'Pada kata penghubung tertentu, pun ditulis serangkai: walaupun, meskipun, adapun. Karena itu, “Walau pun” salah.',
+            'Kata depan **di** ditulis terpisah (di dalam), sedangkan awalan **di-** ditulis serangkai (diumumkan).'
+          ],
+          trik: 'Kalau “di” membentuk kata kerja pasif, tulis serangkai; kalau menunjukkan tempat, tulis terpisah.'
+        },
+        {
+          id: 'twk-bahasa-23',
+          level: 'sedang',
+          tanya: 'Kalimat berikut terdapat dalam notula rapat.\n“Dalam rapat itu membahas tentang kenaikan tarif air yang mana akan berlaku mulai bulan depan.”\nPerbaikan yang menghasilkan kalimat efektif adalah ....',
+          opsi: [
+            'Dalam rapat itu membahas kenaikan tarif air yang akan berlaku mulai bulan depan.',
+            'Rapat itu membahas kenaikan tarif air yang akan berlaku mulai bulan depan.',
+            'Rapat itu membahas kenaikan tarif air di mana akan berlaku mulai bulan depan.',
+            'Dalam rapat itu membahas tentang kenaikan tarif air yang berlaku mulai bulan depan.',
+            'Rapat itu membahas tentang kenaikan tarif air yang akan berlaku mulai bulan depan.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Kalimat asal tidak memiliki subjek yang jelas karena kata “Dalam” mendahului “rapat itu”. Hapus “Dalam” agar “Rapat itu” menjadi subjek.',
+            'Kata kerja transitif “membahas” langsung diikuti objek sehingga “tentang” harus dihapus.',
+            '“Yang mana” dan “di mana” tidak tepat sebagai penghubung antara “tarif air” dan keterangannya; cukup gunakan “yang”.',
+            'Kalimat lain hanya memperbaiki sebagian: ada yang masih memakai “Dalam”, “tentang”, atau “di mana”.'
+          ],
+          trik: 'Kata depan di awal kalimat yang diikuti kata kerja me- biasanya menghilangkan subjek.'
+        },
+        {
+          id: 'twk-bahasa-24',
+          level: 'sedang',
+          tanya: 'Perhatikan kalimat berikut.\n“Celana seragam itu **kebesaran** untuk Bima sehingga harus dikecilkan.”\nImbuhan ke-...-an dengan makna yang sama terdapat pada kata bercetak tebal dalam kalimat ....',
+          opsi: [
+            'Ayah mengurus dokumen di **kedutaan** sejak pagi tadi.',
+            'Para pendaki **kehujanan** sebelum tiba di pos terakhir.',
+            'Kuah soto itu **keasinan** sehingga perlu ditambah air.',
+            '**Keberanian** saksi itu membantu penyidik mengungkap kasus.',
+            'Pedagang itu **kecurian** uang saat melayani pembeli.'
+          ],
+          kunci: 2,
+          bahas: [
+            '“Kebesaran” dalam kalimat itu berarti ‘terlalu besar’. Jadi, imbuhannya bermakna ‘terlalu’.',
+            '“Keasinan” berarti ‘terlalu asin’ sehingga maknanya sama.',
+            '“Kehujanan” dan “kecurian” bermakna ‘terkena atau mengalami’, “keberanian” bermakna ‘sifat atau hal berani’, sedangkan “kedutaan” menyatakan tempat.'
+          ],
+          trik: 'Ganti imbuhannya dengan “terlalu”: yang tetap masuk akal dalam kalimat adalah jawabannya.'
+        },
+        {
+          id: 'twk-bahasa-25',
+          level: 'mudah',
+          tanya: 'Bacalah kalimat berikut.\n“Berbagai pihak mendesak wali kota mencabut izin parkir di trotoar, tetapi ia **bergeming**.”\nPernyataan yang sesuai dengan makna kalimat tersebut adalah ....',
+          opsi: [
+            'Wali kota diam saja meskipun didesak.',
+            'Wali kota meminta waktu untuk bermusyawarah.',
+            'Wali kota langsung mencabut izin parkir itu.',
+            'Wali kota mulai goyah setelah didesak.',
+            'Wali kota menjawab desakan itu dengan marah.'
+          ],
+          kunci: 0,
+          bahas: [
+            'Menurut KBBI, **bergeming** berarti ‘tidak bergerak sedikit juga; diam saja’.',
+            'Kata ini sering disalahartikan sebagai ‘bergerak’ atau ‘goyah’ sehingga muncul ungkapan keliru “tidak bergeming” untuk orang yang tetap diam.'
+          ],
+          trik: 'Bergeming sudah berarti diam, jadi “tidak bergeming” justru berarti bergerak.'
+        },
+        {
+          id: 'twk-bahasa-26',
+          level: 'sulit',
+          tanya: 'Cermati kalimat-kalimat berikut.\n(1) Akibatnya, air laut meluap ke tambak dan panen udang gagal.\n(2) Sepuluh tahun lalu, hutan bakau di pesisir itu ditebang untuk membuka tambak.\n(3) Kini tanaman muda itu tumbuh rapat dan tambak kembali aman.\n(4) Tanpa pelindung alami tersebut, ombak menjebol tanggul tambak.\n(5) Belajar dari kegagalan panen itu, warga menanami kembali pesisir dengan bibit bakau.\nUrutan yang membentuk paragraf padu adalah ....',
+          opsi: [
+            '(1)–(5)–(3)–(2)–(4)',
+            '(4)–(1)–(2)–(5)–(3)',
+            '(2)–(4)–(1)–(5)–(3)',
+            '(2)–(4)–(5)–(1)–(3)',
+            '(2)–(5)–(3)–(4)–(1)'
+          ],
+          kunci: 2,
+          bahas: [
+            'Kalimat (2) menjadi pembuka karena memperkenalkan waktu, tempat, dan hutan bakau tanpa merujuk kalimat lain.',
+            '“Pelindung alami tersebut” pada (4) merujuk hutan bakau pada (2). “Akibatnya” pada (1) menyambung tanggul yang jebol pada (4).',
+            '“Kegagalan panen itu” pada (5) menuntut (1) hadir lebih dahulu, sedangkan “tanaman muda itu” pada (3) merujuk bibit bakau pada (5).',
+            'Urutan yang menempatkan (5) sebelum (1) salah karena kegagalan panen belum disebutkan. Urutan yang diawali (4) atau (1) salah karena memakai rujukan yang belum ada.'
+          ],
+          trik: 'Cari kalimat tanpa kata rujukan untuk pembuka, lalu pasangkan “itu”, “tersebut”, dan “akibatnya” dengan hal yang dirujuk.'
+        },
+        {
+          id: 'twk-bahasa-27',
+          level: 'sedang',
+          tanya: 'Bacalah paragraf berikut.\nPerpustakaan Desa Mekar dahulu tutup pukul 15.00 dan jarang dikunjungi. Sejak Januari, perpustakaan itu buka sampai pukul 21.00. Jumlah pengunjung naik dari 12 menjadi 45 orang per hari. Sebagian besar pengunjung baru adalah pekerja dan pelajar yang datang setelah pukul 17.00. ....\nKalimat simpulan yang paling tepat untuk mengakhiri paragraf tersebut adalah ....',
+          opsi: [
+            'Jadi, warga Desa Mekar sekarang lebih gemar membaca daripada menonton televisi di rumah.',
+            'Jadi, jam buka yang sesuai dengan waktu luang warga dapat meningkatkan kunjungan.',
+            'Selain itu, perpustakaan desa tersebut dikelola oleh dua petugas yang bekerja bergantian.',
+            'Jadi, semua perpustakaan desa di Indonesia harus buka sampai malam agar ramai dikunjungi.',
+            'Jadi, koleksi buku baru yang lebih lengkap membuat pelajar dan pekerja betah membaca.'
+          ],
+          kunci: 1,
+          bahas: [
+            'Rangkaian faktanya: jam buka diperpanjang, kunjungan naik, dan pengunjung baru datang pada jam tambahan. Simpulannya menghubungkan jam buka dengan jumlah kunjungan.',
+            'Anjuran untuk semua perpustakaan di Indonesia terlalu luas karena datanya hanya dari satu desa.',
+            'Kegemaran menonton televisi dan kelengkapan koleksi tidak disebut dalam paragraf. Kalimat tentang petugas menambah informasi baru, bukan menyimpulkan.'
+          ],
+          trik: 'Simpulan yang baik mencakup semua fakta paragraf dan tidak menambah fakta baru.'
+        },
+        {
+          id: 'twk-bahasa-28',
+          level: 'sedang',
+          tanya: 'Bacalah teks berikut.\nPermohonan izin usaha kini dapat diajukan secara daring [1] pemohon tidak perlu datang ke kantor dinas. [2], warga lanjut usia yang belum terbiasa dengan aplikasi tetap dapat dilayani di loket.\nKata penghubung yang tepat untuk mengisi bagian [1] dan [2] secara berurutan adalah ....',
+          opsi: [
+            'sehingga; Akibatnya',
+            'walaupun; Dengan demikian',
+            'sedangkan; Meskipun demikian',
+            'sehingga; Meskipun demikian',
+            'tetapi; Oleh karena itu'
+          ],
+          kunci: 3,
+          bahas: [
+            'Bagian [1] menyatakan akibat: karena permohonan dapat diajukan secara daring, pemohon tidak perlu datang. Kata penghubung yang cocok adalah **sehingga**.',
+            'Bagian [2] menyatakan pertentangan: layanan sudah daring, tetapi loket tetap melayani warga lanjut usia. Ungkapan yang cocok adalah **Meskipun demikian**.',
+            '“Akibatnya”, “Oleh karena itu”, dan “Dengan demikian” menyatakan akibat atau simpulan, padahal layanan loket bukan akibat dari layanan daring.',
+            '“Sedangkan” mempertentangkan dua hal dan “walaupun” menyatakan keadaan yang berlawanan, padahal kedua bagian kalimat pertama berhubungan sebab-akibat.'
+          ]
+        },
+        {
+          id: 'twk-bahasa-29',
+          level: 'sulit',
+          tanya: 'Bacalah paragraf berikut.\nBanyak orang mengira kompor listrik pasti lebih boros daripada kompor gas. Anggapan itu muncul karena angka daya pada alatnya tampak besar. Padahal, boros tidaknya sebuah kompor ditentukan oleh seberapa banyak panas yang sampai ke masakan. Pada kompor gas, sebagian panas terbuang ke udara di sekitar panci. Pada kompor induksi, panas timbul langsung di dasar panci.\nIde pokok paragraf tersebut adalah ....',
+          opsi: [
+            'Sebagian panas kompor gas terbuang ke udara sehingga tidak dipakai untuk memasak',
+            'Banyak orang mengira kompor listrik lebih boros daripada kompor gas di rumah tangga',
+            'Kompor induksi selalu lebih murah biaya pemakaiannya daripada semua jenis kompor gas',
+            'Angka daya yang besar membuat orang enggan mengganti kompor gas dengan kompor listrik',
+            'Boros tidaknya kompor bergantung pada banyaknya panas yang sampai ke masakan'
+          ],
+          kunci: 4,
+          bahas: [
+            'Dua kalimat pertama menyajikan anggapan umum. Kata **Padahal** menandai pelurusan, dan di situlah gagasan yang dibela penulis muncul.',
+            'Dua kalimat terakhir menjelaskan gagasan itu dengan membandingkan perjalanan panas pada dua jenis kompor. Jadi, kalimat utamanya berada di tengah.',
+            'Anggapan bahwa kompor listrik lebih boros justru dibantah penulis. Panas kompor gas yang terbuang hanya contoh penjelas.',
+            'Biaya yang “selalu lebih murah” dan keengganan mengganti kompor tidak dinyatakan dalam paragraf.'
+          ],
+          trik: 'Kalau paragraf dibuka dengan anggapan umum, cari kalimat setelah “padahal”, “namun”, atau “sebenarnya”.'
+        },
+        {
+          id: 'twk-bahasa-30',
+          level: 'sulit',
+          tanya: 'Bacalah teks berikut.\nSurvei terhadap 400 pengguna bus kota menunjukkan bahwa 62% responden puas dengan ketepatan waktu bus. Setahun sebelumnya, angkanya 48%. Kenaikan itu tercatat setelah jalur khusus bus dibuka di tiga koridor. Namun, hanya 39% responden menilai halte ramah bagi penyandang disabilitas. Pengelola menjadwalkan perbaikan halte mulai bulan depan.\nPernyataan yang TIDAK dapat disimpulkan dari teks tersebut adalah ....',
+          opsi: [
+            'Responden yang menilai halte ramah disabilitas kurang dari separuh.',
+            'Perbaikan halte yang dijadwalkan belum dimulai saat teks itu ditulis.',
+            'Lebih dari separuh responden puas dengan ketepatan waktu bus.',
+            'Sebagian besar penduduk kota puas dengan ketepatan waktu bus.',
+            'Kepuasan atas ketepatan waktu naik 14 poin persentase dalam setahun.'
+          ],
+          kunci: 3,
+          bahas: [
+            'Responden survei adalah **pengguna bus**, bukan seluruh penduduk kota. Pendapat penduduk yang tidak naik bus tidak diketahui sehingga simpulan tentang penduduk kota tidak berdasar.',
+            'Angka 62% lebih dari separuh, 39% kurang dari separuh, dan 62 − 48 = 14 poin persentase.',
+            'Perbaikan dijadwalkan “mulai bulan depan”. Jadi, perbaikan itu belum dimulai ketika teks ditulis.'
+          ],
+          trik: 'Periksa siapa yang diteliti: simpulan tidak boleh melebar dari responden ke kelompok yang lebih besar.'
         }
       ]
     }
