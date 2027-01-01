@@ -618,7 +618,8 @@
       h('ul', { class: 'rules' },
         h('li', null, 'TWK dan TIU: benar 5, salah atau kosong 0. TKP: skor 1–5 sesuai kualitas sikap.'),
         h('li', null, 'Passing grade kebutuhan umum: TWK 65, TIU 80, TKP 166. Ketiganya harus terpenuhi.'),
-        h('li', null, 'Soal boleh dikerjakan acak dan ditandai ragu-ragu. Waktu habis = jawaban otomatis dikumpulkan.'),
+        h('li', null, 'Soal boleh dikerjakan acak dan ditandai ragu-ragu. Tombol TWK, TIU, dan TKP melompat ke soal yang belum dijawab di subtes itu.'),
+        h('li', null, 'Waktu habis = jawaban otomatis dikumpulkan.'),
         h('li', null, 'Menutup tab tidak menghentikan waktu, sama seperti ujian sungguhan.'))));
 
     if (store.tryouts.length) {
@@ -696,6 +697,7 @@
     const clock = h('p', { class: 'clock mono', role: 'timer', 'aria-label': 'Sisa waktu' });
     const stage = h('div', { class: 'runner-stage' });
     const grid = h('div', { class: 'qgrid' });
+    const subtes = h('div', { class: 'chips subtes', role: 'group', 'aria-label': 'Lompat ke subtes' });
     const answered = h('p', { class: 'block-note mono' });
     const prev = h('button', { type: 'button', class: 'btn btn-outline' }, icon('left'), 'Sebelumnya');
     const next = h('button', { type: 'button', class: 'btn btn-primary' }, 'Berikutnya', icon('right'));
@@ -707,7 +709,7 @@
         h('div', null, h('h1', { class: 'page-title tryout-title', tabindex: '-1' }, MODE_TRYOUT[a.mode].label), answered),
         h('div', { class: 'tryout-bar-right' }, h('span', { class: 'clock-wrap' }, icon('clock', 18), clock), finish)),
       h('div', { class: 'runner-grid' },
-        h('div', { class: 'runner-main' }, stage, h('div', { class: 'runner-nav' }, prev, ragu, next),
+        h('div', { class: 'runner-main' }, subtes, stage, h('div', { class: 'runner-nav' }, prev, ragu, next),
           h('p', { class: 'kbd-hint' }, 'Pintasan: ', h('kbd', null, 'A'), '–', h('kbd', null, 'E'), ' memilih, ', h('kbd', null, 'R'), ' ragu-ragu, ', h('kbd', null, '←'), ' ', h('kbd', null, '→'), ' pindah soal.')),
         h('aside', { class: 'runner-side', 'aria-label': 'Daftar soal tryout' },
           h('details', { class: 'grid-details', open: matchMedia('(min-width: 1000px)').matches ? true : null },
@@ -739,6 +741,16 @@
         }, String(i + 1))));
       });
       grid.replaceChildren(...groups.filter((g) => g.cells.length).map((g) => h('div', { class: 'qgrid-group' }, h('p', { class: 'side-label' }, g.k), h('ol', null, g.cells))));
+      subtes.replaceChildren(...TES.map((k) => {
+        const idxs = entries.flatMap((e, i) => (e.kode === k ? [i] : []));
+        const open = idxs.filter((i) => a.items[i].p === null);
+        return h('button', {
+          type: 'button',
+          class: 'chip',
+          'aria-current': entries[a.idx].kode === k ? 'true' : null,
+          onclick: () => go(open[0] ?? idxs[0]),
+        }, `${k} ${idxs.length - open.length}/${idxs.length}`);
+      }));
       const n = a.items.filter((it) => it.p !== null).length;
       answered.textContent = `${n}/${a.items.length} terjawab · ${a.items.filter((it) => it.ragu).length} ragu-ragu`;
     }
